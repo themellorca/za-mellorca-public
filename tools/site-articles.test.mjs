@@ -113,7 +113,9 @@ test('provenance fields, related reading and summary callout carry over from exi
   assert.doesNotMatch(html, /editorial_system|problem_owner|status: published|source_file/);
   assert.match(html, /related:\n  - \/patterns\/signs-your-business-needs-an-operating-system-not-another-app\/\n  - \/services\/systems-implementation-integration\/\n-->/);
   assert.match(html, /<\/ul><h2>Related Mellorca reading<\/h2><ul><li><a href="\/patterns\/signs-your-business-needs-an-operating-system-not-another-app\/">Rate limits in practice<\/a><\/li><li><a href="\/services\/systems-implementation-integration\/">\/services\/systems-implementation-integration\/<\/a><\/li><\/ul>/);
-  assert.match(html, /<div class="callout"><strong>Article summary<\/strong><span class="muted">Rate limits cause intermittent failures; pace and queue requests.<\/span><div class="tag-row"><a class="btn btn-secondary" href="\/solutions\/">Explore our solutions<\/a><a class="btn btn-primary" href="\/contact\/">Start a conversation<\/a><\/div><\/div><\/article>/);
+  assert.match(html, /<div class="callout"><strong>Article summary<\/strong><span class="muted">Rate limits cause intermittent failures; pace and queue requests.<\/span><div class="tag-row"><a class="btn btn-secondary" href="\/solutions\/">Explore our solutions<\/a><a class="btn btn-primary" href="\/contact\/">Start a conversation<\/a><\/div><\/div><p class="rights-note small muted">© 2026 Mellorca\. You are welcome to quote a short extract with a link back to this page\. Please ask before republishing the full article\.<\/p><\/article>/);
+  assert.match(html, /"copyrightHolder":\{"@type":"Organization","name":"Mellorca"/);
+  assert.match(html, /"copyrightYear":2026/);
   const plain = renderArticleSource(fixture, 'fixture.md').html;
   assert.doesNotMatch(plain, /Related Mellorca reading|class="callout"|related:/);
 });

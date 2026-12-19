@@ -155,3 +155,4 @@ button:disabled{cursor:wait;opacity:.7}
 @media print{.site-header,.site-footer,.signup-band,.side-card,[data-print],.breadcrumbs{display:none!important}.readiness-result{position:static;background:#fff;color:#000;border:1px solid #000}.readiness-result p{color:#000}}
 .readiness-result strong{color:#fff}.prose .card h3{margin-top:8px}
 @media print{.readiness-result strong{color:#000}}
+.rights-note{margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}

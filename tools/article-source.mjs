@@ -336,6 +336,8 @@ function jsonLd(meta, url) {
     mainEntityOfPage: url,
     articleSection: meta.category,
     publisher: { '@type': 'Organization', name: 'Mellorca', url: `${SITE_ORIGIN}/` },
+    copyrightHolder: { '@type': 'Organization', name: 'Mellorca', url: `${SITE_ORIGIN}/` },
+    copyrightYear: Number(String(meta.published_date).slice(0, 4)),
     isPartOf: { '@type': 'CollectionPage', name: hub.publisher, url: `${SITE_ORIGIN}/${meta.hub}/` },
     citation: meta.sources.map(entry => parseSource(entry).url),
   };
@@ -413,6 +415,9 @@ export function renderArticlePage(meta, bodyHtml, tailHtml = '') {
   const sourceList = `<h2>${escapeHtml(meta.sources_heading || 'Sources and further reading')}</h2><ul>${sources}</ul>`;
   // A closing call to action that existing pages place after the sources.
   const closing = meta.closing_title ? renderCallout(meta.closing_title, meta.closing_text) : '';
+  // Copyright and reuse line on every article.
+  const rights = `<p class="rights-note small muted">© ${String(meta.published_date).slice(0, 4)} Mellorca. `
+    + 'You are welcome to quote a short extract with a link back to this page. Please ask before republishing the full article.</p>';
   const plain = meta.layout === 'plain';
   // breadcrumb_label (W2 slice 5e) keeps an older page's own hub link text ("Mellorca Moments").
   const crumb = `<a href="/${meta.hub}/">${escapeHtml(meta.breadcrumb_label || hub.label)}</a>`;
@@ -432,7 +437,7 @@ export function renderArticlePage(meta, bodyHtml, tailHtml = '') {
     + `<body data-current="${meta.hub}"><div data-site-header></div><main id="main">`
     + `<section class="detail-hero"><div class="shell">${hero}</div></section>`
     + `<section class="section"><div class="shell content-grid"><article class="prose">${provenance(meta)}${bodyHtml}`
-    + `${meta.related_position === 'before_sources' ? `${related}${sourceList}` : `${sourceList}${related}`}${tailHtml}${closing}${summary}</article>${aside}</div></section>`
+    + `${meta.related_position === 'before_sources' ? `${related}${sourceList}` : `${sourceList}${related}`}${tailHtml}${closing}${summary}${rights}</article>${aside}</div></section>`
     + '</main><div data-site-footer></div><script src="/assets/js/site.js" defer></script></body></html>\n';
 }
 
