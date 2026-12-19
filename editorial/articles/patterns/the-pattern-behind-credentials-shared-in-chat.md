@@ -14,8 +14,12 @@ observable_condition: Usernames and passwords for bank, supplier, mailbox and ho
 primary_identification: Access workaround: the business has no fast, legitimate route to grant, share or delegate access, so sending the password is the only way to keep work moving.
 commercial_value_dimensions: Fraud and payment risk, accountability, business continuity and POPIA security compliance
 sources:
-  - https://www.cisa.gov/secure-our-world/use-strong-passwords | https://www.cisa.gov/secure-our-world/use-strong-passwords
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Use Strong Passwords - CISA | https://www.cisa.gov/secure-our-world/use-strong-passwords
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - Why do former employees still have access? | /patterns/why-do-former-employees-still-have-access/
+  - Why Offboarding Is a Security Workflow, Not an HR Checklist | /patterns/why-offboarding-is-a-security-workflow-not-an-hr-checklist/
+  - When AI agents can act but governance cannot see them | /patterns/when-ai-agents-can-act-but-governance-cannot-see-them/
 summary: Passwords for the bank portal, the supplier site and the shared mailbox are posted in WhatsApp and Teams so work can continue. Why it happens and why it lingers.
 layout: plain
 ---

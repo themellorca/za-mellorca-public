@@ -15,9 +15,13 @@ human_dividend: Autonomy: balanced measures chosen with staff let people use the
 trade_off: Balanced measures are more complex; quality is hard to measure; involving staff takes time; any measure can still be gamed.
 epistemic_state: HYPOTHESISED: reasoned from established measurement and motivation concepts and workplace control guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Goodhart%27s_law | https://en.wikipedia.org/wiki/Goodhart%27s_law
-  - https://en.wikipedia.org/wiki/Self-determination_theory | https://en.wikipedia.org/wiki/Self-determination_theory
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Goodhart's law - Wikipedia | https://en.wikipedia.org/wiki/Goodhart%27s_law
+  - Self-determination theory - Wikipedia | https://en.wikipedia.org/wiki/Self-determination_theory
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - The Nurse Whose Shift Is Half Paperwork | /moments/the-nurse-whose-shift-is-half-paperwork/
+  - When Mission-Driven Organisations Burn Out on Admin | /moments/when-mission-driven-organisations-burn-out-on-admin/
+  - Why purpose gets lost in administrative noise | /moments/why-purpose-gets-lost-in-administrative-noise/
 summary: Calls closed, jobs completed, tickets resolved. Numbers make work visible, but when they measure the wrong thing people start working for the dashboard instead of the customer. How to keep metrics honest.
 layout: plain
 ---

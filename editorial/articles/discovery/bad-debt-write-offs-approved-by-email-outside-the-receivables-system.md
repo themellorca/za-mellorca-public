@@ -13,9 +13,13 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit manager or financial controller
 budget_owner: Financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/tasks/create-write-off-journal-customer | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/tasks/create-write-off-journal-customer
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts
-  - https://www.acts.co.za/value-added-tax-act-1991/22__irrecoverable_debts | https://www.acts.co.za/value-added-tax-act-1991/22__irrecoverable_debts
+  - Create a write-off journal for a customer - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/tasks/create-write-off-journal-customer
+  - Collections management key concepts - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts
+  - Value-Added Tax Act, 1991 (Act No. 89 of 1991) - 22. Irrecoverable debts - Acts Online | https://www.acts.co.za/value-added-tax-act-1991/22__irrecoverable_debts
+related:
+  - Customer contact details that disagree between the CRM and the finance system | /discovery/customer-contact-details-disagree-between-crm-and-finance-system/
+  - Payment reminders are still sent by hand from individual inboxes | /discovery/payment-reminders-sent-manually-from-individual-inboxes/
+  - Customer payment plans kept in a spreadsheet beside the ledger | /discovery/customer-payment-plans-kept-in-a-spreadsheet-beside-the-ledger/
 summary: A director replies 'OK to write off' and someone posts a journal. Why write-off decisions made outside the ledger weaken control, complicate VAT relief and hide patterns, and how to bring approval and posting together.
 layout: plain
 ---

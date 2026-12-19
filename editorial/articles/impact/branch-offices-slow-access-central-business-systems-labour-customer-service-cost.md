@@ -13,8 +13,12 @@ commercial_domain: IT Infrastructure
 primary_pain: Branch and satellite offices experience slow, unreliable access to central and cloud business systems
 primary_cost_mechanism: Paid staff time lost waiting for systems, slower customer service and lost walk-in sales, duplicated workarounds such as paper and spreadsheets, and support time spent on problems that are blamed on users or devices
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles | https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles
-  - https://learn.microsoft.com/en-us/microsoft-365/enterprise/office-365-network-mac-perf-overview | https://learn.microsoft.com/en-us/microsoft-365/enterprise/office-365-network-mac-perf-overview
+  - Microsoft 365 network connectivity principles - Microsoft 365 Enterprise | https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles
+  - Network connectivity in the Microsoft 365 Admin Center | https://learn.microsoft.com/en-us/microsoft-365/enterprise/office-365-network-mac-perf-overview
+related:
+  - Old Switches and Routers: The Hidden Slowdown in Your Office | /impact/old-network-switches-routers-hidden-office-bottleneck-productivity-cost/
+  - When Home Internet Becomes the Office Network: The Cost of Unreliable Remote Work | /impact/remote-employees-unreliable-home-connectivity-inconsistent-productivity-cost/
+  - One Metric, Three Definitions: The Cost of Systems That Count Differently | /impact/systems-different-definitions-same-business-metric-conflicting-reports-cost/
 summary: Branch staff who wait for the stock system, the CRM or the accounting package to respond spend paid time staring at screens while customers wait at the counter. The cause is usually network design, not the people.
 layout: plain
 ---

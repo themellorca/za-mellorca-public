@@ -10,9 +10,13 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Process Design
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/tasks/manage-order-holds | https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/tasks/manage-order-holds
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
+  - Manage order holds - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/tasks/manage-order-holds
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Configure service-level agreements in Dynamics 365 Customer Service | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
+related:
+  - How to Handle Work That Does Not Fit the Standard Process | /insights/how-to-handle-work-that-does-not-fit-the-standard-process-without-breaking-it/
+  - How to Design Ownership Into a Process | /insights/how-to-design-ownership-into-a-process/
+  - How to Route New Customers to the Right Team Automatically | /insights/how-to-route-new-customers-to-the-right-team-automatically/
 summary: Missing documents, unusual structures and credit questions stall new clients. How to design onboarding so exceptions are expected, visible, owned and resolved without derailing the standard path.
 layout: plain
 ---

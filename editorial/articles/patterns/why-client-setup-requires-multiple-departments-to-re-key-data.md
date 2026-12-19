@@ -14,8 +14,12 @@ observable_condition: When a new client is signed, sales, finance, the service d
 primary_identification: Fragmented master data at creation: no system is named as the source for client details and nothing carries them to the other systems, so each department builds its own version.
 commercial_value_dimensions: Administrative capacity, billing accuracy, speed to service, data-protection risk and client experience
 sources:
-  - https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro
+  - What is Microsoft Dataverse? - Power Apps | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro
   - https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-act-2013-004.pdf | https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-act-2013-004.pdf
+related:
+  - Why Teams Recreate the Same Project Setup for Every Client | /patterns/why-teams-recreate-the-same-project-setup-for-every-client/
+  - Why does winning a customer create an internal scramble? | /patterns/why-does-winning-a-customer-create-an-internal-scramble/
+  - The Operational Pattern Behind Inconsistent Client Experiences | /patterns/the-operational-pattern-behind-inconsistent-client-experiences/
 summary: Sales, finance, service and technical teams each type the same new client into their own system. Why that happens, why the records drift apart and how to set up a client once.
 layout: plain
 ---

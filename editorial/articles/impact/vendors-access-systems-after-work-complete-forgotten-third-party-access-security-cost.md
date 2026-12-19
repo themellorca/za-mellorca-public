@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: Suppliers, contractors and consultants keep accounts, remote access and credentials long after the work they were granted for has ended
 primary_cost_mechanism: Breach and fraud losses through unmonitored third-party accounts, incident investigation and notification costs, licence fees for unused external accounts, and audit findings and contractual exposure from uncontrolled supplier access to personal information
 sources:
-  - https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
-  - https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/ | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
+  - Section 21 Security measures regarding information processed by operator - POPIA | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - Unapproved Apps on Work Devices: The Security and Support Cost of Free Software | /impact/employees-installing-unapproved-applications-work-devices-uncontrolled-software-security-support-cost/
+  - No Central Record of Who Can Access What: The Audit and Incident Cost | /impact/no-central-record-who-has-access-to-what-access-register-audit-uncertainty-cost/
+  - Remote Access Without Strong Controls: The Risk of Exposing Internal Systems | /impact/remote-access-tools-without-strong-security-controls-exposed-internal-systems-financial-risk/
 summary: A developer, an IT contractor or a software consultant is given access for a project. The project ends; the access does not. Months later, those accounts and remote tools are still open, and nobody is watching them.
 layout: plain
 ---

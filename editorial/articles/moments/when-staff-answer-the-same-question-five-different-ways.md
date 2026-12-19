@@ -15,8 +15,12 @@ human_dividend: Predictability: staff can check one reviewed answer and respond 
 trade_off: Written answers go out of date and need an owner; some situations need judgement beyond the script; writing takes time from busy people; a rigid knowledge base can discourage common sense.
 epistemic_state: HYPOTHESISED: reasoned from vendor documentation on knowledge management and workplace role-clarity guidance, not from measured answer consistency in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/overview-knowledge-management | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/overview-knowledge-management
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
+  - Overview of knowledge management | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/overview-knowledge-management
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+related:
+  - The Relief of One Place for Everything About a Customer | /moments/the-relief-of-one-place-for-everything-about-a-customer/
+  - The Relief of Not Having to Ask Where Something Is | /moments/the-relief-of-not-having-to-ask-where-something-is/
+  - The Relief of Knowing an Order Actually Went Through | /moments/the-relief-of-knowing-an-order-actually-went-through/
 summary: Ask five colleagues how returns work and you may get five answers, each given in good faith. What it does to staff confidence when there is no single place to check, and how a small team can build one.
 layout: plain
 ---

@@ -14,9 +14,13 @@ observable_condition: Client onboarding still runs on email threads, a checklist
 primary_identification: Outgrown informality: onboarding has become a multi-party process with states, dependencies and exceptions, but it is still managed as a set of personal tasks rather than as a designed workflow.
 commercial_value_dimensions: Time-to-revenue, onboarding capacity, compliance risk, client first impression and scalability
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/forms/overview | https://learn.microsoft.com/en-us/power-automate/forms/overview
-  - https://www.lean.org/lexicon-terms/continuous-flow/ | https://www.lean.org/lexicon-terms/continuous-flow/
-  - https://www.saica.org.za/anti-money-laundering-aml/the-financial-intelligence-centre | https://www.saica.org.za/anti-money-laundering-aml/the-financial-intelligence-centre
+  - Overview of using Microsoft Forms and Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/forms/overview
+  - Continuous Flow - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/continuous-flow/
+  - SAICA - The Financial Intelligence Centre | https://www.saica.org.za/anti-money-laundering-aml/the-financial-intelligence-centre
+related:
+  - When client onboarding becomes a growth constraint | /patterns/when-client-onboarding-becomes-a-growth-constraint/
+  - The Cost of Onboarding That Cannot Handle Volume | /patterns/the-cost-of-onboarding-that-cannot-handle-volume/
+  - When Service Delivery Begins Without a Clear Operational Handoff | /patterns/when-service-delivery-begins-without-a-clear-operational-handoff/
 summary: Onboarding often starts as a few emails and a checklist, then quietly becomes one of the most complex processes in the business. Eight signs it has outgrown that, and what a designed version looks like.
 layout: plain
 ---

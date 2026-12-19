@@ -13,8 +13,12 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Commercial manager or head of service delivery
 budget_owner: COO or CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/create-entitlement-define-support-terms-customer | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/create-entitlement-define-support-terms-customer
-  - https://info.worldcc.com/contract-management-aug-2025 | https://info.worldcc.com/contract-management-aug-2025
+  - Create entitlements to define support terms | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/create-entitlement-define-support-terms-customer
+  - Contract Management Whitepaper - August 2025 | https://info.worldcc.com/contract-management-aug-2025
+related:
+  - Business users cannot see contract status without asking legal | /discovery/business-users-cannot-see-contract-status-without-asking-legal/
+  - Revenue recognition that starts from the invoice instead of the signed contract | /discovery/revenue-recognition-that-starts-from-the-invoice-instead-of-the-signed-contract/
+  - Why the non-standard clauses you agreed to vanish after signature | /discovery/why-the-non-standard-clauses-you-agreed-to-vanish-after-signature/
 summary: Sales agrees extra reporting, named staff or special support hours to close a deal, but the team doing the work only sees the standard service. Why contract commitments get lost at handover and how to carry them into delivery.
 layout: plain
 ---

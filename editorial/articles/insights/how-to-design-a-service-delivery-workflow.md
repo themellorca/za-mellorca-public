@@ -10,9 +10,13 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Workflow Design
 sources:
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+  - Configure service-level agreements in Dynamics 365 Customer Service | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - How to Route Work to the Right Person Automatically | /insights/how-to-route-work-to-the-right-person-automatically/
+  - What an Operationally Mature Workflow Looks Like | /insights/what-an-operationally-mature-workflow-looks-like/
+  - How to Design a Workflow Around Outcomes Instead of Departments | /insights/how-to-design-a-workflow-around-outcomes-instead-of-departments/
 summary: A service delivery workflow turns a sold promise into delivered work. How to define start and finish, stages, ownership, work limits, service expectations and the measures that keep it honest.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Automation
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
-  - https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults | https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Handle transient faults recommendation for Power Platform workloads - Power Platform | https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults
+related:
+  - How to Version and Change Live Automations Safely | /insights/how-to-version-and-change-live-automations-safely/
+  - How to choose the first workflow to automate | /insights/how-to-choose-the-first-workflow-to-automate/
+  - Why automating a broken process makes the problem worse | /insights/why-automating-a-broken-process-makes-the-problem-worse/
 summary: An automation that saved hours at launch can quietly become a cost. Five measures, from volume and handling time to exception rates and running costs, that show whether it still earns its place.
 layout: plain
 ---

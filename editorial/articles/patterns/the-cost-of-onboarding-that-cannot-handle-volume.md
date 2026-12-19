@@ -14,8 +14,12 @@ observable_condition: Onboarding copes with a few new clients a month, but when 
 primary_identification: Throughput-limited onboarding: the process is designed as one-at-a-time manual craft work with unstructured intake and inbox tracking, so capacity is fixed by headcount and peaks cannot be absorbed.
 commercial_value_dimensions: Revenue opportunity, time-to-revenue, service quality for existing clients, staff resilience and scalability
 sources:
-  - https://www.lean.org/lexicon-terms/takt-time/ | https://www.lean.org/lexicon-terms/takt-time/
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Takt Time - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/takt-time/
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - Why Customers Have to Chase the Next Step After Signing | /patterns/why-customers-have-to-chase-the-next-step-after-signing/
+  - The Signs That Client Onboarding Should Be Designed as a Workflow | /patterns/signs-onboarding-should-be-designed-as-a-workflow/
+  - When Compliance Documents Become an Onboarding Bottleneck | /patterns/when-compliance-documents-become-a-client-onboarding-bottleneck/
 summary: Onboarding works for a few clients a month, then a large contract arrives and the team drowns. Why manual onboarding has a hidden ceiling and how to raise it before the next peak.
 layout: plain
 ---

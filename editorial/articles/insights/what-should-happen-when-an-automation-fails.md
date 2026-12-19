@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Automation
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
-  - https://docs.n8n.io/flow-logic/error-handling/ | https://docs.n8n.io/flow-logic/error-handling/
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
+  - Employ robust error handling - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
+  - Handle errors gracefully - Build - n8n Docs | https://docs.n8n.io/flow-logic/error-handling/
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+related:
+  - When to Retire an Automation | /insights/when-to-retire-an-automation/
+  - The difference between necessary human work and avoidable manual work | /insights/the-difference-between-necessary-human-work-and-avoidable-manual-work/
+  - How to Monitor Automation Costs | /insights/how-to-monitor-automation-costs-before-small-charges-become-a-budget-problem/
 summary: A failed automation run should trigger a known sequence: contain the damage, tell the right person, protect the work in flight, recover and learn. Here is what that sequence looks like in practice.
 layout: plain
 ---

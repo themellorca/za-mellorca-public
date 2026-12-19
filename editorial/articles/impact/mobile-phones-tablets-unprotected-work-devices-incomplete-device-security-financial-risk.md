@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: Laptops are encrypted and managed while phones and tablets used for email, files, client messages and payment approvals have no screen lock policy, app protection or remote wipe
 primary_cost_mechanism: Client and employee data exposure and POPIA notification, account takeover and payment fraud via unprotected second factors, data retained by departing staff, and manual recovery labour after each lost device
 sources:
-  - https://www.ncsc.gov.uk/collection/device-security-guidance/bring-your-own-device | https://www.ncsc.gov.uk/collection/device-security-guidance/bring-your-own-device
-  - https://learn.microsoft.com/en-us/intune/app-management/protection/overview | https://learn.microsoft.com/en-us/intune/app-management/protection/overview
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Bring your own device (BYOD) | https://www.ncsc.gov.uk/collection/device-security-guidance/bring-your-own-device
+  - App Protection Policies Overview - Microsoft Intune | https://learn.microsoft.com/en-us/intune/app-management/protection/overview
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - Guests on the Business Network: The Hidden Cost of Poor Separation | /impact/guest-devices-sharing-network-with-business-systems-poor-network-separation-financial-security-risk/
+  - Passwords in Spreadsheets and Chats: The Business Risk of Insecure Storage | /impact/business-passwords-stored-documents-spreadsheets-chat-credential-risk/
+  - Remote Access Without Strong Controls: The Risk of Exposing Internal Systems | /impact/remote-access-tools-without-strong-security-controls-exposed-internal-systems-financial-risk/
 summary: Many businesses encrypt and manage their laptops but leave the phones and tablets used for email, files and payment approvals unprotected. A single lost phone can then expose client data and banking access.
 layout: plain
 ---

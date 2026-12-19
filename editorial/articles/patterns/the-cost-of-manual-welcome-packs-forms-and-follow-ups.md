@@ -14,8 +14,12 @@ observable_condition: Each new client receives a hand-assembled welcome email, s
 primary_identification: Manual onboarding sequence: predictable packs, forms and reminders are run by hand because the routine steps were never separated from the steps that need human judgement.
 commercial_value_dimensions: Administrative capacity, time to first invoice, client experience, data accuracy and POPIA notification consistency
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/overview-cloud | https://learn.microsoft.com/en-us/power-automate/overview-cloud
-  - https://popia.co.za/section-18-notification-to-data-subject-when-collecting-personal-information/ | https://popia.co.za/section-18-notification-to-data-subject-when-collecting-personal-information/
+  - Overview of cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+  - Section 18 Notification to data subject when collecting personal information - POPIA | https://popia.co.za/section-18-notification-to-data-subject-when-collecting-personal-information/
+related:
+  - Why Teams Recreate the Same Project Setup for Every Client | /patterns/why-teams-recreate-the-same-project-setup-for-every-client/
+  - The Cost of Onboarding That Cannot Handle Volume | /patterns/the-cost-of-onboarding-that-cannot-handle-volume/
+  - When Client Information Is Collected but Not Reused | /patterns/when-client-information-is-collected-but-not-reused/
 summary: Every new client gets a welcome email assembled by hand, a PDF form to print and sign, and reminders sent from someone's inbox. What that routine really costs.
 layout: plain
 ---

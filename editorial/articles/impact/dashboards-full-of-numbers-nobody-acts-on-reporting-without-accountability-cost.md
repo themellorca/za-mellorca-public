@@ -13,8 +13,12 @@ commercial_domain: Data and Information
 primary_pain: Dashboards and reports are produced and reviewed but no one is accountable for acting on what they show
 primary_cost_mechanism: Licence, analyst and preparation costs for unused reporting, losses that continue after they were visible in the data, and management time spent reviewing numbers without decisions
 sources:
-  - https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - How to set performance metrics for your service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+related:
+  - One Metric, Three Definitions: The Cost of Systems That Count Differently | /impact/systems-different-definitions-same-business-metric-conflicting-reports-cost/
+  - When Important Data Is Trapped in One Department's App | /impact/data-trapped-in-one-department-application-information-silo-cost/
+  - What Counts as a Customer? The Cost of Running a Business Without Agreed Definitions | /impact/no-agreed-definition-revenue-customers-leads-completed-work-inconsistent-metrics-cost/
 summary: A business can spend heavily on reports and dashboards and still make the same decisions it made before. When no one owns a number or the action it should trigger, the reporting is paid for and the value is lost.
 layout: plain
 ---

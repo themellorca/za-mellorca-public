@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Automation
 sources:
-  - https://docs.n8n.io/workflows/history/ | https://docs.n8n.io/workflows/history/
-  - https://learn.microsoft.com/en-us/power-platform/alm/overview-alm | https://learn.microsoft.com/en-us/power-platform/alm/overview-alm
-  - https://sre.google/sre-book/simplicity/ | https://sre.google/sre-book/simplicity/
+  - View change history - Build - n8n Docs | https://docs.n8n.io/workflows/history/
+  - Application lifecycle management (ALM) with Microsoft Power Platform - Power Platform | https://learn.microsoft.com/en-us/power-platform/alm/overview-alm
+  - Google SRE - Operational Simplicity: Stability and Agility | https://sre.google/sre-book/simplicity/
+related:
+  - Why automation projects fail after the demo | /insights/why-automations-that-worked-in-the-demo-stop-working-in-production/
+  - How to Test a Business Automation Before It Goes Live | /insights/how-to-test-a-business-automation-before-it-goes-live/
+  - How to Measure Whether an Automation Is Still Valuable | /insights/how-to-measure-whether-an-automation-is-still-valuable/
 summary: Editing a live automation in place is how small changes become outages. A lightweight approach to versions, change records, testing copies and rollback that fits a small or mid-sized business.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: After signing a contract or accepting a quote, customers h
 primary_identification: Undefined post-signature sequence: the business designs the sale and the delivery but not the steps between them, so the customer receives no predictable next step or communication.
 commercial_value_dimensions: Time to revenue, customer retention, early customer confidence, service capacity and referral potential
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
-  - https://www.lean.org/lexicon-terms/continuous-flow/ | https://www.lean.org/lexicon-terms/continuous-flow/
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Continuous Flow - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/continuous-flow/
+related:
+  - The Cost of Onboarding That Cannot Handle Volume | /patterns/the-cost-of-onboarding-that-cannot-handle-volume/
+  - The Pattern Behind Delayed Kickoffs | /patterns/the-pattern-behind-delayed-kickoffs/
+  - When Customer Expectations Are Lost Between Sales and Delivery | /patterns/when-customer-expectations-are-lost-between-sales-and-delivery/
 summary: The contract is signed and then the customer hears nothing until they phone to ask what happens now. Why the silence after signing is a design gap, not a courtesy lapse.
 layout: plain
 ---

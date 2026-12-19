@@ -10,8 +10,12 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Data Quality
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description | https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Database normalization description | https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description
+related:
+  - How to Automate Documents Without Creating Bad Data | /insights/how-to-automate-documents-without-creating-bad-data-checks-confidence-and-review/
+  - Why data quality gets worse as a business grows | /insights/why-business-data-quality-declines-with-growth/
+  - Why Required Fields Do Not Automatically Create Good Data | /insights/why-required-fields-do-not-automatically-create-good-data/
 summary: Operational data is the information people and systems use to run the work every day. Design it around decisions, one home per fact, clear definitions and checks at capture.
 layout: plain
 ---

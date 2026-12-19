@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Process Design
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://www.lean.org/lexicon-terms/jidoka/ | https://www.lean.org/lexicon-terms/jidoka/
-  - https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Jidoka - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/jidoka/
+  - Employ robust error handling - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
+related:
+  - How to Handle Work That Does Not Fit the Standard Process | /insights/how-to-handle-work-that-does-not-fit-the-standard-process-without-breaking-it/
+  - Why Manual Work Often Hides Poor Ownership | /insights/why-manual-work-often-hides-poor-ownership/
+  - Why Processes Break Between Departments | /insights/why-processes-break-between-departments-and-how-to-close-the-gaps/
 summary: A task can look repetitive and still exist to catch what the standard process cannot. How to tell routine manual work from exception handling before you automate it away or count it as savings.
 layout: plain
 ---

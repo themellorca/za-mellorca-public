@@ -10,9 +10,13 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Workflow Automation
 sources:
-  - https://learn.microsoft.com/en-us/azure/architecture/patterns/saga | https://learn.microsoft.com/en-us/azure/architecture/patterns/saga
-  - https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction | https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction
-  - https://docs.aws.amazon.com/step-functions/latest/dg/concepts-error-handling.html | https://docs.aws.amazon.com/step-functions/latest/dg/concepts-error-handling.html
+  - Saga Design Pattern - Azure Architecture Center | https://learn.microsoft.com/en-us/azure/architecture/patterns/saga
+  - Compensating Transaction Pattern - Azure Architecture Center | https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction
+  - Handling errors in Step Functions workflows - AWS Step Functions | https://docs.aws.amazon.com/step-functions/latest/dg/concepts-error-handling.html
+related:
+  - How to Avoid Creating a Fragile Automation Stack | /insights/how-to-avoid-creating-a-fragile-automation-stack/
+  - What to Automate When Your Team Is Already Overloaded | /insights/what-to-automate-when-your-team-is-already-overloaded/
+  - How to Automate Approvals Without Losing Control | /insights/how-to-automate-approvals-without-losing-control/
 summary: When step three of a five-step automation fails, the first two have already happened. How to design automations that know where they stopped, finish or undo cleanly, and tell someone.
 layout: plain
 ---

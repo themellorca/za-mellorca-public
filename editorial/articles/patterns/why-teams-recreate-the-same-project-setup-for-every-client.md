@@ -14,8 +14,12 @@ observable_condition: Each new client project is set up by hand, from a blank sh
 primary_identification: Missing reusable structure: the standard skeleton of the work has never been separated from client-specific detail, so it lives in people's heads and old files rather than in maintained templates.
 commercial_value_dimensions: Time-to-revenue, delivery capacity, service quality, margin and management reporting
 sources:
-  - https://www.lean.org/lexicon-terms/standardized-work/ | https://www.lean.org/lexicon-terms/standardized-work/
-  - https://learn.microsoft.com/en-us/dynamics365/project-operations/psa/project-templates | https://learn.microsoft.com/en-us/dynamics365/project-operations/psa/project-templates
+  - Standardized Work - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/standardized-work/
+  - Project templates | https://learn.microsoft.com/en-us/dynamics365/project-operations/psa/project-templates
+related:
+  - Why Client Setup Requires Multiple Departments to Re-Key Data | /patterns/why-client-setup-requires-multiple-departments-to-re-key-data/
+  - When Client Information Is Collected but Not Reused | /patterns/when-client-information-is-collected-but-not-reused/
+  - The Cost of Manual Welcome Packs, Forms and Follow-Ups | /patterns/the-cost-of-manual-welcome-packs-forms-and-follow-ups/
 summary: Every new client project gets built from a blank sheet or a copied old one. Why the setup is rebuilt each time, what it costs, and how a maintained template changes it.
 layout: plain
 ---

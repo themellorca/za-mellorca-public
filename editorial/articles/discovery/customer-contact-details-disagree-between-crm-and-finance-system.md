@@ -13,8 +13,12 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit control or finance operations manager, jointly with the sales operations lead who owns customer records in the CRM
 budget_owner: Financial director or managing director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/admin-synchronizing-business-central-and-sales | https://learn.microsoft.com/en-us/dynamics365/business-central/admin-synchronizing-business-central-and-sales
-  - https://www.gov.za/documents/protection-personal-information-act | https://www.gov.za/documents/protection-personal-information-act
+  - Synchronization and data integration - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/admin-synchronizing-business-central-and-sales
+  - Protection of Personal Information Act 4 of 2013 - South African Government | https://www.gov.za/documents/protection-personal-information-act
+related:
+  - Sales promises payment extensions that finance cannot see | /discovery/how-informal-payment-extensions-from-sales-undermine-collections/
+  - Collections teams chase customers without a reliable priority queue | /discovery/collections-teams-chase-customers-without-a-priority-queue/
+  - Disputes are tracked separately from invoice status | /discovery/why-invoice-disputes-live-in-email-while-the-ledger-says-overdue/
 summary: Sales updates a buyer's email in the CRM, finance keeps invoicing the old one. Why two customer records drift apart, what it costs in collections, and how to decide which system owns each field.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Automation
 sources:
-  - https://learn.microsoft.com/en-us/connectors/overview | https://learn.microsoft.com/en-us/connectors/overview
-  - https://learn.microsoft.com/en-us/connectors/custom-connectors/create-webhook-trigger | https://learn.microsoft.com/en-us/connectors/custom-connectors/create-webhook-trigger
-  - https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults | https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults
+  - Connectors overview | https://learn.microsoft.com/en-us/connectors/overview
+  - Use a webhook as a trigger for Azure Logic Apps and Power Automate | https://learn.microsoft.com/en-us/connectors/custom-connectors/create-webhook-trigger
+  - Handle transient faults recommendation for Power Platform workloads - Power Platform | https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults
+related:
+  - What should be automated inside a CRM? | /insights/crm-tasks-worth-automating-first/
+  - What should never be automated inside a CRM? | /insights/crm-actions-that-should-stay-with-a-person/
+  - The difference between necessary human work and avoidable manual work | /insights/the-difference-between-necessary-human-work-and-avoidable-manual-work/
 summary: When one automated process touches a CRM, an accounting package, a shared drive and a messaging tool, the hard part is the joins. How to design cross-application automation that stays reliable.
 layout: plain
 ---

@@ -13,10 +13,14 @@ problem_domain: Cloud, Infrastructure & Platform Operations
 problem_owner: Infrastructure or cloud platform lead
 budget_owner: CIO, CTO or CFO
 sources:
-  - https://csrc.nist.gov/pubs/sp/800/41/r1/final | https://csrc.nist.gov/pubs/sp/800/41/r1/final
-  - https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html | https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html
-  - https://docs.cloud.google.com/network-intelligence-center/docs/firewall-insights/concepts/overview | https://docs.cloud.google.com/network-intelligence-center/docs/firewall-insights/concepts/overview
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - SP 800-41 Rev. 1, Guidelines on Firewalls and Firewall Policy - CSRC | https://csrc.nist.gov/pubs/sp/800/41/r1/final
+  - Control traffic to your AWS resources using security groups - Amazon Virtual Private Cloud | https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html
+  - Firewall Insights overview - Network Intelligence Center - Firewall Insights - Google Cloud Documentation | https://docs.cloud.google.com/network-intelligence-center/docs/firewall-insights/concepts/overview
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - Why manual changes keep bypassing your infrastructure-as-code | /discovery/manual-changes-bypass-infrastructure-as-code/
+  - When your cloud accounts reflect history instead of who owns what | /discovery/cloud-accounts-structured-by-history-not-ownership/
+  - When test and production environments quietly stop matching | /discovery/when-test-and-production-environments-quietly-stop-matching/
 summary: Every project adds network access rules and almost none are removed. How rule sets grow beyond anyone's understanding, what that costs when a compliance review asks for justification, and how to bring them back under control.
 layout: plain
 ---

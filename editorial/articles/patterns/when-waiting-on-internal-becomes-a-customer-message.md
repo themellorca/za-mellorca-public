@@ -14,8 +14,12 @@ observable_condition: Customer-facing staff regularly tell customers that their 
 primary_identification: Invisible internal dependencies: work that depends on another team leaves the customer queue but enters no visible internal queue with an owner or response time.
 commercial_value_dimensions: Customer experience, retention, service team capacity and response time
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
-  - https://learn.microsoft.com/en-us/power-automate/approvals-howto | https://learn.microsoft.com/en-us/power-automate/approvals-howto
+  - Configure service-level agreements in Dynamics 365 Customer Service | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
+  - How to - Top scenarios with approval flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/approvals-howto
+related:
+  - When client onboarding starts with a chain of emails | /patterns/when-client-onboarding-starts-with-a-chain-of-emails/
+  - When client onboarding becomes a growth constraint | /patterns/when-client-onboarding-becomes-a-growth-constraint/
+  - Why does winning a customer create an internal scramble? | /patterns/why-does-winning-a-customer-create-an-internal-scramble/
 summary: Service staff keep telling customers they are waiting on another team. Why that sentence is a sign of an internal queue nobody can see, and how to make it visible and owned.
 layout: plain
 ---

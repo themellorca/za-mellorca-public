@@ -14,8 +14,12 @@ observable_condition: Probation periods end without a review, annual reviews sli
 primary_identification: Passive people dates: important employment dates are stored as data in payroll records and spreadsheets but have no owner, lead time or trigger attached.
 commercial_value_dimensions: Labour relations risk, retention, management quality, operational and safety compliance, and HR capacity
 sources:
-  - https://acts.co.za/news/blog/2025/10/code-good-practice-dismissal-2025 | https://acts.co.za/news/blog/2025/10/code-good-practice-dismissal-2025
-  - https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
+  - New Code of Good Practice on Dismissal Effective September 2025 | https://acts.co.za/news/blog/2025/10/code-good-practice-dismissal-2025
+  - Run a cloud flow on a schedule in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
+related:
+  - When offboarding leaves digital access behind | /patterns/when-offboarding-leaves-digital-access-behind/
+  - When staff need to ask who approves what | /patterns/when-staff-need-to-ask-who-approves-what/
+  - Why does hiring someone create so much internal admin? | /patterns/why-does-hiring-someone-create-so-much-internal-admin/
 summary: A probation period ends without a decision, a performance review slips by six months, a contract renewal date passes unnoticed. Why people dates get missed.
 layout: plain
 ---

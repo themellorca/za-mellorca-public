@@ -15,8 +15,12 @@ human_dividend: Time and access: shorter routes that ask only for what is needed
 trade_off: Some information is legally required; fewer checks can mean more errors or fraud; simplifying takes design effort; assisted routes cost staff time.
 epistemic_state: HYPOTHESISED: reasoned from W3C cognitive accessibility guidance and the GOV.UK Service Manual, not from measured drop-off in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.w3.org/TR/coga-usable/ | https://www.w3.org/TR/coga-usable/
-  - https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction | https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction
+  - Making Content Usable for People with Cognitive and Learning Disabilities | https://www.w3.org/TR/coga-usable/
+  - Making your service accessible: an introduction | https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction
+related:
+  - Why Removing a Step Can Matter More Than Adding a Feature | /moments/why-removing-a-step-can-matter-more-than-adding-a-feature/
+  - When a Simple Change Needs Three Departments | /moments/when-a-simple-change-needs-sign-off-from-three-departments/
+  - Why the Best Process Is the One People Don't Notice | /moments/why-the-best-process-is-the-one-people-dont-notice/
 summary: Every extra step, password and remembered detail filters people out. Those who drop away are often tired, unwell, busy or new, not unwilling. How small businesses can see who their friction excludes.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: AI in Business Operations
 sources:
-  - https://artificialintelligenceact.eu/article/14/ | https://artificialintelligenceact.eu/article/14/
-  - https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html | https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Article 14: Human Oversight - EU Artificial Intelligence Act | https://artificialintelligenceact.eu/article/14/
+  - Artificial Intelligence Playbook for the UK Government (HTML) | https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+related:
+  - Why AI Pilots Do Not Automatically Become Business Operations | /insights/why-ai-pilots-do-not-automatically-become-business-operations/
+  - What Existing Systems Need to Change Before AI Can Scale | /insights/what-existing-systems-need-to-change-before-ai-can-scale/
+  - Why work gets lost between teams | /insights/why-work-gets-lost-between-teams/
 summary: Putting a person beside an AI or automated system is only half the design. How to shape the reviewer's job itself: volume, pacing, information, authority, skills and feedback.
 layout: plain
 ---

@@ -8,6 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { join, resolve } from 'node:path';
 import process from 'node:process';
 import { fileURLToPath } from 'node:url';
+import { TOPIC_FAQS, faqText } from './topic-faqs.mjs';
 
 export const HUBS = [['insights', 'Insights'], ['impact', 'Impact'], ['patterns', 'Patterns'], ['discovery', 'Discovery'], ['moments', 'Mellorca Moments']];
 
@@ -181,6 +182,17 @@ function page({ title, description, canonical, current = 'topics', body }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${html(title)}</title><meta name="description" content="${attr(description)}"><link rel="canonical" href="${canonical}"><link rel="stylesheet" href="/assets/css/site.css"></head><body data-current="${current}"><div data-site-header></div><main id="main">${body}</main><div data-site-footer></div><script src="/assets/js/site.js" defer></script></body></html>`;
 }
 
+function faqSection(topic) {
+  const faqs = TOPIC_FAQS[topic.slug] || [];
+  if (!faqs.length) return '';
+  const items = faqs.map(item => {
+    const link = item.service ? ` Related Mellorca service: <a href="${item.service[0]}">${html(item.service[1])}</a>.` : '';
+    return `<details class="faq-item"><summary>${html(item.q)}</summary><div class="faq-answer"><p>${html(item.a)}${link}</p></div></details>`;
+  }).join('');
+  const data = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: faqText(item) } })) };
+  return `<section class="section" data-faq><div class="shell"><div class="section-head"><div><div class="eyebrow">Common questions</div><h2>${html(topic.name)}: common questions.</h2></div></div><div class="faq-list">${items}</div></div><script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script></section>`;
+}
+
 export function topicPage(topic, items) {
   const others = TOPICS.filter(other => other.slug !== topic.slug).map(other => `<a class="tag" href="/topics/${other.slug}/">${html(other.name)}</a>`).join('');
   const sections = HUBS.map(([hub, hubName]) => {
@@ -188,7 +200,7 @@ export function topicPage(topic, items) {
     if (!list.length) return '';
     return `<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">${hubName}</div><h2>${list.length} ${list.length === 1 ? 'article' : 'articles'} from ${hubName}</h2></div></div><div class="grid grid-2">${list.map(card).join('')}</div></div></section>`;
   }).join('');
-  const body = `<section class="detail-hero"><div class="shell"><div class="eyebrow"><a href="/topics/">Topics</a></div><h1>${html(topic.title)}</h1><p class="lead">${html(topic.intro)}</p></div></section>${sections}<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">More topics</div><h2>Explore another problem area.</h2></div><p class="section-intro">Facing something specific in your own business? <a href="/contact/">Tell Mellorca what is happening</a> and we will point you to the right starting point.</p></div><div class="tag-row">${others}</div></div></section>`;
+  const body = `<section class="detail-hero"><div class="shell"><div class="eyebrow"><a href="/topics/">Topics</a></div><h1>${html(topic.title)}</h1><p class="lead">${html(topic.intro)}</p></div></section>${sections}${faqSection(topic)}<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">More topics</div><h2>Explore another problem area.</h2></div><p class="section-intro">Facing something specific in your own business? <a href="/contact/">Tell Mellorca what is happening</a> and we will point you to the right starting point.</p></div><div class="tag-row">${others}</div></div></section>`;
   return page({ title: `${topic.title} | Mellorca`, description: topic.description, canonical: `${SITE_URL}/topics/${topic.slug}/`, body });
 }
 

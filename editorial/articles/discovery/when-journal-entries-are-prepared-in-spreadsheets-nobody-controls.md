@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial controller or finance operations lead
 budget_owner: CFO
 sources:
-  - https://learn.microsoft.com/dynamics365/business-central/ui-work-general-journals | https://learn.microsoft.com/dynamics365/business-central/ui-work-general-journals
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows
+  - Working with general journals to post directly to G/L - Business Central | https://learn.microsoft.com/dynamics365/business-central/ui-work-general-journals
+  - Approve or reject documents in workflows - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows
+related:
+  - Finance waits for operational teams to email the final numbers | /discovery/finance-waits-for-operations-to-email-the-final-numbers/
+  - Firewall rules pile up until nobody can explain why they exist | /discovery/firewall-rules-pile-up-until-nobody-can-explain-them/
+  - Human exception queues grow faster than automated throughput | /discovery/human-exception-queues-grow-faster-than-automated-throughput/
 summary: Accruals, allocations and corrections are calculated in personal workbooks and pasted or uploaded into the ledger. Why that weakens the close, what an auditor sees, and how to bring journals back under control.
 layout: plain
 ---

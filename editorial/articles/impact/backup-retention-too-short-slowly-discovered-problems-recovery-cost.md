@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: Backups and recycle bins keep data for too short a period to recover from problems that are discovered weeks or months later
 primary_cost_mechanism: Permanent loss of data that must be recreated by hand, disputes and claims that cannot be defended without records, recovery to an already-damaged state after slow ransomware or corruption, and compliance exposure for records that should have been kept
 sources:
-  - https://learn.microsoft.com/en-us/sharepoint/restore-deleted-site-collection | https://learn.microsoft.com/en-us/sharepoint/restore-deleted-site-collection
-  - https://www.cisa.gov/stopransomware/ransomware-guide | https://www.cisa.gov/stopransomware/ransomware-guide
+  - Restore deleted sites - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/restore-deleted-site-collection
+  - #StopRansomware Guide - CISA | https://www.cisa.gov/stopransomware/ransomware-guide
+related:
+  - Backups nobody has tested: The cost when recovery fails | /impact/backups-never-tested-restore-financial-cost/
+  - How long until we are back? The cost of not knowing your recovery time | /impact/not-knowing-recovery-time-after-major-outage-unplanned-downtime-cost/
+  - Servers Backed Up, Cloud Apps Exposed: The Cost of Half a Backup Plan | /impact/servers-backed-up-saas-cloud-application-data-unprotected-incomplete-backup-cost/
 summary: A backup that only reaches back two weeks cannot fix a problem discovered after six. Deleted folders, corrupted records and quiet ransomware often surface late, and short retention turns them into permanent losses.
 layout: plain
 ---

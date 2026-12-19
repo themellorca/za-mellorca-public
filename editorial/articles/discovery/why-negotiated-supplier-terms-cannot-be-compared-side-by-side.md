@@ -13,9 +13,13 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Commercial or procurement manager, supported by legal or a contracts administrator
 budget_owner: Financial director or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchase-price-discount-payment-agreements | https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchase-price-discount-payment-agreements
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-agreements | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-agreements
-  - https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/contract | https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/contract
+  - Record special purchase prices and discounts - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchase-price-discount-payment-agreements
+  - Purchase agreements - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-agreements
+  - Contract data extraction – Document Intelligence - Foundry Tools | https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/contract
+related:
+  - Supplier insurance and compliance papers tracked by hand expire without anyone noticing | /discovery/supplier-insurance-and-compliance-documents-expire-when-tracked-by-hand/
+  - Contract amendments filed apart from the agreement they change | /discovery/contract-amendments-filed-apart-from-the-agreement-they-change/
+  - Why the non-standard clauses you agreed to vanish after signature | /discovery/why-the-non-standard-clauses-you-agreed-to-vanish-after-signature/
 summary: Prices, discounts and payment days are negotiated carefully and then filed as documents. How to turn supplier terms into comparable records before the next consolidation or price review.
 layout: plain
 ---

@@ -13,10 +13,14 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Commercial manager or contracts administrator, with the operations or sales team preparing agreements
 budget_owner: Financial director, managing director or general counsel
 sources:
-  - https://learn.microsoft.com/en-us/connectors/wordonlinebusiness/ | https://learn.microsoft.com/en-us/connectors/wordonlinebusiness/
-  - https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/templates/ | https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/templates/
-  - https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/tabs/data-replication/ | https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/tabs/data-replication/
-  - https://www.gov.za/documents/electronic-communications-and-transactions-act | https://www.gov.za/documents/electronic-communications-and-transactions-act
+  - Word Online (Business) - Connectors | https://learn.microsoft.com/en-us/connectors/wordonlinebusiness/
+  - Templates - Docusign - Documentation | https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/templates/
+  - Data replication - Docusign - Documentation | https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/tabs/data-replication/
+  - Electronic Communications and Transactions Act 25 of 2002 - South African Government | https://www.gov.za/documents/electronic-communications-and-transactions-act
+related:
+  - Contract details typed again into the CRM and the ERP, and why the copies drift | /discovery/contract-details-typed-again-into-the-crm-and-the-erp/
+  - Nobody owns the obligations that start after a contract is signed | /discovery/nobody-owns-the-obligations-that-start-after-a-contract-is-signed/
+  - Service levels promised in contracts that nobody turns into daily work | /discovery/service-levels-promised-in-contracts-that-nobody-turns-into-daily-work/
 summary: The wording of routine agreements never changes, yet each copy is prepared by retyping names, fees and dates. How to generate standard agreements from the data you already hold.
 layout: plain
 ---

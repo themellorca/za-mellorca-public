@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: Employees who change roles keep the access from their previous jobs because role changes never trigger a review of what should be removed
 primary_cost_mechanism: Segregation-of-duties failures and payment fraud exposure, extra audit testing and findings, larger impact when a long-serving account is compromised, and POPIA safeguard gaps
 sources:
-  - https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
-  - https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
+  - Identity and access management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - Suppliers With Broad System Access: The Cost When One of Them Is Breached | /impact/third-party-suppliers-broad-access-business-systems-supplier-security-exposure-cost/
+  - No Clear Way to Report a Suspicious Email: The Cost of Slower Detection | /impact/no-process-reporting-suspicious-emails-security-incidents-slower-detection-damage-cost/
+  - One Click, Real Rands: What Weak Phishing Awareness Costs a Business | /impact/employees-clicking-fraudulent-links-weak-security-awareness-phishing-fraud-interruption-cost/
 summary: When staff are promoted, transferred or moved between teams, new access is added but old access rarely goes. Over time, long-serving employees can reach far more than any single job requires.
 layout: plain
 ---

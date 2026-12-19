@@ -10,8 +10,12 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Data Management
 sources:
-  - https://support.microsoft.com/en-us/office/database-design-basics-eb2159cf-1e30-401a-8084-bd4f9c9ca1f5 | https://support.microsoft.com/en-us/office/database-design-basics-eb2159cf-1e30-401a-8084-bd4f9c9ca1f5
-  - https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description | https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description
+  - Database design basics - Microsoft Support | https://support.microsoft.com/en-us/office/database-design-basics-eb2159cf-1e30-401a-8084-bd4f9c9ca1f5
+  - Database normalization description | https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description
+related:
+  - How to Choose Where Business Data Should Live | /insights/how-to-choose-where-business-data-should-live/
+  - How to design retries without creating duplicate work | /insights/how-to-design-retries-without-creating-duplicate-work/
+  - Why Required Fields Do Not Automatically Create Good Data | /insights/why-required-fields-do-not-automatically-create-good-data/
 summary: When a spreadsheet becomes a database, a little design goes a long way. How to choose tables, keys, relationships, field types and rules for a small business database that stays clean.
 layout: plain
 ---

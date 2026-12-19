@@ -14,9 +14,13 @@ observable_condition: Delivery teams begin work for new clients from a forwarded
 primary_identification: No handoff standard: the business has not defined what a complete operational handoff contains or who accepts it, so delivery starts from fragments.
 commercial_value_dimensions: Service quality, delivery margin, rework capacity, scope control and client retention
 sources:
-  - https://www.lean.org/lexicon-terms/standardized-work/ | https://www.lean.org/lexicon-terms/standardized-work/
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Standardized Work - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/standardized-work/
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - When Compliance Documents Become an Onboarding Bottleneck | /patterns/when-compliance-documents-become-a-client-onboarding-bottleneck/
+  - When client onboarding starts with a chain of emails | /patterns/when-client-onboarding-starts-with-a-chain-of-emails/
+  - Why High-Touch Service Often Hides Low-Value Manual Work | /patterns/why-high-touch-service-often-hides-low-value-manual-work/
 summary: Delivery teams often start work from a forwarded email and a short conversation. Why starting without a defined operational handoff creates rework, scope disputes and uneven service.
 layout: plain
 ---

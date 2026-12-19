@@ -15,7 +15,11 @@ primary_identification: Manager-as-router: work status, priorities and ownership
 commercial_value_dimensions: Management capacity, supervision cost, decision speed, improvement capacity and manager retention
 sources:
   - https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work | https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work
-  - https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities | https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities
+  - How to Define Team Roles and Responsibilities - Atlassian | https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities
+related:
+  - Why a manual process gets harder to run every time volume grows | /patterns/why-a-manual-process-gets-harder-to-run-every-time-volume-grows/
+  - When growth makes the business feel less efficient | /patterns/when-growth-makes-the-business-feel-less-efficient/
+  - Why does revenue growth always require more admin staff? | /patterns/why-revenue-growth-requires-more-admin-staff/
 summary: A manager who once spent most of the day on the work now spends it relaying updates, answering questions and lining people up. Why coordination swallows management time.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: Employees collect paper slips, fill in claim forms or spre
 primary_identification: Handling-heavy claim design: receipt capture, policy checks, approval, VAT treatment and ledger capture are separate manual steps performed by different people, so a small expense passes through many hands.
 commercial_value_dimensions: Finance capacity, staff time, VAT recovery, spend control, record-keeping compliance and employee experience
 sources:
-  - https://www.sars.gov.za/businesses-and-employers/record-keeping/ | https://www.sars.gov.za/businesses-and-employers/record-keeping/
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/expense-management/expense-management-overview | https://learn.microsoft.com/en-us/dynamics365/business-central/expense-management/expense-management-overview
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+  - Expense Management Overview in Business Central - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/expense-management/expense-management-overview
+related:
+  - When finance teams become data clean-up teams | /patterns/when-finance-teams-become-data-clean-up-teams/
+  - Why does sending an invoice require so much work? | /patterns/why-sending-an-invoice-requires-so-much-work/
+  - Why supplier invoices still need so many hands before they are paid | /patterns/why-supplier-invoices-still-need-so-many-hands-before-they-are-paid/
 summary: Staff photograph slips, managers sign forms they barely read and finance retypes everything at month end. Why expense claims cost so much effort for small amounts, and how to redesign them.
 layout: plain
 ---

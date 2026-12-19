@@ -13,8 +13,12 @@ commercial_domain: Human Resources
 primary_pain: Leave is requested through messages, approved informally and tracked in spreadsheets, so balances, approvals and team cover are unreliable
 primary_cost_mechanism: HR and manager time reconciling balances and resolving disputes, payroll errors on leave pay and termination payouts, overtime and lost output when too many people are away at once, and exposure when leave and sick leave records cannot support statutory obligations
 sources:
-  - https://www.westerncape.gov.za/basic-conditions-employment-act | https://www.westerncape.gov.za/basic-conditions-employment-act
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - The Basic Conditions of Employment Act | https://www.westerncape.gov.za/basic-conditions-employment-act
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+related:
+  - Equipment Not Returned When Staff Leave: The Cost of Lost Company Assets | /impact/company-equipment-not-recovered-when-employees-leave-asset-loss-cost/
+  - Too Many Project Meetings Because Nothing Else Shows Status: The Payroll Cost | /impact/project-meetings-multiply-when-status-is-not-visible-coordination-payroll-cost/
+  - Who Approved That Payment? The Cost of Supplier Payments With No Trail | /impact/supplier-payments-without-clear-approval-trail-fraud-audit-cost/
 summary: Leave requested in a chat message, approved verbally and recorded later in a spreadsheet produces disputes over balances, payroll errors and weeks when too many people are away at once.
 layout: plain
 ---

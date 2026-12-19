@@ -13,8 +13,12 @@ commercial_domain: Cloud and Infrastructure
 primary_pain: Old on-premises servers stay in service only because nobody has scheduled or owned the migration planning
 primary_cost_mechanism: Rising maintenance and support fees for ageing hardware and software, paid extended security updates or unpatched exposure after end of support, emergency migration at premium rates after a failure, and staff time lost to slow and unreliable systems
 sources:
-  - https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016 | https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migrate/plan-migration | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migrate/plan-migration
+  - Windows Server 2016 - Microsoft Lifecycle | https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016
+  - Plan your migration - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migrate/plan-migration
+related:
+  - Paying All Year for the Busiest Week: The Cost of Infrastructure Sized for Peaks | /impact/infrastructure-sized-for-rare-peak-demand-all-year-unused-capacity-cost/
+  - Paying Twice for Hosting: The Cost of Duplicated Environments | /impact/duplicated-hosting-environments-consolidation-infrastructure-cost/
+  - Premium Cloud Tiers for Modest Workloads: The Cost of Overengineering | /impact/premium-cloud-services-workloads-that-do-not-need-them-overengineering-cost/
 summary: Many businesses still run on-premises servers not because they decided to, but because nobody scheduled the planning. With Windows Server 2016 reaching the end of extended support in January 2027, the delay now has a date.
 layout: plain
 ---

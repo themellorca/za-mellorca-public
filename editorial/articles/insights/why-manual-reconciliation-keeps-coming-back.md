@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Data Quality
 sources:
-  - https://www.xero.com/uk/accounting-software/bank-reconciliation/ | https://www.xero.com/uk/accounting-software/bank-reconciliation/
-  - https://www.lean.org/lexicon-terms/5-whys/ | https://www.lean.org/lexicon-terms/5-whys/
-  - https://www.sars.gov.za/businesses-and-employers/record-keeping/ | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+  - Bank Reconciliation Software for Small Businesses | https://www.xero.com/uk/accounting-software/bank-reconciliation/
+  - 5 Whys - What is it? - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/5-whys/
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+related:
+  - Why More Fields Usually Do Not Fix Data Quality | /insights/why-more-fields-usually-do-not-fix-data-quality/
+  - How Manual Data Entry Creates Downstream Problems | /insights/how-one-typing-error-becomes-a-disputed-invoice-and-a-wrong-report/
+  - How to Clean Data Without Creating a Never-Ending Cleanup Project | /insights/how-to-clean-data-without-creating-a-never-ending-cleanup-project/
 summary: Businesses automate bank and account matching, then find staff back in spreadsheets within months. The upstream causes that make reconciliation return, and how to fix them at the source.
 layout: plain
 ---

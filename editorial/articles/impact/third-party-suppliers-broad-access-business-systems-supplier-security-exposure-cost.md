@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: Outside suppliers hold administrator-level or business-wide access far beyond the systems their contracts cover, often through shared logins and always-on remote tools
 primary_cost_mechanism: Supplier compromises that spread across the whole environment, larger investigation and rebuild costs, backups put at risk, POPIA operator-contract gaps and lost accountability for changes
 sources:
-  - https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a
-  - https://www.ncsc.gov.uk/collection/10-steps/supply-chain-security | https://www.ncsc.gov.uk/collection/10-steps/supply-chain-security
-  - https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/ | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
+  - Protecting Against Malicious Use of Remote Monitoring and Management Software - CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a
+  - Supply chain security | https://www.ncsc.gov.uk/collection/10-steps/supply-chain-security
+  - Section 21 Security measures regarding information processed by operator - POPIA | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
+related:
+  - Access That Follows Staff Between Roles: The Cost of Permissions Piling Up | /impact/access-rights-not-reviewed-employees-change-roles-permission-accumulation-cost/
+  - Sensitive files open to everyone: The cost of permissions nobody manages | /impact/sensitive-files-open-to-everyone-unmanaged-permissions-overexposure-privacy-cost/
+  - Unapproved Apps on Work Devices: The Security and Support Cost of Free Software | /impact/employees-installing-unapproved-applications-work-devices-uncontrolled-software-security-support-cost/
 summary: IT providers, resellers and developers often hold far more access than their work requires. When one supplier account is compromised, that breadth decides how much of the business is affected.
 layout: plain
 ---

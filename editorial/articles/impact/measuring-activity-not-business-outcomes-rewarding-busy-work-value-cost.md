@@ -13,8 +13,12 @@ commercial_domain: Management
 primary_pain: Staff and teams are targeted, paid or praised on counts of activity such as calls, tickets, visits or hours rather than on the results the business needs
 primary_cost_mechanism: Payroll and commission spent on activity that does not create revenue or retention, rework and customer churn from rushed work, and management time spent defending numbers instead of improving results
 sources:
-  - https://www.gov.uk/service-manual/measuring-success/measuring-service-benefits | https://www.gov.uk/service-manual/measuring-success/measuring-service-benefits
-  - https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+  - Measuring the benefits of your service | https://www.gov.uk/service-manual/measuring-success/measuring-service-benefits
+  - How to set performance metrics for your service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+related:
+  - Meeting Decisions Never Recorded: The Cost of Debating Them Again | /impact/meeting-decisions-not-recorded-repeated-debate-lost-context-cost/
+  - Fixing avoidable mistakes instead of serving customers: The cost of rework | /impact/fixing-preventable-mistakes-rework-customer-time-cost/
+  - Why Deals Are Lost: The Cost of Not Knowing | /impact/not-knowing-why-deals-are-lost-unmanaged-sales-process-cost/
 summary: Calls made, tickets closed and hours logged are easy to count, so they become the targets. When pay and praise follow those counts, staff deliver more activity and the business does not necessarily earn more.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Automation
 sources:
-  - https://sre.google/sre-book/simplicity/ | https://sre.google/sre-book/simplicity/
-  - https://learn.microsoft.com/en-us/power-automate/disable-flow | https://learn.microsoft.com/en-us/power-automate/disable-flow
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Google SRE - Operational Simplicity: Stability and Agility | https://sre.google/sre-book/simplicity/
+  - Turn a flow on or off, and delete a flow - Power Automate | https://learn.microsoft.com/en-us/power-automate/disable-flow
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - What Should Happen When an Automation Fails? | /insights/what-should-happen-when-an-automation-fails/
+  - How to Test a Business Automation Before It Goes Live | /insights/how-to-test-a-business-automation-before-it-goes-live/
+  - Why automation projects fail after the demo | /insights/why-automations-that-worked-in-the-demo-stop-working-in-production/
 summary: Automations outlive the processes they were built for. The signs that one should be switched off, and a safe sequence for retiring it without losing data, access control or work in flight.
 layout: plain
 ---

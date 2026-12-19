@@ -13,8 +13,12 @@ commercial_domain: Information Security
 primary_pain: Sensitive files and folders stay open to the whole company, or to anyone with a link, because setting and maintaining proper permissions feels too difficult
 primary_cost_mechanism: Privacy breach response and notification work, regulatory exposure, internal disclosure of pay and personal data, leaked client and pricing information, and higher clean-up effort when access is finally restricted
 sources:
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off | https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Manage sharing settings for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off
+related:
+  - Suppliers With Broad System Access: The Cost When One of Them Is Breached | /impact/third-party-suppliers-broad-access-business-systems-supplier-security-exposure-cost/
+  - Unapproved Apps on Work Devices: The Security and Support Cost of Free Software | /impact/employees-installing-unapproved-applications-work-devices-uncontrolled-software-security-support-cost/
+  - Remote Access Without Strong Controls: The Risk of Exposing Internal Systems | /impact/remote-access-tools-without-strong-security-controls-exposed-internal-systems-financial-risk/
 summary: Payroll sheets, ID copies and client contracts often sit in folders the whole company can open, because tightening permissions feels like too much work. The exposure stays invisible until a leak, a departing employee or an AI assistant surfaces it.
 layout: plain
 ---

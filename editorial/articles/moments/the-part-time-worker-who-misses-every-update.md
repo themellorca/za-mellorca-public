@@ -15,8 +15,12 @@ human_dividend: Predictability: a written change log read at the start of every 
 trade_off: Logs need discipline and can become unread walls of text; sensitive decisions do not belong there; moving meetings inconveniences others; written notes do not carry all context; logs must not create after-hours reading duties.
 epistemic_state: HYPOTHESISED: reasoned from HSE change-management guidance and UK part-time worker guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/change.htm | https://www.hse.gov.uk/stress/standards/change.htm
-  - https://www.gov.uk/part-time-worker-rights | https://www.gov.uk/part-time-worker-rights
+  - Management Standards - Change - HSE | https://www.hse.gov.uk/stress/standards/change.htm
+  - Part-time workers' rights | https://www.gov.uk/part-time-worker-rights
+related:
+  - When rural connectivity decides who can work remotely | /moments/when-a-weak-signal-decides-who-gets-flexible-work/
+  - Why Shift Workers Can't Reach Office-Hours Services | /moments/why-shift-workers-cant-reach-office-hours-services/
+  - Why Language Barriers Show Up in Software Choices | /moments/why-language-barriers-show-up-in-the-software-a-business-chooses/
 summary: When decisions are announced in a Monday huddle, colleagues who work other days learn about them through mistakes. A simple written change log gives part-time staff the same footing as everyone else.
 layout: plain
 ---

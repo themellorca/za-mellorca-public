@@ -96,3 +96,21 @@ test('pages advertise the site feed, and hub pages their hub feed, once', () => 
   assert.equal((about.match(/application\/rss\+xml/g) || []).length, 1);
   assert.equal((renderSeo(html, '/insights/cash-flow/').match(/application\/rss\+xml/g) || []).length, 2);
 });
+
+test('every topic page has common questions whose structured data matches the visible text', async () => {
+  const { TOPIC_FAQS, faqText } = await import('./topic-faqs.mjs');
+  for (const topic of TOPICS) {
+    const faqs = TOPIC_FAQS[topic.slug];
+    assert.ok(faqs && faqs.length >= 3, `${topic.slug} needs at least three common questions`);
+    const page = readFileSync(`website/topics/${topic.slug}/index.html`, 'utf8');
+    const json = page.match(/<script type="application\/ld\+json">(\{"@context":"https:\/\/schema.org","@type":"FAQPage"[^<]*\})<\/script>/);
+    assert.ok(json, `${topic.slug} has no FAQPage data`);
+    const data = JSON.parse(json[1]);
+    assert.deepEqual(data.mainEntity.map(q => q.name), faqs.map(f => f.q));
+    assert.deepEqual(data.mainEntity.map(q => q.acceptedAnswer.text), faqs.map(faqText));
+    for (const f of faqs) {
+      assert.ok(page.includes(`<summary>${f.q}</summary>`), `${topic.slug}: question not visible: ${f.q}`);
+      if (f.service) assert.ok(existsSync(`website${f.service[0]}index.html`), `${f.service[0]} does not exist`);
+    }
+  }
+});

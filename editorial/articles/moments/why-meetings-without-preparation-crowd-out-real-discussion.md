@@ -15,8 +15,12 @@ human_dividend: Presence and time: updates are read beforehand, the meeting is s
 trade_off: Preparation moves work rather than removing it; written updates suit some people more than others; smaller invite lists can feel exclusive; old habits return without a firm chair.
 epistemic_state: HYPOTHESISED: reasoned from published management research and workplace health guidance, not from measured meeting time in South African organisations; the worked example is illustrative.
 sources:
-  - https://sloanreview.mit.edu/article/the-science-and-fiction-of-meetings/ | https://sloanreview.mit.edu/article/the-science-and-fiction-of-meetings/
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
+  - The Science and Fiction of Meetings | https://sloanreview.mit.edu/article/the-science-and-fiction-of-meetings/
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+related:
+  - The Manager Too Busy With Reports to Talk to People | /moments/the-manager-too-busy-with-reports-to-talk-to-the-people-they-manage/
+  - When Customer History Lets Staff Be Human Again | /moments/when-customer-history-lets-staff-be-human-again/
+  - When Remote Work Means Missing the Quiet Conversations | /moments/when-remote-work-means-missing-the-quiet-conversations/
 summary: When nobody has read anything before a meeting, the first half becomes a briefing and the real conversation never starts. How a little preparation gives meetings back to the people in the room.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Head of procurement or operations manager
 budget_owner: CFO or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+  - Purchasing policies overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
+  - Purchase requisition overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+related:
+  - Why departments buy overlapping software for the same capability | /discovery/departments-buy-overlapping-software-for-the-same-capability/
+  - When teams consume events without knowing their delivery guarantees | /discovery/event-consumers-do-not-know-the-delivery-guarantees/
+  - Signed agreements are scattered across inboxes and shared drives | /discovery/why-signed-agreements-end-up-scattered-and-how-to-gather-them/
 summary: Procurement receives requests that say what someone wants but not why, how much, from whom or against which budget. Why incomplete requests stall buying, and how to define what a request must contain before it is submitted.
 layout: plain
 ---

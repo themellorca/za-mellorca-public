@@ -14,8 +14,12 @@ observable_condition: Stock sheets, production schedules and rosters are emailed
 primary_identification: File-as-message: shared operational data has no agreed live home, so copies are distributed by email, which also serves as the change notification.
 commercial_value_dimensions: Operational accuracy, reconciliation time, decision speed and control of personal information
 sources:
-  - https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07 | https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Share files and folders in Microsoft OneDrive - Microsoft Support | https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - The hidden risk of one file controlling an operation | /patterns/the-hidden-risk-of-one-file-controlling-an-operation/
+  - Why is your most important process running in Excel? | /patterns/why-your-most-important-process-is-running-in-excel/
+  - Why teams build spreadsheets after the business buys enterprise software | /patterns/why-teams-build-spreadsheets-after-the-business-buys-enterprise-software/
 summary: Stock sheets, job lists and rosters travel as email attachments, and every reply creates a new copy. Why information that many people need ends up emailed as files.
 layout: plain
 ---

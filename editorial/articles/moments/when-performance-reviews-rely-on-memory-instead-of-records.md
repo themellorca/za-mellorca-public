@@ -15,9 +15,13 @@ human_dividend: Predictability: reviews draw on a year of shared dated notes, so
 trade_off: Logs need discipline; fault-only records feel like surveillance; output numbers miss context; notes about people carry privacy obligations.
 epistemic_state: HYPOTHESISED: reasoned from labour and privacy legislation and workplace feedback guidance, not from studies of review practice in South African firms; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/labour-relations-act | https://www.gov.za/documents/labour-relations-act
-  - https://www.gov.za/documents/protection-personal-information-act | https://www.gov.za/documents/protection-personal-information-act
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
+  - Labour Relations Act 66 of 1995 - South African Government | https://www.gov.za/documents/labour-relations-act
+  - Protection of Personal Information Act 4 of 2013 - South African Government | https://www.gov.za/documents/protection-personal-information-act
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+related:
+  - When commission disputes come from bad data | /moments/when-commission-disputes-come-from-bad-data/
+  - Why Audit Trails Protect People, Not Just Companies | /moments/why-audit-trails-protect-people-not-just-companies/
+  - The Payslip Error That Damages Trust for Months | /moments/the-payslip-error-that-damages-trust-for-months/
 summary: A year of work, judged by what a manager happens to remember in a one-hour meeting. When performance reviews rest on memory, recent events and loud moments win. How simple records make reviews fairer.
 layout: plain
 ---

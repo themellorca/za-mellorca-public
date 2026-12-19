@@ -14,9 +14,13 @@ observable_condition: Customers phone, email and message more than once per orde
 primary_identification: Status silence: picking, dispatch and delivery events are not captured as they happen, so they cannot be pushed to customers and must be investigated on request.
 commercial_value_dimensions: Sales and dispatch capacity, customer experience, delivery efficiency and proof-of-delivery to cash
 sources:
-  - https://help.shopify.com/en/manual/fulfillment/setup/order-status-page | https://help.shopify.com/en/manual/fulfillment/setup/order-status-page
-  - https://learn.microsoft.com/en-us/power-automate/overview-cloud | https://learn.microsoft.com/en-us/power-automate/overview-cloud
-  - https://learn.microsoft.com/en-us/power-automate/triggers-introduction | https://learn.microsoft.com/en-us/power-automate/triggers-introduction
+  - Order status page | https://help.shopify.com/en/manual/fulfillment/setup/order-status-page
+  - Overview of cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+  - Triggers - Power Automate | https://learn.microsoft.com/en-us/power-automate/triggers-introduction
+related:
+  - When Order Exceptions Are Managed in Email | /patterns/when-order-exceptions-are-managed-in-email/
+  - Why returns become a cross-department investigation | /patterns/why-returns-become-a-cross-department-investigation/
+  - The Pattern Behind Repeated “Please Confirm Receipt” Messages | /patterns/the-pattern-behind-repeated-please-confirm-receipt-messages/
 summary: Customers phone, email and message to ask where their delivery is, often more than once per order. Why the questions keep coming and what they reveal about fulfilment.
 layout: plain
 ---

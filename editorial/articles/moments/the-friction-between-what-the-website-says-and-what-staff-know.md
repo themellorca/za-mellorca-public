@@ -15,9 +15,13 @@ human_dividend: Predictability: public information matches what staff will say, 
 trade_off: Channels need an owner; many profiles are harder to maintain; listing edits may be reviewed before going live; published prices reduce flexibility.
 epistemic_state: HYPOTHESISED: reasoned from consumer law purpose, vendor documentation and workplace role guidance, not from measured website accuracy; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
-  - https://support.google.com/business/answer/3039617 | https://support.google.com/business/answer/3039617
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+  - Edit your Business Profile - Google Business Profile Help | https://support.google.com/business/answer/3039617
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+related:
+  - When Staff Answer the Same Question Five Different Ways | /moments/when-staff-answer-the-same-question-five-different-ways/
+  - When Getting a Quote Takes Longer Than the Work | /moments/when-getting-a-quote-takes-longer-than-the-work/
+  - The Relief When Data Entry Simply Disappears | /moments/the-relief-when-data-entry-simply-disappears/
 summary: The website says one price, the opening hours online say another, and the staff member at the counter knows the real answer. When public information drifts from reality, staff absorb the awkwardness.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Information Security
 primary_pain: Staff have no clear, quick and blame-free way to report suspicious emails, mistakes or possible security incidents
 primary_cost_mechanism: Longer attacker dwell time, larger fraud losses, wider data exposure and notification obligations, longer recovery and outside incident-response fees, and repeated attacks against colleagues who were never warned
 sources:
-  - https://www.ncsc.gov.uk/guidance/phishing | https://www.ncsc.gov.uk/guidance/phishing
-  - https://popia.co.za/section-22-notification-of-security-compromises/ | https://popia.co.za/section-22-notification-of-security-compromises/
+  - Phishing attacks: defending your organisation | https://www.ncsc.gov.uk/guidance/phishing
+  - Section 22 Notification of security compromises - POPIA | https://popia.co.za/section-22-notification-of-security-compromises/
+related:
+  - No Central Record of Who Can Access What: The Audit and Incident Cost | /impact/no-central-record-who-has-access-to-what-access-register-audit-uncertainty-cost/
+  - Access That Follows Staff Between Roles: The Cost of Permissions Piling Up | /impact/access-rights-not-reviewed-employees-change-roles-permission-accumulation-cost/
+  - Laptops Secured, Phones Ignored: The Risk of Incomplete Device Security | /impact/mobile-phones-tablets-unprotected-work-devices-incomplete-device-security-financial-risk/
 summary: When staff do not know how or where to report a suspicious email or a possible security mistake, incidents surface days late. By then the attacker has had time to act, and the cost of containing it has grown.
 layout: plain
 ---

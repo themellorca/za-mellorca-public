@@ -13,8 +13,12 @@ problem_domain: Quote-to-Cash & Revenue Operations
 problem_owner: Revenue operations or sales operations lead
 budget_owner: CRO, CFO or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/tasks/manage-order-holds | https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/tasks/manage-order-holds
-  - https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/25d/faiom/guidelines-for-setting-up-holds-on-sales-orders.html | https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/25d/faiom/guidelines-for-setting-up-holds-on-sales-orders.html
+  - Manage order holds - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/tasks/manage-order-holds
+  - Implementing Order Management | https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/25d/faiom/guidelines-for-setting-up-holds-on-sales-orders.html
+related:
+  - Quote revisions create duplicate or contradictory order instructions | /discovery/why-revised-quotes-need-numbered-versions-before-they-become-orders/
+  - Quoted delivery dates are not checked against capacity | /discovery/quoted-delivery-dates-are-not-checked-against-capacity/
+  - Why cancelled and reduced orders take so long to reach the revenue forecast | /discovery/why-order-cancellations-and-reductions-take-weeks-to-change-the-revenue-forecast/
 summary: Orders stuck on missing addresses, credit questions or export paperwork get resolved by long email threads nobody else can see. Why exceptions need a status, a reason and an owner in the order system.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: The business has added CRM, quoting, e-signature and commu
 primary_identification: Orchestration gap: the sales sequence lives in people's heads, so no system moves a deal from one step to the next on an event, and new tools only add more places for status to diverge.
 commercial_value_dimensions: Conversion rate, sales cycle length, sales rep capacity, forecast reliability and software spend
 sources:
-  - https://knowledge.hubspot.com/workflows/create-workflows | https://knowledge.hubspot.com/workflows/create-workflows
-  - https://learn.microsoft.com/en-us/dynamics365/sales/connect-a-sequence-to-records | https://learn.microsoft.com/en-us/dynamics365/sales/connect-a-sequence-to-records
+  - Create workflows | https://knowledge.hubspot.com/workflows/create-workflows
+  - Connect a Sequence to Records and Track Activities | https://learn.microsoft.com/en-us/dynamics365/sales/connect-a-sequence-to-records
+related:
+  - Why salespeople spend time updating systems instead of selling | /patterns/why-salespeople-spend-time-updating-systems-instead-of-selling/
+  - The cost of delayed handoffs after a deal is won | /patterns/the-cost-of-delayed-handoffs-after-a-deal-is-won/
+  - Why do good leads disappear between marketing and sales? | /patterns/why-good-leads-disappear-between-marketing-and-sales/
 summary: A CRM, a quoting tool, an e-signature app and a dialler, yet deals still stall between steps. How to recognise when the gap is coordination, not software.
 layout: plain
 ---

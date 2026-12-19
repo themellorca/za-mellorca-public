@@ -15,8 +15,12 @@ human_dividend: Optionality: simple, reliable records let the owner say yes to c
 trade_off: Record-keeping takes owner time; registration brings compliance and possibly tax; tools need power and data; some owners distrust formal systems; cash customers may prefer informality.
 epistemic_state: HYPOTHESISED: reasoned from SARS record-keeping and turnover tax guidance and common small-business practice, not from a study of township enterprises; the worked example is illustrative.
 sources:
-  - https://www.sars.gov.za/client-segments/record-keeping/ | https://www.sars.gov.za/client-segments/record-keeping/
-  - https://www.sars.gov.za/types-of-tax/turnover-tax/ | https://www.sars.gov.za/types-of-tax/turnover-tax/
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/client-segments/record-keeping/
+  - Turnover Tax - South African Revenue Service | https://www.sars.gov.za/types-of-tax/turnover-tax/
+related:
+  - Why Load-Shedding Turns Into an Access Problem | /moments/why-load-shedding-turns-into-an-access-problem/
+  - When Disability Accommodations Depend on Manual Workarounds | /moments/when-disability-accommodations-depend-on-manual-workarounds/
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
 summary: A spaza, a hair salon or a mechanic's yard can run well for years on memory, cash and a notebook. The gap shows when a bank, a bigger customer or SARS asks for records. What light, affordable systems can open up.
 layout: plain
 ---

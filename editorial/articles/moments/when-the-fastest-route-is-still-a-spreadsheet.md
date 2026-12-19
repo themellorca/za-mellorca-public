@@ -15,8 +15,12 @@ human_dividend: Time: recorded cleaning steps and a second trained person turn t
 trade_off: Query tools take time to learn; source format changes break queries; spreadsheets eventually hit limits; automated refresh can hide bad source data.
 epistemic_state: HYPOTHESISED: reasoned from vendor documentation and operations engineering practice, not from measured reporting time in South African businesses; the worked example is illustrative.
 sources:
-  - https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a | https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
+  - About Power Query in Excel - Microsoft Support | https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+related:
+  - The Relief of One Place for Everything About a Customer | /moments/the-relief-of-one-place-for-everything-about-a-customer/
+  - Why every new hire starts with a week of waiting | /moments/why-the-first-week-of-a-new-job-is-spent-waiting/
+  - The Relief of Not Having to Ask Where Something Is | /moments/the-relief-of-not-having-to-ask-where-something-is/
 summary: The business has an accounting package, a booking system and an online store, yet every monthly report still starts with exporting everything into a spreadsheet. Why the spreadsheet keeps winning, and how to make it repeatable.
 layout: plain
 ---

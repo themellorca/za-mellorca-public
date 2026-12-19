@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Process Improvement
 sources:
-  - https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources | https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://www.lean.org/lexicon-terms/poka-yoke/ | https://www.lean.org/lexicon-terms/poka-yoke/
+  - Tool and Resources | https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Poka Yoke - A Resource Guide - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/poka-yoke/
+related:
+  - How to Measure Whether a Workflow Is Improving | /insights/how-to-measure-whether-a-workflow-is-improving/
+  - When Task Mining Is Worth Using | /insights/when-task-mining-is-worth-using/
+  - How to Redesign a Process Without Stopping the Business | /insights/how-to-redesign-a-process-without-stopping-the-business/
 summary: Some routines are cheaper, safer and easier to keep current as a well-made checklist than as a workflow. Six signs to look for, how to build the checklist, and when it should graduate to automation.
 layout: plain
 ---

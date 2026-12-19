@@ -14,8 +14,12 @@ observable_condition: The same contract, price list or template exists in severa
 primary_identification: Document proliferation: attachments, copied templates and local saving create copies by default, and no key document has a declared master location or owner.
 commercial_value_dimensions: Pricing and contract accuracy, legal exposure, staff search time and POPIA retention control
 sources:
-  - https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37 | https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37
-  - https://popia.co.za/section-14-retention-and-restriction-of-records/ | https://popia.co.za/section-14-retention-and-restriction-of-records/
+  - Enable and configure versioning for a list or library - Microsoft Support | https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37
+  - Section 14 Retention and restriction of records - POPIA | https://popia.co.za/section-14-retention-and-restriction-of-records/
+related:
+  - Why looking for information has quietly become part of everyone's job | /patterns/why-looking-for-information-has-become-part-of-everyones-job/
+  - When business knowledge lives in inbox history | /patterns/when-business-knowledge-lives-in-inbox-history/
+  - When AI search fails because the underlying knowledge is chaotic | /patterns/when-ai-search-fails-because-knowledge-is-chaotic/
 summary: Three copies of the same contract, each slightly different. Price lists saved in five folders. Why duplicate documents multiply, and what it costs when staff use the wrong one.
 layout: plain
 ---

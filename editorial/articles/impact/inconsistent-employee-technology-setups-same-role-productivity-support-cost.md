@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: Employees in the same role receive different software, settings, versions and access depending on who prepared their device and when
 primary_cost_mechanism: Repeated support tickets for problems unique to individual setups, slower work and errors from missing tools or wrong versions, training that does not match what staff actually have, and security gaps on devices that missed standard settings
 sources:
-  - https://learn.microsoft.com/en-us/autopilot/overview | https://learn.microsoft.com/en-us/autopilot/overview
-  - https://www.ncsc.gov.uk/collection/device-security-guidance | https://www.ncsc.gov.uk/collection/device-security-guidance
+  - Overview of Windows Autopilot | https://learn.microsoft.com/en-us/autopilot/overview
+  - Device security guidance | https://www.ncsc.gov.uk/collection/device-security-guidance
+related:
+  - No List of Technology Suppliers: The Cost of Scattered Spend and Forgotten Obligations | /impact/no-current-list-technology-suppliers-contracts-fragmented-spend-unmanaged-obligations-cost/
+  - Connected but Undocumented: The Cost of Integrations Only One Person Understands | /impact/system-connections-undocumented-maintenance-outages-individual-dependency-cost/
+  - When Only Your IT Supplier Knows How Things Work: The Cost of Lock-In | /impact/technology-knowledge-held-only-by-outside-provider-supplier-lock-in-cost/
 summary: Two people in the same role end up with different software, different settings and different access, depending on who set up their laptop and when. The differences generate support calls, training gaps and uneven output.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: Clients buying the same service report very different expe
 primary_identification: Undefined service baseline: the client journey has no agreed stages, minimum standards or shared record, so each team improvises its own version of the service.
 commercial_value_dimensions: Client retention, referral revenue, brand reputation, training cost and scalability
 sources:
-  - https://www.lean.org/lexicon-terms/standardized-work/ | https://www.lean.org/lexicon-terms/standardized-work/
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Standardized Work - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/standardized-work/
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - The Pattern Behind Delayed Kickoffs | /patterns/the-pattern-behind-delayed-kickoffs/
+  - When “We’re Waiting on Internal” Becomes a Customer Message | /patterns/when-waiting-on-internal-becomes-a-customer-message/
+  - Why Client Setup Requires Multiple Departments to Re-Key Data | /patterns/why-client-setup-requires-multiple-departments-to-re-key-data/
 summary: Two clients buy the same service and walk away with very different impressions. Why that happens even with good staff, and how to make a good experience the default rather than the exception.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: Kickoff meetings for signed clients or approved projects a
 primary_identification: Unmapped kickoff prerequisites: the conditions for starting are not defined, sequenced or tracked, so they surface one at a time and each one moves the date.
 commercial_value_dimensions: Time to revenue, delivery capacity planning, client confidence and management time
 sources:
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+related:
+  - Why Customers Have to Chase the Next Step After Signing | /patterns/why-customers-have-to-chase-the-next-step-after-signing/
+  - The Operational Pattern Behind Inconsistent Client Experiences | /patterns/the-operational-pattern-behind-inconsistent-client-experiences/
+  - When Customer Expectations Are Lost Between Sales and Delivery | /patterns/when-customer-expectations-are-lost-between-sales-and-delivery/
 summary: The client has signed, the team is willing, and yet the kickoff meeting keeps moving. What usually sits behind a kickoff date that slips week after week, and how to find it.
 layout: plain
 ---

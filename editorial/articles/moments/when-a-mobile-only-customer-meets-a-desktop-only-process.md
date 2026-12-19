@@ -15,9 +15,13 @@ human_dividend: Time and independence: the process can be completed on the phone
 trade_off: Some documents need stronger verification; online forms and e-signatures cost money; some customers prefer paper; uploads still use customers' data.
 epistemic_state: HYPOTHESISED: reasoned from W3C accessibility guidance and common small-business practice, not from measured device use or abandonment rates; the worked example is illustrative.
 sources:
-  - https://www.w3.org/WAI/standards-guidelines/mobile/ | https://www.w3.org/WAI/standards-guidelines/mobile/
-  - https://www.w3.org/WAI/WCAG22/Understanding/reflow.html | https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
-  - https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html | https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html
+  - Mobile Accessibility at W3C | https://www.w3.org/WAI/standards-guidelines/mobile/
+  - Understanding Success Criterion 1.4.10: Reflow - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
+  - Understanding Success Criterion 2.2.1: Timing Adjustable - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html
+related:
+  - Why Older Customers Get Stuck at the Login Screen | /moments/why-older-customers-get-stuck-at-the-login-screen/
+  - Why Shift Workers Can't Reach Office-Hours Services | /moments/why-shift-workers-cant-reach-office-hours-services/
+  - When Data Costs Shape Who Gets Served | /moments/when-data-costs-shape-who-gets-served/
 summary: For many customers the phone is the only computer they own. When a business process assumes a desktop, a laptop and a printer, those customers lose hours or give up. How to design for the device people actually have.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Operations
 primary_pain: Managers cannot see how much work each team carries or how much spare capacity exists, so hiring and delivery promises are based on impressions
 primary_cost_mechanism: Salary cost of hires made before existing capacity was used, overtime and burnout from over-committed teams, penalties and lost clients from missed delivery dates, and opportunity cost of work turned away unnecessarily
 sources:
-  - https://www.westerncape.gov.za/basic-conditions-employment-act | https://www.westerncape.gov.za/basic-conditions-employment-act
-  - https://support.atlassian.com/jira-software-cloud/docs/plan-individual-capacity-for-your-team/ | https://support.atlassian.com/jira-software-cloud/docs/plan-individual-capacity-for-your-team/
+  - The Basic Conditions of Employment Act | https://www.westerncape.gov.za/basic-conditions-employment-act
+  - Plan individual capacity for your team - Jira Cloud - Atlassian Support | https://support.atlassian.com/jira-software-cloud/docs/plan-individual-capacity-for-your-team/
+related:
+  - Not Knowing Which Processes Eat the Most Labour: The Cost of Invisible Inefficiency | /impact/not-knowing-which-processes-consume-most-labour-invisible-inefficiency-cost/
+  - Bottlenecks You Cannot See: The Price of Problems Management Misses | /impact/not-knowing-where-operational-bottlenecks-form-hidden-delay-financial-cost/
+  - Tasks Given in Passing: The Cost of Work That Disappears Between Conversations | /impact/work-assigned-verbally-then-forgotten-tasks-lost-between-conversations-cost/
 summary: When nobody can say how much work a team is carrying or how much more it can take, managers either hire too early or promise delivery dates the team cannot meet. Both cost money.
 layout: plain
 ---

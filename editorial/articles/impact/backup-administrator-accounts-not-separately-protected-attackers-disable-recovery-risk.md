@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: The accounts that can stop, change or delete backups are not separated from everyday administrator accounts or given extra protection, so one compromised credential can disable recovery
 primary_cost_mechanism: Loss of recovery capability during ransomware, longer outages and lost revenue, permanent data loss, higher incident-response and rebuild costs, and increased pressure to pay extortion
 sources:
-  - https://www.cisa.gov/stopransomware/ransomware-guide | https://www.cisa.gov/stopransomware/ransomware-guide
-  - https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization-concept | https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization-concept
-  - https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-cloud-backups | https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-cloud-backups
+  - #StopRansomware Guide - CISA | https://www.cisa.gov/stopransomware/ransomware-guide
+  - Multiuser Authorization Using Resource Guard - Azure Backup | https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization-concept
+  - Principles for ransomware-resistant cloud backups | https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-cloud-backups
+related:
+  - Passwords in Spreadsheets and Chats: The Business Risk of Insecure Storage | /impact/business-passwords-stored-documents-spreadsheets-chat-credential-risk/
+  - Unapproved Apps on Work Devices: The Security and Support Cost of Free Software | /impact/employees-installing-unapproved-applications-work-devices-uncontrolled-software-security-support-cost/
+  - Remote Access Without Strong Controls: The Risk of Exposing Internal Systems | /impact/remote-access-tools-without-strong-security-controls-exposed-internal-systems-financial-risk/
 summary: If the same account that runs everyday servers can also stop backup jobs, shorten retention and delete saved copies, one stolen password is enough to erase both the business data and the means to restore it.
 layout: plain
 ---

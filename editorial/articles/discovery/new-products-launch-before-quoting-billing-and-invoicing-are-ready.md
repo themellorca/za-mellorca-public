@@ -13,9 +13,13 @@ problem_domain: Quote-to-Cash & Revenue Operations
 problem_owner: Revenue operations or sales operations lead, with finance signing off billing and revenue treatment
 budget_owner: Chief revenue officer, financial director or chief operating officer
 sources:
-  - https://docs.stripe.com/products-prices/manage-prices | https://docs.stripe.com/products-prices/manage-prices
-  - https://www.sars.gov.za/businesses-and-employers/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
-  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - Manage products and prices | https://docs.stripe.com/products-prices/manage-prices
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+  - IFRS - IFRS 15 Revenue from Contracts with Customers | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+related:
+  - Why sales quotes have to be re-keyed before an order can start | /discovery/why-sales-quotes-have-to-be-re-keyed-before-orders/
+  - Why you cannot measure the time from accepted quote to first invoice | /discovery/why-you-cannot-measure-time-from-accepted-quote-to-first-invoice/
+  - Sales commissions depend on spreadsheets because transaction states disagree | /discovery/why-sales-commissions-live-in-spreadsheets-when-crm-and-invoice-records-disagree/
 summary: Marketing and sales are ready on launch day, but nobody can invoice the new product cleanly. A short readiness gate that tests the whole quote-to-cash path first.
 layout: plain
 ---

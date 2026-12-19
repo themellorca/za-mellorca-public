@@ -13,8 +13,12 @@ commercial_domain: Customer Service
 primary_pain: Customers wait for internal approvals before front-line staff can give simple answers on refunds, credits, changes and discounts
 primary_cost_mechanism: Lost sales and cancelled orders while customers wait, churn and negative reviews from slow service, staff time spent chasing approvals and handling follow-up contacts, and manager time absorbed by low-value decisions
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+related:
+  - Online Customers Who Cannot Find Basic Answers: The Cost of Weak Self-Service | /impact/online-customers-cannot-find-basic-answers-weak-self-service-support-cost/
+  - Phone calls recorded on notepads: The cost of incomplete customer records | /impact/phone-call-notes-not-recorded-in-shared-system-cost/
+  - When Service Can't See the Customer's History: The Cost of Inconsistent Support | /impact/service-teams-cannot-see-customer-full-history-inconsistent-support-cost/
 summary: A customer asks for a small refund, a minor change or a standard discount, and the staff member who could answer has to wait for a manager. The customer waits too, and some do not wait long.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Identity & Access Lifecycle
 problem_owner: Head of IT or identity and access lead
 budget_owner: CIO or COO
 sources:
-  - https://learn.microsoft.com/powershell/module/activedirectory/set-adaccountexpiration | https://learn.microsoft.com/powershell/module/activedirectory/set-adaccountexpiration
-  - https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
-  - https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview | https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview
+  - Set-ADAccountExpiration (ActiveDirectory) | https://learn.microsoft.com/powershell/module/activedirectory/set-adaccountexpiration
+  - What are lifecycle workflows? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+  - What is entitlement management? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview
+related:
+  - Why new employees wait days for access to the systems they need | /discovery/why-new-employees-wait-for-system-access/
+  - Why system timestamps put transactions in the wrong reporting period | /discovery/source-system-timestamps-create-inconsistent-period-reporting/
+  - Risk acceptances expire without reassessment | /discovery/why-accepted-risks-need-expiry-dates-and-reassessment/
 summary: Contractors get network, email and application access on day one, but the date their engagement ends is never recorded where the access systems can use it. Why that happens and how to make every contractor account expire on time.
 layout: plain
 ---

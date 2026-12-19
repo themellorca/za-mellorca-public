@@ -14,8 +14,12 @@ observable_condition: A buyer reviews stock reports and informal requests, looks
 primary_identification: Manual replenishment: reorder levels, preferred suppliers and demand signals are not held in the system, so it cannot propose orders and each one is rebuilt by a person.
 commercial_value_dimensions: Buyer capacity, stock availability, working capital, purchasing and delivery cost, and continuity of purchasing
 sources:
-  - https://learn.microsoft.com/en-us/training/modules/set-up-inventory-replenishment-dynamics-365-business-central/ | https://learn.microsoft.com/en-us/training/modules/set-up-inventory-replenishment-dynamics-365-business-central/
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+  - Set up inventory replenishment in Dynamics 365 Business Central - Training | https://learn.microsoft.com/en-us/training/modules/set-up-inventory-replenishment-dynamics-365-business-central/
+  - Purchase requisition overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+related:
+  - Why Supplier Information Is Re-entered Across Systems | /patterns/why-supplier-information-is-re-entered-across-systems/
+  - Why does buying something internally take so long? | /patterns/why-does-buying-something-internally-take-so-long/
+  - The hidden cost of re-keying order information | /patterns/the-hidden-cost-of-re-keying-order-information/
 summary: A buyer reads a stock report, checks a spreadsheet of suppliers, and types each purchase order line by hand. What manual PO creation costs in time, errors and stock.
 layout: plain
 ---

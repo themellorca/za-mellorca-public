@@ -15,8 +15,12 @@ human_dividend: Time: forms warn before expiry and save progress, so interruptio
 trade_off: Shared devices need security limits; saved drafts hold personal data; some platforms restrict settings; held resources such as booking slots need release.
 epistemic_state: HYPOTHESISED: reasoned from W3C accessibility guidance and common form design practice, not from measured abandonment rates; the worked example is illustrative.
 sources:
-  - https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html | https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html
-  - https://www.w3.org/WAI/WCAG22/Understanding/timeouts.html | https://www.w3.org/WAI/WCAG22/Understanding/timeouts.html
+  - Understanding Success Criterion 2.2.1: Timing Adjustable - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html
+  - Understanding Success Criterion 2.2.6: Timeouts - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/timeouts.html
+related:
+  - The Friction of Finding Out Who to Ask | /moments/the-friction-of-finding-out-who-to-ask/
+  - When Internal Processes Leak Into the Customer's Day | /moments/when-internal-processes-leak-into-the-customers-day/
+  - The Relief When Data Entry Simply Disappears | /moments/the-relief-when-data-entry-simply-disappears/
 summary: Twenty minutes into an online application, a customer steps away to find a document. When she comes back, the session has expired and everything is gone. Why form timeouts hurt, and how to design them kindly.
 layout: plain
 ---

@@ -15,8 +15,12 @@ human_dividend: Time: removing steps that no longer protect anything gives back 
 trade_off: Some steps exist for real legal or control reasons; removing a check can let an old error return; people may feel exposed without familiar safeguards; removal needs someone with authority to approve it.
 epistemic_state: HYPOTHESISED: reasoned from published research on additive bias and government design principles, not from measured process times in South African businesses; the worked example is illustrative.
 sources:
-  - https://batten.virginia.edu/about/news/we-instinctively-add-new-features-and-fixes-why-dont-we-subtract-instead | https://batten.virginia.edu/about/news/we-instinctively-add-new-features-and-fixes-why-dont-we-subtract-instead
-  - https://www.gov.uk/guidance/government-design-principles | https://www.gov.uk/guidance/government-design-principles
+  - We instinctively add on new features and fixes. Why don’t we subtract instead? - UVA Batten | https://batten.virginia.edu/about/news/we-instinctively-add-new-features-and-fixes-why-dont-we-subtract-instead
+  - Government Design Principles | https://www.gov.uk/guidance/government-design-principles
+related:
+  - Why Friction Shapes Who Can Use a Service at All | /moments/why-friction-shapes-who-can-use-a-service-at-all/
+  - The Expense Claim That Costs More Than the Expense | /moments/when-claiming-a-small-expense-costs-more-than-the-expense/
+  - The Tiny Delays That Make Customers Give Up | /moments/the-tiny-delays-that-make-customers-give-up/
 summary: When a process frustrates people, the instinct is to add something: a new tool, a new form, a new check. Research suggests people overlook the option of taking something away. How small businesses can look for subtraction first.
 layout: plain
 ---

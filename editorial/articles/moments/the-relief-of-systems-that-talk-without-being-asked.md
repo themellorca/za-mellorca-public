@@ -15,8 +15,12 @@ human_dividend: Time and attention: systems notify each other automatically, exc
 trade_off: Automations can fail quietly; setup needs skill; integration tools cost money; staff may lose visibility without summaries.
 epistemic_state: HYPOTHESISED: reasoned from vendor documentation on automated flows and event notifications, not from measured time savings; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/overview-cloud | https://learn.microsoft.com/en-us/power-automate/overview-cloud
-  - https://docs.stripe.com/webhooks | https://docs.stripe.com/webhooks
+  - Overview of cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+  - Receive Stripe events in your webhook endpoint | https://docs.stripe.com/webhooks
+related:
+  - The Supplier Payment That Needs Seven Steps | /moments/the-supplier-payment-that-needs-seven-steps/
+  - The Relief of Knowing an Order Actually Went Through | /moments/the-relief-of-knowing-an-order-actually-went-through/
+  - When ordering supplies takes five emails | /moments/when-ordering-supplies-takes-five-emails/
 summary: Somebody checks the payment portal, then updates the accounts, then emails the warehouse. When systems tell each other what happened, that relay disappears, and so does the effort of remembering to run it.
 layout: plain
 ---

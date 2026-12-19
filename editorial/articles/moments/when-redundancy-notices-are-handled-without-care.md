@@ -15,9 +15,13 @@ human_dividend: Predictability: leavers get accurate documents, final pay on tim
 trade_off: Careful preparation takes time; advice costs money; no process removes the loss; openness must be balanced with confidentiality.
 epistemic_state: HYPOTHESISED: reasoned from labour and unemployment insurance legislation and provincial government guidance, not from studies of retrenchment practice; the worked example is illustrative and the piece is not legal advice.
 sources:
-  - https://www.gov.za/documents/labour-relations-act | https://www.gov.za/documents/labour-relations-act
-  - https://www.gov.za/documents/unemployment-insurance-act | https://www.gov.za/documents/unemployment-insurance-act
-  - https://www.westerncape.gov.za/service/claiming-unemployment-insurance | https://www.westerncape.gov.za/service/claiming-unemployment-insurance
+  - Labour Relations Act 66 of 1995 - South African Government | https://www.gov.za/documents/labour-relations-act
+  - Unemployment Insurance Act 63 of 2001 - South African Government | https://www.gov.za/documents/unemployment-insurance-act
+  - Claiming Unemployment Insurance | https://www.westerncape.gov.za/service/claiming-unemployment-insurance
+related:
+  - When a death in the family reveals who held the passwords | /moments/when-a-death-reveals-who-held-the-passwords/
+  - The Returning Employee Who Finds Everything Changed | /moments/the-returning-employee-who-finds-everything-changed/
+  - When a Business Sale Stalls on Messy Records | /moments/when-a-business-sale-stalls-on-messy-records/
 summary: Losing a job through retrenchment is hard enough. When the notice arrives carelessly, the paperwork is late and nobody can answer basic questions, the loss is compounded by indignity. How to handle it with care.
 layout: plain
 ---

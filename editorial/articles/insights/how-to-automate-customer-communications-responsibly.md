@@ -11,8 +11,12 @@ updated_date: 2026-12-18
 eyebrow: Customer Operations
 sources:
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
-  - https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/ | https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/
-  - https://whatsappbusiness.com/policy/ | https://whatsappbusiness.com/policy/
+  - Section 69 Direct marketing by means of unsolicited electronic communications - POPIA | https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/
+  - WhatsApp Business Messaging Policy | https://whatsappbusiness.com/policy/
+related:
+  - Why customers keep being asked for the same information | /insights/why-customers-are-asked-to-repeat-their-details/
+  - How to Automate Customer Onboarding Without Making It Impersonal | /insights/how-to-automate-client-onboarding-and-keep-the-human-touch/
+  - How to Track Onboarding Progress Without Chasing People | /insights/how-to-track-onboarding-progress-without-chasing-people/
 summary: Automated messages save time but can breach POPIA, annoy customers and hide problems. A practical guide to consent, opt-outs, tone, escalation and monitoring for South African businesses.
 layout: plain
 ---

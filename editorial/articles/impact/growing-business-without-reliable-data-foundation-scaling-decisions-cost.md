@@ -13,8 +13,12 @@ commercial_domain: Data and Information
 primary_pain: The business grows in customers, products and locations while its core data stays fragmented, undefined and unchecked
 primary_cost_mechanism: Expansion capital committed on unreliable figures, margin lost to mispriced products and unprofitable customers, rising clean-up costs as volumes grow, and compliance exposure from inaccurate personal information
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+related:
+  - Information in Too Many Places: The Cost of Data Spread Across Inboxes and Folders | /impact/business-data-scattered-email-spreadsheets-applications-personal-folders-fragmented-information-cost/
+  - Yesterday's Data, Today's Decisions: The Cost of Delayed System Syncs | /impact/data-transferred-between-systems-on-delay-stale-information-decision-cost/
+  - When Important Data Is Trapped in One Department's App | /impact/data-trapped-in-one-department-application-information-silo-cost/
 summary: A business can double its customers, staff and branches while its records stay spread across spreadsheets, inboxes and disconnected apps. Expansion decisions then rest on figures nobody can fully trust, and the errors grow with the business.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Legal adviser or commercial manager responsible for agreements
 budget_owner: Financial director, general counsel or chief operating officer
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/solution-manage-contracts-in-microsoft-365 | https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/solution-manage-contracts-in-microsoft-365
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Manage contracts using a Microsoft 365 solution | https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/solution-manage-contracts-in-microsoft-365
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+related:
+  - Revenue recognition that starts from the invoice instead of the signed contract | /discovery/revenue-recognition-that-starts-from-the-invoice-instead-of-the-signed-contract/
+  - Contract amendments filed apart from the agreement they change | /discovery/contract-amendments-filed-apart-from-the-agreement-they-change/
+  - Contract details typed again into the CRM and the ERP, and why the copies drift | /discovery/contract-details-typed-again-into-the-crm-and-the-erp/
 summary: When the only way to know whether an agreement is signed is to message the lawyer, legal becomes a help desk. How a simple status register gives the business its own answer.
 layout: plain
 ---

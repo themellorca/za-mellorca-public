@@ -13,9 +13,13 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Legal operations lead or commercial manager
 budget_owner: CFO, General Counsel or COO
 sources:
-  - https://www.docusign.com/blog/contract-playbook-guide | https://www.docusign.com/blog/contract-playbook-guide
-  - https://ironcladapp.com/resources/articles/contract-standardization | https://ironcladapp.com/resources/articles/contract-standardization
-  - https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/solution-manage-contracts-in-microsoft-365 | https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/solution-manage-contracts-in-microsoft-365
+  - Contract Playbook: How to Build and Implement One | https://www.docusign.com/blog/contract-playbook-guide
+  - Contract Standardization: From Chaos to Consistency - Ironclad | https://ironcladapp.com/resources/articles/contract-standardization
+  - Manage contracts using a Microsoft 365 solution | https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/solution-manage-contracts-in-microsoft-365
+related:
+  - When payment terms agreed in a contract never reach the finance system | /discovery/when-payment-terms-agreed-in-a-contract-never-reach-the-finance-system/
+  - Revenue recognition that starts from the invoice instead of the signed contract | /discovery/revenue-recognition-that-starts-from-the-invoice-instead-of-the-signed-contract/
+  - Nobody owns the obligations that start after a contract is signed | /discovery/nobody-owns-the-obligations-that-start-after-a-contract-is-signed/
 summary: A negotiated liability cap or special termination right gets signed and then disappears into a PDF. How to record contract deviations so they stay visible when suppliers are consolidated.
 layout: plain
 ---

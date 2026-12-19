@@ -10,8 +10,12 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Process Improvement
 sources:
-  - https://www.lean.org/lexicon-terms/muda/ | https://www.lean.org/lexicon-terms/muda/
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Muda, Mura, Muri - Get a Quick Introduction - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/muda/
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - How to Find Steps That Exist Only Because the System Is Bad | /insights/how-to-find-steps-that-exist-only-because-the-system-is-bad/
+  - How to Scale Work Without Scaling Administrative Overhead at the Same Rate | /insights/how-to-scale-work-without-scaling-administrative-overhead-at-the-same-rate/
+  - How to Reduce Unnecessary Approvals | /insights/how-to-reduce-unnecessary-approvals/
 summary: Small tasks repeated hundreds of times a month quietly absorb whole roles. Here is how to spot them, measure them roughly, and decide what to remove, simplify or automate.
 layout: plain
 ---

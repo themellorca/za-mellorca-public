@@ -15,8 +15,12 @@ human_dividend: Time: the refund follows a short owned route, the customer is to
 trade_off: Written routes need room for judgement; processing fees may not be returned; banks still vary in timing; the open-refunds list needs regular review.
 epistemic_state: HYPOTHESISED: reasoned from consumer law purpose and payment provider refund documentation, not from measured refund times in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
-  - https://docs.stripe.com/refunds | https://docs.stripe.com/refunds
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+  - Refund and cancel payments | https://docs.stripe.com/refunds
+related:
+  - When Getting a Quote Takes Longer Than the Work | /moments/when-getting-a-quote-takes-longer-than-the-work/
+  - Why Onboarding a Client Shouldn't Feel Like an Audit | /moments/why-onboarding-a-client-shouldnt-feel-like-an-audit/
+  - Why Leaving a Job Shouldn't Take Weeks of Admin | /moments/why-leaving-a-job-shouldnt-take-weeks-of-admin/
 summary: A refund should be a short, settled moment. Too often it becomes weeks of emails, proof requests and silence on both sides of the counter. Why refunds sprawl, and how to give them a clear path.
 layout: plain
 ---

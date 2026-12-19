@@ -13,8 +13,12 @@ commercial_domain: Information Security
 primary_pain: Owners assume the business is too small to interest cybercriminals and therefore skip or postpone basic security controls
 primary_cost_mechanism: Payment fraud and diverted funds, ransomware downtime and recovery costs, data breach obligations, client trust loss, and emergency spending that exceeds what prevention would have cost
 sources:
-  - https://www.ncsc.gov.uk/collection/small-business-guide | https://www.ncsc.gov.uk/collection/small-business-guide
-  - https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025 | https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025
+  - Small organisations guide to cyber security | https://www.ncsc.gov.uk/collection/small-business-guide
+  - Cyber security breaches survey 2025 | https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025
+related:
+  - Suppliers With Broad System Access: The Cost When One of Them Is Breached | /impact/third-party-suppliers-broad-access-business-systems-supplier-security-exposure-cost/
+  - Sensitive files open to everyone: The cost of permissions nobody manages | /impact/sensitive-files-open-to-everyone-unmanaged-permissions-overexposure-privacy-cost/
+  - Guests on the Business Network: The Hidden Cost of Poor Separation | /impact/guest-devices-sharing-network-with-business-systems-poor-network-separation-financial-security-risk/
 summary: Owners of smaller firms often assume attackers only chase large companies. Most attacks are automated and opportunistic, so the business with the weakest basics, not the biggest name, is the one that pays.
 layout: plain
 ---

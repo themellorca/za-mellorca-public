@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Automation
 sources:
-  - https://help.zapier.com/hc/en-us/articles/8496310366093 | https://help.zapier.com/hc/en-us/articles/8496310366093
-  - https://learn.microsoft.com/en-us/power-platform/alm/overview-alm | https://learn.microsoft.com/en-us/power-platform/alm/overview-alm
-  - https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults | https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults
+  - Test Classic Zap steps | https://help.zapier.com/hc/en-us/articles/8496310366093
+  - Application lifecycle management (ALM) with Microsoft Power Platform - Power Platform | https://learn.microsoft.com/en-us/power-platform/alm/overview-alm
+  - Handle transient faults recommendation for Power Platform workloads - Power Platform | https://learn.microsoft.com/en-us/power-platform/well-architected/reliability/handle-transient-faults
+related:
+  - When to Retire an Automation | /insights/when-to-retire-an-automation/
+  - How to Version and Change Live Automations Safely | /insights/how-to-version-and-change-live-automations-safely/
+  - How to choose the first workflow to automate | /insights/how-to-choose-the-first-workflow-to-automate/
 summary: A practical test plan for business automations: realistic test cases, safe test environments, failure injection and a go-live checklist, so the first real customer is not the first real test.
 layout: plain
 ---

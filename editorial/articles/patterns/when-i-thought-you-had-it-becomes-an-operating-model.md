@@ -14,9 +14,13 @@ observable_condition: Requests posted in shared inboxes, group chats or meetings
 primary_identification: Assumed ownership: work enters through shared channels with no assignment step, so ownership is inferred from habit and acknowledgement instead of being declared.
 commercial_value_dimensions: Response time, customer retention, lost revenue, internal rework and visibility of workload
 sources:
-  - https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities | https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities
+  - How to Define Team Roles and Responsibilities - Atlassian | https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities
   - https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work | https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work
-  - https://learn.microsoft.com/en-us/power-automate/overview-cloud | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+  - Overview of cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+related:
+  - When waiting for approval costs more than the approval protects | /patterns/when-waiting-for-approval-costs-more-than-the-approval-protects/
+  - When work sits waiting more than it moves | /patterns/when-work-sits-waiting-more-than-it-moves/
+  - Why teams keep chasing sign-off | /patterns/why-teams-keep-chasing-sign-off/
 summary: A request lands in a shared inbox or group chat, several people see it, and nobody acts because each assumes someone else will. How assumed ownership becomes routine.
 layout: plain
 ---

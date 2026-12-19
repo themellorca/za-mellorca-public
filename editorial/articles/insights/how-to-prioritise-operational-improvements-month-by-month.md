@@ -10,8 +10,12 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Process Improvement
 sources:
-  - https://framework.scaledagile.com/wsjf | https://framework.scaledagile.com/wsjf
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
+  - Extended Guidance - WSJF - Scaled Agile Framework | https://framework.scaledagile.com/wsjf
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+related:
+  - How to Measure Whether a Workflow Is Improving | /insights/how-to-measure-whether-a-workflow-is-improving/
+  - How to Reduce Operational Work Without Cutting Necessary Controls | /insights/how-to-reduce-operational-work-without-cutting-necessary-controls/
+  - How to Reduce Unnecessary Approvals | /insights/how-to-reduce-unnecessary-approvals/
 summary: A long list of fixes and a short supply of time. A simple monthly rhythm for choosing which operational improvements to do next, finishing them, and checking they worked.
 layout: plain
 ---

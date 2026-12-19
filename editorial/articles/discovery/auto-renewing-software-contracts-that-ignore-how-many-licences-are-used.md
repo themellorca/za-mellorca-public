@@ -13,9 +13,13 @@ problem_domain: Contracts & Obligation Management
 problem_owner: IT or operations manager administering software contracts, with the commercial or legal manager responsible for vendor agreements
 budget_owner: Financial director or managing director
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription | https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription
-  - https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses | https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/active-users-ww | https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/active-users-ww
+  - Manage recurring billing in the Microsoft 365 admin center | https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription
+  - Buy or remove licenses for a Microsoft business subscription | https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses
+  - Microsoft 365 Apps Active Users Report - Microsoft 365 admin | https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/active-users-ww
+related:
+  - Termination notice windows missed because dates live in spreadsheets | /discovery/termination-notice-windows-missed-because-dates-live-in-spreadsheets/
+  - Nobody owns the obligations that start after a contract is signed | /discovery/nobody-owns-the-obligations-that-start-after-a-contract-is-signed/
+  - Why sales teams start customer renewal conversations too late | /discovery/why-sales-teams-start-customer-renewal-conversations-too-late/
 summary: Software subscriptions renew at last year's seat count while leavers' licences sit idle. How to link each renewal to usage evidence and act before the reduction window closes.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Automated customer messages are sent according to simple triggers without checking for exceptions such as payments made, disputes open, cancellations or opt-outs
 primary_cost_mechanism: Customer churn and lost renewals from tone-deaf messages, staff time handling complaints and apologies, damaged email sender reputation that reduces delivery of all messages, and compliance exposure for marketing sent without valid consent or opt-out
 sources:
-  - https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/ | https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/
-  - https://support.google.com/a/answer/81126 | https://support.google.com/a/answer/81126
+  - Section 69 Direct marketing by means of unsolicited electronic communications - POPIA | https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/
+  - Email sender guidelines - Gmail Help | https://support.google.com/a/answer/81126
+related:
+  - When Customers Find the Broken Integration Before You Do | /impact/integrations-breaking-silently-customers-report-failure-first-cost/
+  - Automations Tied to Employee Logins: What Breaks When People Move On | /impact/automations-running-on-employee-accounts-not-service-identities-staff-change-failure-cost/
+  - Buying Software Before Asking How It Connects: The Cost of Integration Debt | /impact/new-software-added-without-integration-check-integration-debt-cost/
 summary: A payment reminder sent to a customer who has already paid, a renewal offer sent after a cancellation, a promotion sent the day after a complaint. Automation that cannot recognise exceptions damages the relationships it was meant to protect.
 layout: plain
 ---

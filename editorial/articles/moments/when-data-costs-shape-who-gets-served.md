@@ -16,7 +16,11 @@ trade_off: Lighter design looks plainer; lower-quality evidence may slow some cl
 epistemic_state: HYPOTHESISED: reasoned from the 2019 Competition Commission data inquiry findings and web performance guidance, not from current data prices or measured customer data use; the worked example is illustrative.
 sources:
   - https://www.compcom.co.za/wp-content/uploads/2019/12/Data-Market-Inquiry-SUMMARY.pdf | https://www.compcom.co.za/wp-content/uploads/2019/12/Data-Market-Inquiry-SUMMARY.pdf
-  - https://web.dev/articles/why-speed-matters | https://web.dev/articles/why-speed-matters
+  - Why does speed matter? - web.dev | https://web.dev/articles/why-speed-matters
+related:
+  - Why Language Barriers Show Up in Software Choices | /moments/why-language-barriers-show-up-in-the-software-a-business-chooses/
+  - When rural connectivity decides who can work remotely | /moments/when-a-weak-signal-decides-who-gets-flexible-work/
+  - When Information Lives Only in One Person's Language | /moments/when-key-information-exists-only-in-one-persons-language/
 summary: A heavy web page, a video-only guide or a long upload is a minor delay on fibre. On a small prepaid bundle it is a real expense. How the data weight of a business's digital channels decides which customers can afford to use them.
 layout: plain
 ---

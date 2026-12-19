@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Process Design
 sources:
-  - https://www.lean.org/lexicon-terms/standardized-work/ | https://www.lean.org/lexicon-terms/standardized-work/
-  - https://sre.google/workbook/eliminating-toil/ | https://sre.google/workbook/eliminating-toil/
-  - https://help.zapier.com/hc/en-us/articles/8496181725453-Learn-key-concepts-in-Zaps | https://help.zapier.com/hc/en-us/articles/8496181725453-Learn-key-concepts-in-Zaps
+  - Standardized Work - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/standardized-work/
+  - Google SRE - Operational Efficiency: Eliminating Toil | https://sre.google/workbook/eliminating-toil/
+  - Learn key concepts in Zap workflows | https://help.zapier.com/hc/en-us/articles/8496181725453-Learn-key-concepts-in-Zaps
+related:
+  - Why Manual Work Often Hides Poor Ownership | /insights/why-manual-work-often-hides-poor-ownership/
+  - How to Handle Onboarding Exceptions | /insights/how-to-handle-onboarding-exceptions/
+  - Why Some Manual Work Is Actually Exception Handling | /insights/why-some-manual-work-is-actually-exception-handling/
 summary: Doing the same job often is not the same as having a system for it. A five-stage path from tasks people repeat by habit to routines that run the same way whoever does them, with automation as the last stage.
 layout: plain
 ---

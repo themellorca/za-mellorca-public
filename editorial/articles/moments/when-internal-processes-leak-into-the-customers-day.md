@@ -15,8 +15,12 @@ human_dividend: Time: problems raised once are resolved or handed over internall
 trade_off: More front-line authority means some mistakes; shared records raise privacy questions; some handovers exist for good control reasons; mapping journeys takes management time.
 epistemic_state: HYPOTHESISED: reasoned from public service design guidance and common small-business operating patterns, not from measured customer time or abandonment data; the worked example is illustrative.
 sources:
-  - https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
-  - https://www.gov.uk/service-manual/service-standard/point-4-make-the-service-simple-to-use | https://www.gov.uk/service-manual/service-standard/point-4-make-the-service-simple-to-use
+  - 2. Solve a whole problem for users | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
+  - 4. Make the service simple to use | https://www.gov.uk/service-manual/service-standard/point-4-make-the-service-simple-to-use
+related:
+  - Why Onboarding a Client Shouldn't Feel Like an Audit | /moments/why-onboarding-a-client-shouldnt-feel-like-an-audit/
+  - The Frustration of Starting Over After a Form Times Out | /moments/the-frustration-of-starting-over-after-a-form-times-out/
+  - The Small Joy of a Form That Remembers You | /moments/the-small-joy-of-a-follow-up-form-that-remembers-you/
 summary: Transfers between departments, a second form for a different system, a call back from someone new. When a business's internal structure shows, the customer pays in hours. How to keep the seams on your side.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Process Improvement
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://www.lean.org/lexicon-terms/muda/ | https://www.lean.org/lexicon-terms/muda/
-  - https://sre.google/workbook/eliminating-toil/ | https://sre.google/workbook/eliminating-toil/
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Muda, Mura, Muri - Get a Quick Introduction - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/muda/
+  - Google SRE - Operational Efficiency: Eliminating Toil | https://sre.google/workbook/eliminating-toil/
+related:
+  - How to Measure Whether a Workflow Is Improving | /insights/how-to-measure-whether-a-workflow-is-improving/
+  - How to Find High-Volume Low-Value Work | /insights/how-to-find-high-volume-low-value-work/
+  - Why Hiring More People Does Not Fix Broken Operations | /insights/why-hiring-more-people-does-not-fix-broken-operations-diagnose-before-you-add-headcount/
 summary: A concrete picture of the end state: how days, roles, numbers and risks change once avoidable manual work is gone, what work remains, and the signs that show whether you are getting there.
 layout: plain
 ---

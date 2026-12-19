@@ -15,9 +15,13 @@ human_dividend: Attention: routine steps move on their own and processes ask for
 trade_off: Invisible processes can fail invisibly; redesign takes effort first; some visibility is valued; control and fraud checks must stay.
 epistemic_state: HYPOTHESISED: reasoned from operations engineering practice and workplace health guidance, not from measured attention or time in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+related:
+  - The relief of a password you don't have to reset | /moments/the-relief-of-a-password-you-dont-have-to-reset/
+  - The Relief of Not Having to Ask Where Something Is | /moments/the-relief-of-not-having-to-ask-where-something-is/
+  - The Joy of a Process That Finishes Itself | /moments/the-joy-of-a-process-that-finishes-itself/
 summary: A good process asks for attention only when a person's judgement is needed. A poor one asks for attention at every step. Why the quietest processes give people back the most, and how to design for quiet.
 layout: plain
 ---

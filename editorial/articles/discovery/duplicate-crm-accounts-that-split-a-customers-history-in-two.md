@@ -13,9 +13,13 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations or revenue operations lead
 budget_owner: CRO or COO
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
-  - https://learn.microsoft.com/en-us/power-apps/user/merge-duplicate-records | https://learn.microsoft.com/en-us/power-apps/user/merge-duplicate-records
-  - https://knowledge.hubspot.com/records/deduplication-of-records | https://knowledge.hubspot.com/records/deduplication-of-records
+  - Set up duplicate detection rules to keep your data clean - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+  - Merge duplicate records - Power Apps | https://learn.microsoft.com/en-us/power-apps/user/merge-duplicate-records
+  - Deduplicate records in HubSpot | https://knowledge.hubspot.com/records/deduplication-of-records
+related:
+  - Sales cannot see a customer's credit or service problems | /discovery/sales-cannot-see-a-customer-s-credit-or-service-problems/
+  - Sales pipeline stages mean different things to different teams | /discovery/sales-pipeline-stages-mean-different-things-to-different-teams/
+  - Salespeople update the CRM only before forecast meetings | /discovery/why-crm-updates-happen-only-before-forecast-meetings/
 summary: Two salespeople create the same company twice, and each record holds half the story. Why duplicate accounts multiply as sales teams grow, and how to prevent and merge them without losing history.
 layout: plain
 ---

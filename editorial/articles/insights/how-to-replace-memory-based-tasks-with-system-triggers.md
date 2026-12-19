@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Workflow Design
 sources:
-  - https://help.zapier.com/hc/en-us/articles/8496181725453-Learn-key-concepts-in-Zaps | https://help.zapier.com/hc/en-us/articles/8496181725453-Learn-key-concepts-in-Zaps
-  - https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
-  - https://www.lean.org/lexicon-terms/poka-yoke/ | https://www.lean.org/lexicon-terms/poka-yoke/
+  - Learn key concepts in Zap workflows | https://help.zapier.com/hc/en-us/articles/8496181725453-Learn-key-concepts-in-Zaps
+  - Run a cloud flow on a schedule in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
+  - Poka Yoke - A Resource Guide - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/poka-yoke/
+related:
+  - What Should Trigger After a Customer Says Yes? | /insights/what-should-trigger-after-a-customer-says-yes/
+  - Why Every Workflow Needs a Clear Start and End | /insights/why-every-workflow-needs-a-clear-start-and-end/
+  - How to Design a Workflow Around Outcomes Instead of Departments | /insights/how-to-design-a-workflow-around-outcomes-instead-of-departments/
 summary: Renewals, follow-ups and expiry dates often live in someone's head. How to find those tasks, pick the right kind of trigger for each and make sure the system notices when nothing happens.
 layout: plain
 ---

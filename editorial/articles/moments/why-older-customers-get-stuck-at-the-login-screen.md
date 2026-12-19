@@ -15,10 +15,14 @@ human_dividend: Autonomy: a simple, forgiving login lets customers manage their 
 trade_off: Relaxed authentication carries some security risk; regulated data may need stricter controls; some customers prefer personal help; vendor settings may not be changeable on cheaper plans.
 epistemic_state: HYPOTHESISED: reasoned from W3C accessibility guidance and NIST authentication guidance, not from measured lockout rates among older customers in South Africa; the worked example is illustrative.
 sources:
-  - https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html | https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html
-  - https://www.w3.org/WAI/older-users/ | https://www.w3.org/WAI/older-users/
-  - https://pages.nist.gov/800-63-3/sp800-63b.html | https://pages.nist.gov/800-63-3/sp800-63b.html
-  - https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html | https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html
+  - Understanding Success Criterion 3.3.8: Accessible Authentication (Minimum) - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html
+  - Older Users and Web Accessibility: Meeting the Needs of Ageing Web Users | https://www.w3.org/WAI/older-users/
+  - NIST Special Publication 800-63B | https://pages.nist.gov/800-63-3/sp800-63b.html
+  - Understanding Success Criterion 3.2.6: Consistent Help - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html
+related:
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
+  - Why Language Barriers Show Up in Software Choices | /moments/why-language-barriers-show-up-in-the-software-a-business-chooses/
+  - When rural connectivity decides who can work remotely | /moments/when-a-weak-signal-decides-who-gets-flexible-work/
 summary: Password rules, codes that expire in seconds and puzzles that prove you are human can turn a simple account check into a call for help. How login design affects customers who would rather manage on their own.
 layout: plain
 ---

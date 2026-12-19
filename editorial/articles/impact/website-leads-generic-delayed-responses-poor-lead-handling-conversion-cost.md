@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Website leads receive generic auto-replies or templated responses that ignore their question, often after a delay
 primary_cost_mechanism: Lower conversion of paid and organic leads, marketing spend wasted on enquiries that are lost at the first reply, longer sales cycles from avoidable back-and-forth, and weaker price position when prospects arrive already doubting the business
 sources:
-  - https://hbr.org/2011/03/the-short-life-of-online-sales-leads | https://hbr.org/2011/03/the-short-life-of-online-sales-leads
-  - https://support.google.com/google-ads/answer/9423234 | https://support.google.com/google-ads/answer/9423234
+  - The Short Life of Online Sales Leads | https://hbr.org/2011/03/the-short-life-of-online-sales-leads
+  - About lead form assets - Google Ads Help | https://support.google.com/google-ads/answer/9423234
+related:
+  - No Reliable View of Future Sales: The Cash-Flow Cost of Guessing | /impact/no-reliable-view-of-future-sales-poor-pipeline-visibility-cash-flow-planning-cost/
+  - Forecasting by Gut Feel: The Planning Cost of Missing Pipeline Data | /impact/sales-forecasting-by-intuition-no-reliable-pipeline-data-poor-planning-cost/
+  - When Only One Person Can Update the Website: The Revenue Cost of Slow Publishing | /impact/website-content-outdated-one-technical-person-slow-publishing-revenue-cost/
 summary: A prospect asks a specific question on your website and receives a template that ignores it, followed by silence. Generic and delayed replies tell buyers you were not listening, and they move on to a competitor who was.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Contract administrator, legal operations lead or commercial manager, with the sales and finance administrators who capture contracts
 budget_owner: Financial director, COO or general counsel
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/sales-agreements | https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/sales-agreements
-  - https://developers.docusign.com/platform/webhooks/connect/ | https://developers.docusign.com/platform/webhooks/connect/
+  - Sales agreements overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/sales-agreements
+  - Docusign Connect overview (webhooks) - Docusign - Documentation | https://developers.docusign.com/platform/webhooks/connect/
+related:
+  - Revenue recognition that starts from the invoice instead of the signed contract | /discovery/revenue-recognition-that-starts-from-the-invoice-instead-of-the-signed-contract/
+  - When payment terms agreed in a contract never reach the finance system | /discovery/when-payment-terms-agreed-in-a-contract-never-reach-the-finance-system/
+  - Why contract renewals surprise finance and operations | /discovery/why-contract-renewals-surprise-finance-and-operations/
 summary: The same signed agreement is captured by sales and again by finance, and the two records soon disagree. How to capture contract fields once and let each system use them.
 layout: plain
 ---

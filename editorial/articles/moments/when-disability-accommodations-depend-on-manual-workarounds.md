@@ -15,9 +15,13 @@ human_dividend: Autonomy: documents and forms that work with assistive technolog
 trade_off: Fixing documents and forms takes time and sometimes money; some legacy systems cannot be made accessible quickly; human help is still needed for some tasks; staff must learn new habits.
 epistemic_state: HYPOTHESISED: reasoned from W3C accessibility guidance, WHO disability evidence and vendor documentation, not from measured outcomes in South African workplaces; the worked example is illustrative.
 sources:
-  - https://www.w3.org/WAI/fundamentals/accessibility-intro/ | https://www.w3.org/WAI/fundamentals/accessibility-intro/
-  - https://www.who.int/news-room/fact-sheets/detail/disability-and-health | https://www.who.int/news-room/fact-sheets/detail/disability-and-health
-  - https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f | https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f
+  - Introduction to Web Accessibility | https://www.w3.org/WAI/fundamentals/accessibility-intro/
+  - Disability | https://www.who.int/news-room/fact-sheets/detail/disability-and-health
+  - Improve accessibility with the Accessibility Checker - Microsoft Support | https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f
+related:
+  - When Information Lives Only in One Person's Language | /moments/when-key-information-exists-only-in-one-persons-language/
+  - The New Employee Who Can't Find the Unwritten Rules | /moments/the-new-employee-who-cannot-find-the-unwritten-rules/
+  - The Township Business Without Formal Systems | /moments/the-township-business-without-formal-systems/
 summary: An accommodation that lives in one colleague's goodwill is fragile. When the systems themselves are not accessible, every adjustment becomes a favour, and every absence of that colleague becomes a barrier again.
 layout: plain
 ---

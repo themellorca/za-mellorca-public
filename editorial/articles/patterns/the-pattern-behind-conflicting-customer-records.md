@@ -14,8 +14,12 @@ observable_condition: The same customer has different payment terms, addresses o
 primary_identification: Attribute authority gap: no system or team is named as the authority for each customer attribute, so changes are made wherever they are heard and never propagated.
 commercial_value_dimensions: Order flow, credit control, delivery accuracy, customer trust, reporting reliability and POPIA data quality
 sources:
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
-  - https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+  - Set up duplicate detection rules to keep your data clean - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+related:
+  - Why Staff Create Their Own Lists Because They Distrust the System | /patterns/why-staff-create-their-own-lists-because-they-distrust-the-system/
+  - When poor data quality becomes an automation failure | /patterns/when-poor-data-quality-becomes-an-automation-failure/
+  - When nobody owns the definition of a business metric | /patterns/when-nobody-owns-the-definition-of-a-business-metric/
 summary: One system says the customer is on 30-day terms, another says cash on delivery. Two delivery addresses, two contact people. Why customer facts contradict each other.
 layout: plain
 ---

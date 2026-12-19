@@ -14,8 +14,12 @@ observable_condition: Clients pay for personal, expert attention, but skilled st
 primary_identification: Care confused with effort: routine administration is bundled into the premium service and performed by expensive people, because nobody has separated judgement work from repeatable work.
 commercial_value_dimensions: Senior capacity, margin per client, time-to-revenue, service quality and scalability
 sources:
-  - https://www.lean.org/lexicon-terms/muda/ | https://www.lean.org/lexicon-terms/muda/
-  - https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview | https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview
+  - Muda, Mura, Muri - Get a Quick Introduction - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/muda/
+  - Microsoft Bookings | https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview
+related:
+  - When Service Delivery Begins Without a Clear Operational Handoff | /patterns/when-service-delivery-begins-without-a-clear-operational-handoff/
+  - The Cost of Manual Welcome Packs, Forms and Follow-Ups | /patterns/the-cost-of-manual-welcome-packs-forms-and-follow-ups/
+  - The Pattern Behind Delayed Kickoffs | /patterns/the-pattern-behind-delayed-kickoffs/
 summary: Premium service is meant to buy expert attention, yet much of the effort goes on scheduling, reminders and retyping. How to separate the personal touch from the admin around it.
 layout: plain
 ---

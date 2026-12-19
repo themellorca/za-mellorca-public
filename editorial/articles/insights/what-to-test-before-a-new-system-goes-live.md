@@ -10,8 +10,12 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Systems Implementation
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration
+  - Test your Dynamics 365 solution before deployment - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy
+  - Manage configuration and migration data for Dynamics 365 projects - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration
+related:
+  - What Belongs in an Implementation Plan | /insights/the-parts-of-a-sound-systems-implementation-plan/
+  - How to Migrate Systems in Stages | /insights/how-to-migrate-systems-in-stages/
+  - Why Big-Bang System Replacements Are Risky | /insights/why-big-bang-system-replacements-are-risky/
 summary: Testing a new system is more than clicking through screens. What to test before go-live: real processes end to end, migrated data, integrations, permissions, volumes, failure handling and the cutover itself.
 layout: plain
 ---

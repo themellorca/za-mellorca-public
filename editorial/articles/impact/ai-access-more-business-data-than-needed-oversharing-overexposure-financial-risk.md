@@ -13,7 +13,11 @@ commercial_domain: AI Governance
 primary_pain: AI assistants are connected to more business data than their users or purposes require, inheriting years of overshared folders, sites and mailboxes
 primary_cost_mechanism: Exposure of salaries, HR matters, client and financial data to staff who should not see it, privacy and contractual breach costs, internal disputes and resignations, and slowed or abandoned AI rollouts after an embarrassing disclosure
 sources:
-  - https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy | https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy
+  - Data, Privacy, and Security for Microsoft Copilot | https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy
+related:
+  - Every Department Buying Its Own AI: Duplication, Gaps and Data Risk | /impact/ai-tools-bought-separately-by-each-department-duplication-fragmented-governance-data-handling-cost/
+  - Fluent, confident and wrong: The cost of sending AI output to customers unchecked | /impact/ai-drafted-customer-messages-sent-without-review-correction-and-trust-cost/
+  - Buying AI because competitors are: The cost of spending without a business case | /impact/buying-ai-without-defined-business-problem-cost/
 summary: AI assistants that search company files, mail and chats inherit every loose permission in the business. Folders shared with everyone years ago become answers anyone can get in seconds, including salaries, disputes and client data.
 layout: plain
 ---

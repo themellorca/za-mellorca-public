@@ -14,8 +14,12 @@ observable_condition: The same technical fault recurs every few weeks, someone r
 primary_identification: Restore-only operations: the business responds to incidents but has no problem management, so nobody owns or has time for root-cause investigation of repeat faults.
 commercial_value_dimensions: Trading continuity, staff productivity, data integrity, support cost and customer experience
 sources:
-  - https://support.atlassian.com/jira-service-management-cloud/docs/what-is-the-aim-of-problem-management/ | https://support.atlassian.com/jira-service-management-cloud/docs/what-is-the-aim-of-problem-management/
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
+  - What is the aim of problem management? - Jira Service Management Cloud - Atlassian Support | https://support.atlassian.com/jira-service-management-cloud/docs/what-is-the-aim-of-problem-management/
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+related:
+  - When your website is up but the business process behind it is down | /patterns/when-your-website-is-up-but-the-business-process-behind-it-is-down/
+  - When Cloud Spend Grows but Reliability Does Not | /patterns/when-cloud-spend-grows-but-reliability-does-not/
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
 summary: The same server freezes, the same link drops, the same integration stops, and each time someone restarts it and moves on. Why recurring outages never get a permanent fix.
 layout: plain
 ---

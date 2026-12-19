@@ -13,11 +13,15 @@ problem_domain: Quote-to-Cash & Revenue Operations
 problem_owner: Sales operations or revenue operations lead, with finance owning the figures commission is reconciled to
 budget_owner: Chief revenue officer, financial director or managing director
 sources:
-  - https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines | https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines
-  - https://docs.stripe.com/invoicing/integration/workflow-transitions | https://docs.stripe.com/invoicing/integration/workflow-transitions
-  - https://docs.stripe.com/invoicing/dashboard/credit-notes | https://docs.stripe.com/invoicing/dashboard/credit-notes
-  - https://learn.microsoft.com/en-us/training/modules/configure-manage-order-cash-dyn365-supply-chain-mgmt/8-commissions | https://learn.microsoft.com/en-us/training/modules/configure-manage-order-cash-dyn365-supply-chain-mgmt/8-commissions
-  - https://www.sars.gov.za/types-of-tax/pay-as-you-earn/ | https://www.sars.gov.za/types-of-tax/pay-as-you-earn/
+  - Set up and manage object pipelines | https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines
+  - Status transitions and finalization | https://docs.stripe.com/invoicing/integration/workflow-transitions
+  - Issue credit notes | https://docs.stripe.com/invoicing/dashboard/credit-notes
+  - Set up commissions - Training | https://learn.microsoft.com/en-us/training/modules/configure-manage-order-cash-dyn365-supply-chain-mgmt/8-commissions
+  - Pay As You Earn - South African Revenue Service | https://www.sars.gov.za/types-of-tax/pay-as-you-earn/
+related:
+  - When sales and finance work from different product and price data | /discovery/sales-and-finance-use-different-product-and-price-data/
+  - Why sales quotes have to be re-keyed before an order can start | /discovery/why-sales-quotes-have-to-be-re-keyed-before-orders/
+  - Why pricing rules end up copied across the CRM, spreadsheets and the ERP | /discovery/why-the-same-pricing-rules-are-maintained-in-three-places-and-drift-apart/
 summary: The CRM says won, the invoice was credited, the bank shows part payment. Why commission runs need one agreed commissionable event before the spreadsheet can go.
 layout: plain
 ---

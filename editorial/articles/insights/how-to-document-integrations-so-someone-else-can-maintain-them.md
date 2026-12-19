@@ -10,9 +10,13 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Process Documentation
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html
-  - https://spec.openapis.org/oas/v3.1.0 | https://spec.openapis.org/oas/v3.1.0
-  - https://google.github.io/styleguide/docguide/best_practices.html | https://google.github.io/styleguide/docguide/best_practices.html
+  - OPS07-BP03 Use runbooks to perform procedures - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html
+  - OpenAPI Specification v3.1.0 | https://spec.openapis.org/oas/v3.1.0
+  - Documentation Best Practices | https://google.github.io/styleguide/docguide/best_practices.html
+related:
+  - How to Keep SOPs From Becoming Outdated PDFs | /insights/how-to-keep-sops-from-becoming-outdated-pdfs/
+  - When a Checklist Is Better Than an SOP | /insights/when-a-checklist-is-better-than-an-sop-for-routine-business-tasks/
+  - How to Document a Workflow People Will Actually Follow | /insights/writing-down-a-workflow-so-that-it-gets-used/
 summary: Most integrations are understood by one person until that person leaves. What to write down about each connection so a new developer, supplier or operations lead can keep it running.
 layout: plain
 ---

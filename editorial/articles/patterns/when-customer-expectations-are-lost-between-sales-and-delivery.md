@@ -15,7 +15,11 @@ primary_identification: Lost customer context: the sales-to-delivery handover is
 commercial_value_dimensions: Retention, customer experience, margin, legal exposure and referral reputation
 sources:
   - https://www.gov.za/sites/default/files/32186_467.pdf | https://www.gov.za/sites/default/files/32186_467.pdf
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - Why does winning a customer create an internal scramble? | /patterns/why-does-winning-a-customer-create-an-internal-scramble/
+  - When Client Information Is Collected but Not Reused | /patterns/when-client-information-is-collected-but-not-reused/
+  - Why Customers Have to Chase the Next Step After Signing | /patterns/why-customers-have-to-chase-the-next-step-after-signing/
 summary: Delivery meets the contract, yet the customer is unhappy. What sales learned about why the customer bought, and what was promised in meetings, never reached the people serving them.
 layout: plain
 ---

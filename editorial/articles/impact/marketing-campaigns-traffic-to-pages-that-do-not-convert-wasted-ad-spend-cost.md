@@ -13,8 +13,12 @@ commercial_domain: Digital Marketing Operations
 primary_pain: Marketing campaigns send paid and earned traffic to pages that are slow, generic or unrelated to the campaign message, so few visitors take action
 primary_cost_mechanism: Advertising spend on clicks that do not convert, higher cost per click from weak landing page ratings, lost enquiries and sales from interested visitors, and misleading campaign results that lead to cutting channels that could have worked
 sources:
-  - https://support.google.com/google-ads/answer/2404197 | https://support.google.com/google-ads/answer/2404197
-  - https://web.dev/articles/vitals | https://web.dev/articles/vitals
+  - About Quality Score for Search campaigns - Google Ads Help | https://support.google.com/google-ads/answer/2404197
+  - Web Vitals - Articles - web.dev | https://web.dev/articles/vitals
+related:
+  - Paying the same supplier invoice twice: The direct cost of weak controls | /impact/duplicate-supplier-invoice-payments-weak-controls-cost/
+  - Answering the same question again: The payroll cost of undocumented know-how | /impact/same-internal-questions-undocumented-knowledge-cost/
+  - Software bought before the process was defined: What failed implementations cost | /impact/technology-bought-before-process-defined-failed-implementation-wasted-licences/
 summary: Campaigns send paid visitors to a homepage, a slow page or a page that never answers the question in the ad. The clicks are bought and paid for, and most of them leave without enquiring.
 layout: plain
 ---

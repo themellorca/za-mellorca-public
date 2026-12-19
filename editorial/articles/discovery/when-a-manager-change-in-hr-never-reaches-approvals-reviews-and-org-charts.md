@@ -13,9 +13,13 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR operations or people operations manager, working with the head of IT who owns the directory
 budget_owner: CHRO or COO
 sources:
-  - https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision
-  - https://learn.microsoft.com/en-us/entra/id-governance/create-access-review | https://learn.microsoft.com/en-us/entra/id-governance/create-access-review
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows
+  - Plan cloud HR application to Microsoft Entra user provisioning - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision
+  - Create an access review of groups and applications - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/create-access-review
+  - Approve or reject documents in workflows - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows
+related:
+  - Employee onboarding leaves HR chasing every other department | /discovery/employee-onboarding-leaves-hr-chasing-multiple-departments/
+  - Why dashboards keep running after the process they measure has changed | /discovery/dashboards-outlive-the-process-they-measure/
+  - Why routine data access requests take days instead of hours | /discovery/data-access-requests-take-too-long-for-routine-analysis/
 summary: A staff member moves to a new team, but purchase approvals, leave requests and access reviews still go to the old manager. Why reporting lines drift between HR and other systems, and how to make one change flow everywhere.
 layout: plain
 ---

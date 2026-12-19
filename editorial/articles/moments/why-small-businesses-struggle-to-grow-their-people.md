@@ -15,9 +15,13 @@ human_dividend: Optionality: staff build skills that open future roles, and the 
 trade_off: Learners make mistakes; coaching takes the owner's time at first; trained staff may leave; some staff prefer not to stretch.
 epistemic_state: HYPOTHESISED: reasoned from skills legislation, SARS levy guidance and workplace control standards, not from surveyed training levels in South African small businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/skills-development-act | https://www.gov.za/documents/skills-development-act
-  - https://www.sars.gov.za/types-of-tax/skills-development-levy/ | https://www.sars.gov.za/types-of-tax/skills-development-levy/
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Skills Development Act 97 of 1998 - South African Government | https://www.gov.za/documents/skills-development-act
+  - Skills Development Levy - South African Revenue Service | https://www.sars.gov.za/types-of-tax/skills-development-levy/
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
+  - When Curiosity Is Squeezed Out by Busywork | /moments/when-curiosity-is-squeezed-out-by-busywork/
+  - The apprentice who learns workarounds instead of craft | /moments/the-apprentice-who-learns-workarounds-instead-of-craft/
 summary: In many small firms, everything routes through the owner, so staff never get the chance to stretch. The ceiling on people's growth is often the owner's calendar. How to open up room for others to develop.
 layout: plain
 ---

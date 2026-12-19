@@ -13,9 +13,13 @@ commercial_domain: Business Continuity
 primary_pain: Backups are checked for accidental failure but never tested against an attacker who can reach, delete, encrypt or corrupt them before launching ransomware
 primary_cost_mechanism: Total loss of recovery options, pressure to pay or rebuild from scratch, extended downtime and lost revenue, permanent data loss, and higher incident-response and reconstruction fees
 sources:
-  - https://www.cisa.gov/stopransomware/ransomware-guide | https://www.cisa.gov/stopransomware/ransomware-guide
-  - https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world | https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
-  - https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-cloud-backups | https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-cloud-backups
+  - #StopRansomware Guide - CISA | https://www.cisa.gov/stopransomware/ransomware-guide
+  - Offline backups in an online world | https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
+  - Principles for ransomware-resistant cloud backups | https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-cloud-backups
+related:
+  - The Outage Nobody Rehearsed: The Cost of Improvising When Systems Go Down | /impact/never-practising-technology-outage-operations-confusion-prolonged-interruption-cost/
+  - Servers Backed Up, Cloud Apps Exposed: The Cost of Half a Backup Plan | /impact/servers-backed-up-saas-cloud-application-data-unprotected-incomplete-backup-cost/
+  - A Recovery Plan That Depends on One Person Is Not a Plan | /impact/recovery-plan-depends-on-one-employee-unavailable-person-financial-risk/
 summary: Many businesses check that backups run and even that files restore, but never ask whether an intruder with stolen credentials could delete, encrypt or quietly corrupt those backups first. When ransomware arrives, recovery disappears with the production data.
 layout: plain
 ---

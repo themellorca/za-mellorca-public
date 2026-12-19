@@ -15,8 +15,12 @@ human_dividend: Optionality: a regular cost review rebuilds a cushion, so the ow
 trade_off: Reviews take time; cancelling tools can lose data; switching banks has its own friction; some recurring costs are worth keeping.
 epistemic_state: HYPOTHESISED: reasoned from SARS record-keeping guidance and credit legislation, not from audited costs in South African small businesses; the worked example is illustrative.
 sources:
-  - https://www.sars.gov.za/client-segments/record-keeping/ | https://www.sars.gov.za/client-segments/record-keeping/
-  - https://www.gov.za/documents/national-credit-act | https://www.gov.za/documents/national-credit-act
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/client-segments/record-keeping/
+  - National Credit Act 34 of 2005 - South African Government | https://www.gov.za/documents/national-credit-act
+related:
+  - When Growth Costs More Than It Earns | /moments/when-growth-costs-more-than-it-earns/
+  - The small business owner choosing growth on their own terms | /moments/the-owner-choosing-growth-on-their-own-terms/
+  - The Owner Who Pays Themselves Last | /moments/the-owner-who-pays-themselves-last/
 summary: Bank charges, unused subscriptions, credit fees and small recurring debits rarely look serious on their own. Together they quietly remove the cushion a small business needs to choose its next move.
 layout: plain
 ---

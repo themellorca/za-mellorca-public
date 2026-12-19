@@ -13,8 +13,12 @@ commercial_domain: Project Operations
 primary_pain: Project files are spread across email attachments, chat groups, personal folders and local drives, so nobody is sure which version is current
 primary_cost_mechanism: Staff time searching for and reconciling files, rework when people build on outdated versions, delays and disputes when client instructions cannot be found, slower handovers when people change, and exposure of client personal information in uncontrolled locations
 sources:
-  - https://learn.microsoft.com/en-us/sharepoint/teams-connected-sites | https://learn.microsoft.com/en-us/sharepoint/teams-connected-sites
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Teams and SharePoint integration - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/teams-connected-sites
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - Too Many Project Meetings Because Nothing Else Shows Status: The Payroll Cost | /impact/project-meetings-multiply-when-status-is-not-visible-coordination-payroll-cost/
+  - Deadlines slip when dependencies are hidden: What avoidable delay costs | /impact/project-deadlines-slipping-hidden-dependencies-avoidable-delay-cost/
+  - Which version is final? The cost of teams working from different copies | /impact/conflicting-document-versions-rework-decision-cost/
 summary: A drawing in one person's email, the client's comments in a chat group, the latest quote in someone's personal folder. When a project has no single home for its files, teams work from the wrong version and lose hours finding the right one.
 layout: plain
 ---

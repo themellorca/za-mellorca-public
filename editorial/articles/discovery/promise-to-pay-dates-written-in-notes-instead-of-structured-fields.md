@@ -13,9 +13,13 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit control or finance operations manager
 budget_owner: Financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/coll-process-auto-faq | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/coll-process-auto-faq
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/collectionsworkspace | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/collectionsworkspace
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - Collections process automation FAQ - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/coll-process-auto-faq
+  - Collections coordinator workspace - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/collectionsworkspace
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+related:
+  - Sales promises payment extensions that finance cannot see | /discovery/how-informal-payment-extensions-from-sales-undermine-collections/
+  - Why credit notes take too long to reach the people chasing payment | /discovery/why-credit-notes-take-too-long-to-reach-the-people-chasing-payment/
+  - Customer payment plans kept in a spreadsheet beside the ledger | /discovery/customer-payment-plans-kept-in-a-spreadsheet-beside-the-ledger/
 summary: When a customer says they will pay on Friday and that date lives in a free-text note, nobody is alerted when Friday passes. How to record promises so broken ones are caught the next morning.
 layout: plain
 ---

@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: There is no single, maintained record of which people and outside parties can access each business system and at what level
 primary_cost_mechanism: Repeated manual investigation for every audit, insurer and client request, audit findings and extra testing, slower incident containment, insurance and tender risk, and unused paid accounts
 sources:
-  - https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
-  - https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Identity and access management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+  - What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - No Clear Way to Report a Suspicious Email: The Cost of Slower Detection | /impact/no-process-reporting-suspicious-emails-security-incidents-slower-detection-damage-cost/
+  - Suppliers With Broad System Access: The Cost When One of Them Is Breached | /impact/third-party-suppliers-broad-access-business-systems-supplier-security-exposure-cost/
+  - The Contractor Who Never Logged Out: The Cost of Forgotten Vendor Access | /impact/vendors-access-systems-after-work-complete-forgotten-third-party-access-security-cost/
 summary: Most businesses keep user lists in each system separately and nobody holds the combined picture. Every audit, insurance renewal or security incident then begins with days of manual investigation.
 layout: plain
 ---

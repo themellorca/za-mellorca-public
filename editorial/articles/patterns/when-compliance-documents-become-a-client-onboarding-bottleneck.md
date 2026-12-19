@@ -14,8 +14,12 @@ observable_condition: Signed clients wait weeks to be activated while registrati
 primary_identification: Unstructured evidence collection: no defined document set per client type, no acceptance rules, no single secure intake and no visible status, so a fixed requirement becomes an open-ended negotiation.
 commercial_value_dimensions: Time-to-revenue, administrative capacity, compliance and privacy risk, and first impressions of client experience
 sources:
-  - https://www.sars.gov.za/individuals/manage-your-tax-compliance-status/ | https://www.sars.gov.za/individuals/manage-your-tax-compliance-status/
+  - Manage your Tax Compliance Status - South African Revenue Service | https://www.sars.gov.za/individuals/manage-your-tax-compliance-status/
   - https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-act-2013-004.pdf | https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-act-2013-004.pdf
+related:
+  - When Service Delivery Begins Without a Clear Operational Handoff | /patterns/when-service-delivery-begins-without-a-clear-operational-handoff/
+  - The Cost of Onboarding That Cannot Handle Volume | /patterns/the-cost-of-onboarding-that-cannot-handle-volume/
+  - Why Customers Have to Chase the Next Step After Signing | /patterns/why-customers-have-to-chase-the-next-step-after-signing/
 summary: New clients are signed, but work cannot start until registration papers, tax status and ID copies arrive. Why document collection stalls onboarding and how to redesign it.
 layout: plain
 ---

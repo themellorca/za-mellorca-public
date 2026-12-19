@@ -15,9 +15,13 @@ human_dividend: Predictability: staff know who to call, what they may do first a
 trade_off: On-call duty needs fair rotation and pay; contact lists go stale; pre-agreed authority accepts some different decisions; unusual events still need judgement.
 epistemic_state: HYPOTHESISED: reasoned from occupational health legislation and workplace wellbeing guidance, not from incident data in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/occupational-health-and-safety-act | https://www.gov.za/documents/occupational-health-and-safety-act
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Occupational Health and Safety Act 85 of 1993 - South African Government | https://www.gov.za/documents/occupational-health-and-safety-act
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - The sleep lost over a system nobody else understands | /moments/the-sleep-lost-over-a-system-only-one-person-understands/
+  - When Unsafe Shortcuts Are Built Into the Workflow | /moments/when-unsafe-shortcuts-are-built-into-the-finance-workflow/
+  - Why Security Incidents Carry a Human Cost Too | /moments/the-human-cost-of-a-security-incident-beyond-the-servers/
 summary: When something goes wrong at work, the first question is often who to call. If nobody knows, the person on the spot carries the risk and the decision alone. Why escalation paths are a safety measure as much as an admin one.
 layout: plain
 ---

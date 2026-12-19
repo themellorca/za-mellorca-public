@@ -13,8 +13,12 @@ commercial_domain: Finance
 primary_pain: The business cannot see which customers consume disproportionate service, delivery, administration and collection effort relative to what they pay
 primary_cost_mechanism: Margin eroded by unpriced service demands, staff capacity absorbed by a minority of customers, discounts given to customers who are already unprofitable, and growth plans aimed at the wrong customer segments
 sources:
-  - https://hbr.org/2004/11/time-driven-activity-based-costing | https://hbr.org/2004/11/time-driven-activity-based-costing
-  - https://www.fm-magazine.com/news/2022/oct/valuing-customers-part-1-profitability-based-past-performance/ | https://www.fm-magazine.com/news/2022/oct/valuing-customers-part-1-profitability-based-past-performance/
+  - Time-Driven Activity-Based Costing | https://hbr.org/2004/11/time-driven-activity-based-costing
+  - Valuing customers: Part 1 — profitability based on past performance - FM | https://www.fm-magazine.com/news/2022/oct/valuing-customers-part-1-profitability-based-past-performance/
+related:
+  - One Customer, Three Account Numbers: The Cost of Duplicate Customer Records | /impact/multiple-customer-numbers-same-customer-duplicate-records-reporting-cost/
+  - Cash Trouble You See Too Late: What Delayed Warning Costs | /impact/not-seeing-cash-flow-problems-until-urgent-cost-of-delayed-financial-warning/
+  - Who Approved That Payment? The Cost of Supplier Payments With No Trail | /impact/supplier-payments-without-clear-approval-trail-fraud-audit-cost/
 summary: Two customers pay the same price. One orders once a month and never calls. The other places ten urgent orders, phones support every week and pays late. Without cost-to-serve figures, both look equally profitable.
 layout: plain
 ---

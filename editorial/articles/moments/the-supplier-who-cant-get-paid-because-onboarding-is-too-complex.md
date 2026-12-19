@@ -15,9 +15,13 @@ human_dividend: Financial breathing room: a short, clear onboarding route lets s
 trade_off: Supplier checks exist to stop fraud and meet legal duties; removing them carelessly raises risk; simpler forms need someone to redesign them; some sectors require more verification.
 epistemic_state: HYPOTHESISED: reasoned from SARS and government supplier-registration guidance and W3C form guidance, not from measured onboarding times or payment delays; the worked example is illustrative.
 sources:
-  - https://www.sars.gov.za/businesses-and-employers/manage-your-tax-compliance-status/ | https://www.sars.gov.za/businesses-and-employers/manage-your-tax-compliance-status/
-  - https://www.gov.za/faq/finance-business/how-do-i-register-central-supplier-database-government | https://www.gov.za/faq/finance-business/how-do-i-register-central-supplier-database-government
-  - https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html | https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html
+  - Manage your Tax Compliance Status - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/manage-your-tax-compliance-status/
+  - How do I register on the central supplier database for government? - South African Government | https://www.gov.za/faq/finance-business/how-do-i-register-central-supplier-database-government
+  - Understanding Success Criterion 3.3.7: Redundant Entry - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html
+related:
+  - When rural connectivity decides who can work remotely | /moments/when-a-weak-signal-decides-who-gets-flexible-work/
+  - The Small Business Priced Out of Its Own Tools | /moments/the-small-business-priced-out-of-the-tools-built-to-help-it/
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
 summary: The work is delivered and the invoice is ready, but the supplier is not yet on the customer's system. For a small business, a vendor registration pack can stand between finished work and the money it is owed.
 layout: plain
 ---

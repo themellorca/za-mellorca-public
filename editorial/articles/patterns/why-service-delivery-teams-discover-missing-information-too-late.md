@@ -14,9 +14,13 @@ observable_condition: Delivery teams find out partway through a job that essenti
 primary_identification: No completeness check at intake: the business does not define or verify the information each service needs before work starts, so gaps are found during delivery.
 commercial_value_dimensions: Delivery margin, rework capacity, service quality, scheduling reliability and client confidence
 sources:
-  - https://www.lean.org/lexicon-terms/error-proofing/ | https://www.lean.org/lexicon-terms/error-proofing/
-  - https://www.lean.org/lexicon-terms/jidoka/ | https://www.lean.org/lexicon-terms/jidoka/
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Error-Proofing - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/error-proofing/
+  - Jidoka - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/jidoka/
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - When Client Information Is Collected but Not Reused | /patterns/when-client-information-is-collected-but-not-reused/
+  - When client onboarding starts with a chain of emails | /patterns/when-client-onboarding-starts-with-a-chain-of-emails/
+  - When Customer Expectations Are Lost Between Sales and Delivery | /patterns/when-customer-expectations-are-lost-between-sales-and-delivery/
 summary: A job is half done before someone notices the measurements, access details or approvals were never collected. Why missing information surfaces late, and how to catch it at the door.
 layout: plain
 ---

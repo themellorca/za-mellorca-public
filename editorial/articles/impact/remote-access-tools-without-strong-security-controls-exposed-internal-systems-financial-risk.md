@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: Remote desktop and remote-control tools are exposed to the internet or left running unattended, protected only by passwords, without multi-factor authentication or session logs
 primary_cost_mechanism: Ransomware downtime and lost trading days, remote-control payment fraud, incident response and rebuild costs, personal-information exposure and insurer or client consequences
 sources:
-  - https://www.cisa.gov/resources-tools/resources/guide-securing-remote-access-software | https://www.cisa.gov/resources-tools/resources/guide-securing-remote-access-software
-  - https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a
-  - https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+  - Guide to Securing Remote Access Software - CISA | https://www.cisa.gov/resources-tools/resources/guide-securing-remote-access-software
+  - Protecting Against Malicious Use of Remote Monitoring and Management Software - CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a
+  - Identity and access management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+related:
+  - Passwords in Spreadsheets and Chats: The Business Risk of Insecure Storage | /impact/business-passwords-stored-documents-spreadsheets-chat-credential-risk/
+  - Sensitive files open to everyone: The cost of permissions nobody manages | /impact/sensitive-files-open-to-everyone-unmanaged-permissions-overexposure-privacy-cost/
+  - Laptops Secured, Phones Ignored: The Risk of Incomplete Device Security | /impact/mobile-phones-tablets-unprotected-work-devices-incomplete-device-security-financial-risk/
 summary: Remote desktop left open to the internet and remote-control apps protected only by a password are common routes for ransomware and fraud. The fix is mostly configuration, but the risk stays invisible until it is used.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit manager or finance operations manager
 budget_owner: Financial director or managing director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/collectionsworkspace | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/collectionsworkspace
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders
+  - Collections coordinator workspace - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/collectionsworkspace
+  - Collections management key concepts - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts
+  - Set Up Reminder Terms and Levels - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders
+related:
+  - Recurring invoice failures are handled as isolated exceptions | /discovery/why-recurring-invoice-failures-need-a-reason-code-and-an-owner/
+  - Customers receive reminders for invoices they already paid | /discovery/why-paying-customers-still-get-overdue-invoice-reminders/
+  - Customer payments arrive without the references needed to match them | /discovery/customer-payments-arrive-without-the-references-needed-to-match-them/
 summary: A R1.2 million milestone invoice gets the same reminder sequence as a R3,000 monthly fee. Why one collections process for every invoice size is a cash risk, and how to give large invoices their own watch list.
 layout: plain
 ---

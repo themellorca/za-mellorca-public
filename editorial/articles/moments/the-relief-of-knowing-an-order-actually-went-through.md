@@ -15,8 +15,12 @@ human_dividend: Predictability: a clear confirmation and visible status let cust
 trade_off: Too many notifications become noise; status that is wrong is worse than none; tracking needs someone to keep it accurate; messages cost money on some channels.
 epistemic_state: HYPOTHESISED: reasoned from established usability and accessibility guidance, not from measured order or call data in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.nngroup.com/articles/visibility-system-status/ | https://www.nngroup.com/articles/visibility-system-status/
-  - https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html | https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html
+  - Visibility of System Status | https://www.nngroup.com/articles/visibility-system-status/
+  - Understanding Success Criterion 4.1.3: Status Messages - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html
+related:
+  - The Friction Customers Feel Before They Ever Speak to You | /moments/the-friction-customers-feel-before-they-ever-speak-to-you/
+  - Why Getting Paid Shouldn't Require Persistence | /moments/why-getting-paid-shouldnt-require-persistence/
+  - When Booking a Patient Appointment Takes Longer Than the Appointment | /moments/when-booking-a-patient-appointment-takes-longer-than-the-appointment/
 summary: Did the payment go off? Did the supplier receive it? When systems stay silent after an order, customers and staff fill the gap with phone calls and worry. Why clear confirmation is a small kindness with real returns.
 layout: plain
 ---

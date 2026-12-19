@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: PMO or delivery lead
 budget_owner: COO or CIO, with the CFO who approved the business case
 sources:
-  - https://www.finance-ni.gov.uk/articles/realising-and-tracking-programme-and-project-benefits | https://www.finance-ni.gov.uk/articles/realising-and-tracking-programme-and-project-benefits
-  - https://www.finance-ni.gov.uk/articles/programme-and-project-benefits-evaluation | https://www.finance-ni.gov.uk/articles/programme-and-project-benefits-evaluation
-  - https://www.gov.uk/government/publications/the-magenta-book | https://www.gov.uk/government/publications/the-magenta-book
+  - Realising and tracking programme and project benefits | https://www.finance-ni.gov.uk/articles/realising-and-tracking-programme-and-project-benefits
+  - Programme and project benefits evaluation | https://www.finance-ni.gov.uk/articles/programme-and-project-benefits-evaluation
+  - The Magenta Book | https://www.gov.uk/government/publications/the-magenta-book
+related:
+  - Why development environments keep running after projects stop | /discovery/development-environments-keep-running-after-projects-stop/
+  - Why dashboards keep running after the process they measure has changed | /discovery/dashboards-outlive-the-process-they-measure/
+  - Why credit checks happen after sales has already promised delivery | /discovery/why-credit-checks-happen-after-sales-has-promised-delivery/
 summary: Projects are funded on promised savings and revenue, then closed without anyone checking whether those benefits arrived. Why benefit tracking stops at go-live and how to keep it running until the results are known.
 layout: plain
 ---

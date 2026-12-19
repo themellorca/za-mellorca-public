@@ -13,9 +13,13 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit control or finance operations manager
 budget_owner: Financial director
 sources:
-  - https://learn.microsoft.com/en-us/training/modules/configure-accounts-receivable-dyn365-finance/2-payment-schedule | https://learn.microsoft.com/en-us/training/modules/configure-accounts-receivable-dyn365-finance/2-payment-schedule
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/coll-process-auto-faq | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/coll-process-auto-faq
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - Payment Schedule - Training | https://learn.microsoft.com/en-us/training/modules/configure-accounts-receivable-dyn365-finance/2-payment-schedule
+  - Collections process automation FAQ - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/coll-process-auto-faq
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+related:
+  - Why credit notes take too long to reach the people chasing payment | /discovery/why-credit-notes-take-too-long-to-reach-the-people-chasing-payment/
+  - Payment reminders are still sent by hand from individual inboxes | /discovery/payment-reminders-sent-manually-from-individual-inboxes/
+  - Promise-to-pay dates written in notes instead of structured fields | /discovery/promise-to-pay-dates-written-in-notes-instead-of-structured-fields/
 summary: An arrangement to clear R240,000 in six instalments lives in a workbook only the credit controller opens. Why that leaves reminders, forecasts and missed instalments out of step, and how to record plans where collections can act on them.
 layout: plain
 ---

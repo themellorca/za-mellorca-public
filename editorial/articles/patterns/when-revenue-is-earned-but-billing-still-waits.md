@@ -14,8 +14,12 @@ observable_condition: Work is finished and accepted by the customer, but the inv
 primary_identification: Disconnected billing trigger: the operational event that makes work billable does not reach finance at the moment it happens, with the details needed to invoice.
 commercial_value_dimensions: Cash flow and working capital, revenue completeness, dispute reduction and VAT invoicing compliance
 sources:
-  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
-  - https://www.sars.gov.za/businesses-and-employers/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+  - IFRS - IFRS 15 Revenue from Contracts with Customers | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+related:
+  - Why supplier invoices still need so many hands before they are paid | /patterns/why-supplier-invoices-still-need-so-many-hands-before-they-are-paid/
+  - When cash collection depends on someone remembering to follow up | /patterns/when-cash-collection-depends-on-someone-remembering-to-follow-up/
+  - When Finance Cannot See the Operational Event That Triggers Billing | /patterns/when-finance-cannot-see-the-event-that-triggers-billing/
 summary: The work is finished and the customer is satisfied, but the invoice goes out days or weeks later. Why the gap between earning and billing opens, and how to close it.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Financial controller or finance manager, with the commercial or legal manager responsible for customer contracts
 budget_owner: Financial director or CFO
 sources:
-  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
-  - https://docs.stripe.com/revenue-recognition/methodology | https://docs.stripe.com/revenue-recognition/methodology
+  - IFRS - IFRS 15 Revenue from Contracts with Customers | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - How Revenue Recognition works | https://docs.stripe.com/revenue-recognition/methodology
+related:
+  - Business users cannot see contract status without asking legal | /discovery/business-users-cannot-see-contract-status-without-asking-legal/
+  - Contract details typed again into the CRM and the ERP, and why the copies drift | /discovery/contract-details-typed-again-into-the-crm-and-the-erp/
+  - When payment terms agreed in a contract never reach the finance system | /discovery/when-payment-terms-agreed-in-a-contract-never-reach-the-finance-system/
 summary: The promises, prices and periods that decide when revenue counts are in the agreement, but finance only sees invoices. How to build a contract-to-finance hand-off that gives revenue schedules the right inputs.
 layout: plain
 ---

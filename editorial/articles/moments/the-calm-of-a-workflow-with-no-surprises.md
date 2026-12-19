@@ -15,9 +15,13 @@ human_dividend: Predictability: the workflow runs the same way each time, except
 trade_off: Standard processes adapt more slowly; some people prefer improvising; single intake routes frustrate senders; backup approvers spread authority; surprises never disappear entirely.
 epistemic_state: HYPOTHESISED: reasoned from HSE workplace stress standards and operational practice on repetitive work, not from measured administrator workload or wellbeing data; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
-  - https://www.hse.gov.uk/stress/standards/change.htm | https://www.hse.gov.uk/stress/standards/change.htm
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Management Standards - Change - HSE | https://www.hse.gov.uk/stress/standards/change.htm
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+related:
+  - Why the Best Process Is the One People Don't Notice | /moments/why-the-best-process-is-the-one-people-dont-notice/
+  - The Relief When Data Entry Simply Disappears | /moments/the-relief-when-data-entry-simply-disappears/
+  - The Joy of a Process That Finishes Itself | /moments/the-joy-of-a-process-that-finishes-itself/
 summary: Some admin work is hard. Much of it is simply unpredictable: the missing approval, the changed form, the step nobody mentioned. What predictable finance and admin workflows give back to the people who run them.
 layout: plain
 ---

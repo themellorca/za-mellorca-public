@@ -15,8 +15,12 @@ human_dividend: Time: one master record means the change is made once, confirmed
 trade_off: Integrations cost money and setup time; offline copies persist; a single master spreads errors too; some tools will not connect.
 epistemic_state: HYPOTHESISED: reasoned from data-protection law and public-sector data guidance, not from studies of customer records in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/protection-personal-information-act | https://www.gov.za/documents/protection-personal-information-act
-  - https://www.gov.uk/guidance/make-better-use-of-data | https://www.gov.uk/guidance/make-better-use-of-data
+  - Protection of Personal Information Act 4 of 2013 - South African Government | https://www.gov.za/documents/protection-personal-information-act
+  - Make better use of data | https://www.gov.uk/guidance/make-better-use-of-data
+related:
+  - When a Simple Change Needs Three Departments | /moments/when-a-simple-change-needs-sign-off-from-three-departments/
+  - Why Smooth Systems Are Noticed Only When They Fail | /moments/why-smooth-systems-are-noticed-only-when-they-fail/
+  - Why Getting Paid Shouldn't Require Persistence | /moments/why-getting-paid-shouldnt-require-persistence/
 summary: A customer moves house and tells the business once. Months later invoices, deliveries and statements still go to the old address, because the change reached only one of five systems. Why a change should be made once.
 layout: plain
 ---

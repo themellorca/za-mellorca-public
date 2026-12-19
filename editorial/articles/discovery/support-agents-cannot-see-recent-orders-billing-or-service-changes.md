@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Head of customer service or support operations
 budget_owner: COO or customer experience lead
 sources:
-  - https://developer.zendesk.com/documentation/apps/build-an-app/prompt-and-personalized-service-with-a-single-view-for-your-customer/ | https://developer.zendesk.com/documentation/apps/build-an-app/prompt-and-personalized-service-with-a-single-view-for-your-customer/
-  - https://support.zendesk.com/hc/en-us/articles/4408829170458-Viewing-customer-context-for-user-history-and-device-information | https://support.zendesk.com/hc/en-us/articles/4408829170458-Viewing-customer-context-for-user-history-and-device-information
+  - Using the Zendesk developer platform to give support agents a unified view of the customer | https://developer.zendesk.com/documentation/apps/build-an-app/prompt-and-personalized-service-with-a-single-view-for-your-customer/
+  - Viewing customer context for user, history, and device information | https://support.zendesk.com/hc/en-us/articles/4408829170458-Viewing-customer-context-for-user-history-and-device-information
+related:
+  - Why AI agents can answer questions but cannot complete work across business systems | /discovery/why-ai-agents-cannot-complete-work-across-business-systems/
+  - Why account managers cannot see where their customers' orders stand | /discovery/why-account-managers-have-to-phone-operations-to-find-out-an-order-s-status/
+  - Why goods received do not reach customer availability promptly | /discovery/why-goods-received-do-not-reach-customer-availability-promptly/
 summary: Customers call about an order or a bill, and the agent can only see the ticket. Why support teams work blind as volumes grow, and how to put order, billing and service context next to every case.
 layout: plain
 ---

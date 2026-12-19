@@ -15,8 +15,12 @@ human_dividend: Time: the customer gets a clear price within a day and the offic
 trade_off: Standard prices can under-quote unusual jobs; site visits are sometimes genuinely necessary; templates can feel impersonal; faster quoting may raise customer expectations of faster scheduling too.
 epistemic_state: HYPOTHESISED: reasoned from vendor documentation on quote workflows and published research on enquiry response, not from measured quote times in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-make-offers | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-make-offers
-  - https://hbr.org/2011/03/the-short-life-of-online-sales-leads | https://hbr.org/2011/03/the-short-life-of-online-sales-leads
+  - Make sales quotes - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-make-offers
+  - The Short Life of Online Sales Leads | https://hbr.org/2011/03/the-short-life-of-online-sales-leads
+related:
+  - The Expense Claim That Costs More Than the Expense | /moments/when-claiming-a-small-expense-costs-more-than-the-expense/
+  - When ordering supplies takes five emails | /moments/when-ordering-supplies-takes-five-emails/
+  - When a Refund Becomes a Project | /moments/when-a-refund-becomes-a-project/
 summary: A two-hour repair that needs a week of emails before anyone can say yes. Why slow quoting drains time on both sides of the counter, and how small firms can turn a request into a price in a day.
 layout: plain
 ---

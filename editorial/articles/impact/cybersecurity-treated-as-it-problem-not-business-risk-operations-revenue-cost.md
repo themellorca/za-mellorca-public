@@ -13,8 +13,12 @@ commercial_domain: Risk and Continuity
 primary_pain: Cybersecurity is treated as a technical task for IT rather than a business risk owned by leadership, so priorities, spending and recovery expectations are never linked to revenue and operations
 primary_cost_mechanism: Revenue lost during unplanned outages, misdirected security spending, longer recovery because priorities were never set, contractual and regulatory exposure, and lost client confidence
 sources:
-  - https://www.nist.gov/news-events/news/2024/02/nist-releases-version-20-landmark-cybersecurity-framework | https://www.nist.gov/news-events/news/2024/02/nist-releases-version-20-landmark-cybersecurity-framework
-  - https://www.ncsc.gov.uk/collection/board-toolkit | https://www.ncsc.gov.uk/collection/board-toolkit
+  - NIST Releases Version 2.0 of Landmark Cybersecurity Framework | https://www.nist.gov/news-events/news/2024/02/nist-releases-version-20-landmark-cybersecurity-framework
+  - Cyber Security Toolkit for Boards | https://www.ncsc.gov.uk/collection/board-toolkit
+related:
+  - The spreadsheet only one person understands: Financial and continuity risk | /impact/business-run-on-spreadsheet-one-person-understands-financial-continuity-risk/
+  - How much data could you lose? The cost of an undefined recovery point | /impact/undefined-recovery-point-how-much-data-business-can-lose-financial-risk/
+  - When One App Goes Down, Everything Stops: The Cost of Fragile Dependencies | /impact/business-processes-stop-when-one-application-unavailable-fragile-dependency-cost/
 summary: When security is filed under IT, decisions about what to protect, how fast to recover and how much to spend are made without the people who understand the revenue at stake. The gap becomes clear only when an incident halts trading.
 layout: plain
 ---

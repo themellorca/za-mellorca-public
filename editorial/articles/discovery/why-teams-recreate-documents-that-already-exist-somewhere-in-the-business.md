@@ -13,8 +13,12 @@ problem_domain: Knowledge & Document Operations
 problem_owner: Operations manager or information management lead
 budget_owner: COO or CIO
 sources:
-  - https://learn.microsoft.com/en-us/sharepoint/managed-metadata | https://learn.microsoft.com/en-us/sharepoint/managed-metadata
-  - https://learn.microsoft.com/en-us/purview/records-management | https://learn.microsoft.com/en-us/purview/records-management
+  - Introduction to managed metadata - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/managed-metadata
+  - Records management for documents and emails in Microsoft 365 | https://learn.microsoft.com/en-us/purview/records-management
+related:
+  - The same integration gets built twice when nobody can see it | /discovery/the-same-integration-gets-built-twice-when-nobody-can-see-it/
+  - Why internal teams cannot find the APIs your business already has | /discovery/apis-exist-but-internal-teams-cannot-find-them/
+  - Why teams cannot trace one business transaction across several systems | /discovery/teams-cannot-trace-a-business-transaction-across-systems/
 summary: Staff rebuild proposals, templates and reports from scratch because search does not surface the version that already exists. Why documents become unfindable, what an audit finding reveals, and how to fix it.
 layout: plain
 ---

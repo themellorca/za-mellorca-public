@@ -13,8 +13,12 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit controller or finance operations manager
 budget_owner: CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-apply-sales-transactions-manually | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-apply-sales-transactions-manually
+  - Correct or cancel a posted sales invoice - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice
+  - Reconcile customer payments with the cash receipt journal or from customer ledger entries - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-apply-sales-transactions-manually
+related:
+  - Customer payment plans kept in a spreadsheet beside the ledger | /discovery/customer-payment-plans-kept-in-a-spreadsheet-beside-the-ledger/
+  - Sales promises payment extensions that finance cannot see | /discovery/how-informal-payment-extensions-from-sales-undermine-collections/
+  - Failed direct debits do not automatically create follow-up work | /discovery/failed-direct-debits-do-not-automatically-create-follow-up-work/
 summary: A customer is promised a credit, but the credit controller only sees the full invoice as overdue. How slow credit note processing distorts collections and cash forecasts, and how to close the gap.
 layout: plain
 ---

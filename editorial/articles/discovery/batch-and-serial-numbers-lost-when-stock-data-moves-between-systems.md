@@ -13,8 +13,12 @@ problem_domain: Inventory & Order Operations
 problem_owner: Operations or supply chain manager
 budget_owner: COO or CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/trace-items-raw-materials-inventory-production-sales | https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/trace-items-raw-materials-inventory-production-sales
-  - https://learn.microsoft.com/en-us/training/modules/configure-inventory-management-dyn365-supply-chain-mgmt/4-serial-batch-numbers | https://learn.microsoft.com/en-us/training/modules/configure-inventory-management-dyn365-supply-chain-mgmt/4-serial-batch-numbers
+  - Item and raw material tracing in inventory, production, and sales - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/trace-items-raw-materials-inventory-production-sales
+  - Configure serial and batch numbers - Training | https://learn.microsoft.com/en-us/training/modules/configure-inventory-management-dyn365-supply-chain-mgmt/4-serial-batch-numbers
+related:
+  - Warehouse adjustments do not reach ecommerce systems quickly | /discovery/why-stock-corrections-in-the-warehouse-take-hours-to-reach-the-online-shop/
+  - New SKUs go on sale before every system has the product data | /discovery/launching-a-new-sku-before-every-system-knows-it-exists/
+  - Why a cancelled order keeps its stock locked away | /discovery/why-a-cancelled-order-keeps-its-stock-locked-away/
 summary: Batch and serial numbers are recorded at receiving but disappear or change as stock moves between warehouse, ERP and sales systems. Why traceability breaks at the interfaces, and how to keep it intact through a system replacement.
 layout: plain
 ---

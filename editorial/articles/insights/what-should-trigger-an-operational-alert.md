@@ -10,8 +10,12 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Automation Governance
 sources:
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
-  - https://sre.google/workbook/alerting-on-slos/ | https://sre.google/workbook/alerting-on-slos/
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Google SRE - Prometheus Alerting: Turn SLOs into Alerts | https://sre.google/workbook/alerting-on-slos/
+related:
+  - What Audit Trails Should Exist for Automated Decisions | /insights/what-audit-trails-should-exist-for-automated-decisions/
+  - How to identify the handoffs that cause delays | /insights/how-to-find-which-handoffs-are-slowing-your-work-down/
+  - What business processes need documentation first? | /insights/what-business-processes-need-documentation-first/
 summary: Too many alerts and people stop reading them; too few and problems reach customers first. A practical test for deciding which conditions deserve an alert, who gets it and how fast.
 layout: plain
 ---

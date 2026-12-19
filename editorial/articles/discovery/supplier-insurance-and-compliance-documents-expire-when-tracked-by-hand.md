@@ -13,10 +13,14 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Procurement lead or commercial manager responsible for supplier agreements, supported by legal or risk
 budget_owner: Financial director, COO or general counsel
 sources:
-  - https://www.sars.gov.za/businesses-and-employers/manage-your-tax-compliance-status/ | https://www.sars.gov.za/businesses-and-employers/manage-your-tax-compliance-status/
-  - https://www.sars.gov.za/individuals/manage-your-tax-compliance-status/how-to-verify-tax-compliance-status/ | https://www.sars.gov.za/individuals/manage-your-tax-compliance-status/how-to-verify-tax-compliance-status/
-  - https://docs.oracle.com/en/cloud/saas/procurement/25d/oapro/how-you-monitor-expiring-or-expired-supplier-business-classification-certificates.html | https://docs.oracle.com/en/cloud/saas/procurement/25d/oapro/how-you-monitor-expiring-or-expired-supplier-business-classification-certificates.html
-  - https://v2.support.procore.com/en-gb/faq-who-receives-notification-emails-when-a-vendors-insurance-expires | https://v2.support.procore.com/en-gb/faq-who-receives-notification-emails-when-a-vendors-insurance-expires
+  - Manage your Tax Compliance Status - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/manage-your-tax-compliance-status/
+  - How to verify Tax Compliance Status - South African Revenue Service | https://www.sars.gov.za/individuals/manage-your-tax-compliance-status/how-to-verify-tax-compliance-status/
+  - Implementing Procurement | https://docs.oracle.com/en/cloud/saas/procurement/25d/oapro/how-you-monitor-expiring-or-expired-supplier-business-classification-certificates.html
+  - Who receives notification email when a vendor's insurance expires? | https://v2.support.procore.com/en-gb/faq-who-receives-notification-emails-when-a-vendors-insurance-expires
+related:
+  - Why negotiated supplier terms cannot be compared side by side | /discovery/why-negotiated-supplier-terms-cannot-be-compared-side-by-side/
+  - When payment terms agreed in a contract never reach the finance system | /discovery/when-payment-terms-agreed-in-a-contract-never-reach-the-finance-system/
+  - Why sales teams start customer renewal conversations too late | /discovery/why-sales-teams-start-customer-renewal-conversations-too-late/
 summary: Insurance certificates, tax status and B-BBEE papers are filed at onboarding and then forgotten. How to turn supplier compliance into dated obligations with an owner, a reminder and a rule for lapses.
 layout: plain
 ---

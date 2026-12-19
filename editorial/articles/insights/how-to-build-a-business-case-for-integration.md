@@ -10,8 +10,12 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Systems Integration
 sources:
-  - https://hbr.org/2004/11/time-driven-activity-based-costing | https://hbr.org/2004/11/time-driven-activity-based-costing
-  - https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias | https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias
+  - Time-Driven Activity-Based Costing | https://hbr.org/2004/11/time-driven-activity-based-costing
+  - Green Book supplementary guidance: optimism bias | https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias
+related:
+  - Batch sync vs real-time sync: Which does the business actually need? | /insights/batch-or-real-time-sync-how-fast-does-each-data-flow-need-to-be/
+  - How to design integrations for change, not just for launch | /insights/how-to-design-integrations-that-survive-supplier-and-business-change/
+  - How Often Should You Review Your Integrations? | /insights/how-often-should-you-review-your-integrations/
 summary: Integration projects compete for budget with things people can see. How to build a credible case: measure today's cost, compare real options, count risk, correct for optimism and plan to check.
 layout: plain
 ---

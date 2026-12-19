@@ -14,8 +14,12 @@ observable_condition: Finance learns that a delivery, job completion, milestone,
 primary_identification: Invisible billing triggers: the events that create a right to invoice are recorded in operational tools or not at all, and no defined signal carries them to finance.
 commercial_value_dimensions: Revenue completeness, cash conversion, billing accuracy, finance capacity and revenue recognition confidence
 sources:
-  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
-  - https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage | https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage
+  - IFRS - IFRS 15 Revenue from Contracts with Customers | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - Record usage for billing | https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage
+related:
+  - When cash collection depends on someone remembering to follow up | /patterns/when-cash-collection-depends-on-someone-remembering-to-follow-up/
+  - When finance teams become data clean-up teams | /patterns/when-finance-teams-become-data-clean-up-teams/
+  - Why Expense Processing Creates So Much Unnecessary Admin | /patterns/why-expense-processing-creates-unnecessary-administrative-load/
 summary: Finance is responsible for billing correctly, yet the moment that makes a charge due happens in a workshop, on a site or in a system finance never sees. What that blind spot does, and how to close it.
 layout: plain
 ---

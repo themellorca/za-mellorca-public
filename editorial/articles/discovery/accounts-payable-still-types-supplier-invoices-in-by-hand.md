@@ -13,8 +13,12 @@ problem_domain: Payments, Expenses & Spend Operations
 problem_owner: Accounts payable manager or finance operations lead
 budget_owner: CFO
 sources:
-  - https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice | https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice
-  - https://www.sars.gov.za/businesses-and-employers/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+  - Invoice data extraction – Document Intelligence - Foundry Tools | https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+related:
+  - Supplier statements that take days to reconcile by hand | /discovery/supplier-statements-that-take-days-to-reconcile-by-hand/
+  - Expense claims are checked by hand against a written policy | /discovery/expense-claims-are-checked-by-hand-against-a-written-policy/
+  - Supplier bank-detail changes arrive by email and go unchecked | /discovery/supplier-bank-detail-changes-arrive-by-email-and-go-unchecked/
 summary: Supplier invoices arrive as PDFs and photos, and a clerk copies every field into the accounting system. Why manual capture persists, what it costs during an invoice backlog, and how to move to checked, automated capture.
 layout: plain
 ---

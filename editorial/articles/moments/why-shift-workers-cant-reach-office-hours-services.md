@@ -15,8 +15,12 @@ human_dividend: Time and autonomy: always-open booking, messaging and chosen cal
 trade_off: Extended hours burden staff; booking tools cost money; night messages create morning backlogs; some customers still want live conversation; digital routes can exclude others.
 epistemic_state: HYPOTHESISED: reasoned from HSE shift-work guidance and booking-tool documentation, not from measured service access among South African shift workers; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/humanfactors/topics/shift-workers.htm | https://www.hse.gov.uk/humanfactors/topics/shift-workers.htm
-  - https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview | https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview
+  - Hints and tips for shift-workers - HSE | https://www.hse.gov.uk/humanfactors/topics/shift-workers.htm
+  - Microsoft Bookings | https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview
+related:
+  - Why Load-Shedding Turns Into an Access Problem | /moments/why-load-shedding-turns-into-an-access-problem/
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
+  - The Part-Time Worker Who Misses Every Update | /moments/the-part-time-worker-who-misses-every-update/
 summary: A night nurse, a security guard or a factory worker on rotating shifts often sleeps through the hours when businesses answer the phone. What happens when services only open while shift workers rest, and how to widen the door.
 layout: plain
 ---

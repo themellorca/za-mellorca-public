@@ -14,8 +14,12 @@ observable_condition: To answer whether a job is done, a customer or colleague c
 primary_identification: Call-chain status: job status is held only by the technician rather than recorded in a shared job record, so every request for status starts a new chain of conversations.
 commercial_value_dimensions: Coordinator capacity, technician productivity, customer experience, accuracy of updates and billing speed
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/field-service/work-order-status-booking-status | https://learn.microsoft.com/en-us/dynamics365/field-service/work-order-status-booking-status
-  - https://learn.microsoft.com/en-us/dynamics365/field-service/mobile/overview | https://learn.microsoft.com/en-us/dynamics365/field-service/mobile/overview
+  - Work order lifecycle and system statuses - Dynamics 365 Field Service | https://learn.microsoft.com/en-us/dynamics365/field-service/work-order-status-booking-status
+  - Dynamics 365 Field Service mobile app overview | https://learn.microsoft.com/en-us/dynamics365/field-service/mobile/overview
+related:
+  - When field work happens outside the system | /patterns/when-field-work-happens-outside-the-system/
+  - When an Online Order Creates Offline Administration | /patterns/when-a-customer-orders-online-and-the-office-starts-typing/
+  - When a status update requires a staff member to investigate | /patterns/when-a-status-update-requires-a-staff-member-to-investigate/
 summary: The customer calls sales, sales calls the office, the office calls the technician. Why answering a simple status question sets off a chain of phone calls.
 layout: plain
 ---

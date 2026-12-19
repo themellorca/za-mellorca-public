@@ -10,9 +10,13 @@ published_date: 2026-12-19
 updated_date: 2026-12-19
 eyebrow: Workflow Automation
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://sre.google/workbook/eliminating-toil/ | https://sre.google/workbook/eliminating-toil/
-  - https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Google SRE - Operational Efficiency: Eliminating Toil | https://sre.google/workbook/eliminating-toil/
+  - Run a cloud flow on a schedule in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
+related:
+  - How to Avoid Creating a Fragile Automation Stack | /insights/how-to-avoid-creating-a-fragile-automation-stack/
+  - How to Handle Partial Failure in Multi-Step Automations | /insights/how-to-handle-partial-failure-in-multi-step-automations/
+  - How to Automate Approvals Without Losing Control | /insights/how-to-automate-approvals-without-losing-control/
 summary: When people have no spare hours, the usual automation advice fails. How to pick work that frees capacity in weeks, protects the team during the build and avoids adding new chores.
 layout: plain
 ---

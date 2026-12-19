@@ -10,9 +10,13 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Implementation Planning
 sources:
-  - https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/capacity-planning | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/capacity-planning
-  - https://learn.microsoft.com/en-us/graph/throttling | https://learn.microsoft.com/en-us/graph/throttling
-  - https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html
+  - Architecture strategies for capacity planning - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/capacity-planning
+  - Microsoft Graph throttling guidance - Microsoft Graph | https://learn.microsoft.com/en-us/graph/throttling
+  - Design principles - Reliability Pillar | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html
+related:
+  - How to Decide What Goes Into Phase One | /insights/how-to-decide-what-goes-into-phase-one-of-a-systems-project/
+  - What to Test Before a New System Goes Live | /insights/what-to-test-before-a-new-system-goes-live/
+  - Why growth breaks systems that worked when the business was smaller | /insights/why-growth-breaks-systems-that-worked-when-the-business-was-smaller/
 summary: A campaign, a new branch or a big contract can push systems past limits nobody knew existed. What to check in capacity, integrations, data, processes and support before growth arrives.
 layout: plain
 ---

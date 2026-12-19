@@ -10,9 +10,13 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: AI and Automation
 sources:
-  - https://modelcontextprotocol.io/docs/getting-started/intro | https://modelcontextprotocol.io/docs/getting-started/intro
-  - https://spec.openapis.org/oas/v3.1.0 | https://spec.openapis.org/oas/v3.1.0
-  - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+  - What is the Model Context Protocol (MCP)? - Model Context Protocol | https://modelcontextprotocol.io/docs/getting-started/intro
+  - OpenAPI Specification v3.1.0 | https://spec.openapis.org/oas/v3.1.0
+  - LLM06:2025 Excessive Agency | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+related:
+  - How to Give AI the Context It Needs Without Giving It Everything | /insights/how-to-give-ai-the-context-it-needs-without-giving-it-everything/
+  - How to design alerts for automation failures | /insights/how-to-design-alerts-for-automation-failures/
+  - Why giving AI access to more systems is not automatically better | /insights/why-giving-ai-access-to-more-systems-is-not-automatically-better/
 summary: AI tools are only as useful as the systems they can reach. Why APIs, clean integration and controlled permissions now decide whether AI helps your business or stalls at the chat window.
 layout: plain
 ---

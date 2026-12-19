@@ -10,9 +10,13 @@ published_date: 2026-12-18
 updated_date: 2026-12-18
 eyebrow: Software Selection
 sources:
-  - https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/ | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
+  - Section 21 Security measures regarding information processed by operator - POPIA | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
-  - https://learn.microsoft.com/en-us/partner-center/customers/gdap-introduction | https://learn.microsoft.com/en-us/partner-center/customers/gdap-introduction
+  - Granular delegated admin privileges (GDAP) introduction - Partner Center | https://learn.microsoft.com/en-us/partner-center/customers/gdap-introduction
+related:
+  - What Questions Should You Ask Before Hiring a Systems Partner? | /insights/what-questions-should-you-ask-before-hiring-a-systems-partner/
+  - What Should an Operations Leader Know Before Buying Automation? | /insights/what-should-an-operations-leader-know-before-buying-automation-ten-questions/
+  - Why Cheap Software Can Create Expensive Work | /insights/why-cheap-software-can-create-expensive-work-for-your-team/
 summary: Advice, delivery and ongoing operation are different jobs. How to tell which one your business needs now, what each should hand over, and how to combine them without losing control.
 layout: plain
 ---

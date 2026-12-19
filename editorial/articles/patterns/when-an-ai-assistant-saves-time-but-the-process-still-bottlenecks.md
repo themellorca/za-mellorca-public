@@ -15,7 +15,11 @@ primary_identification: Misplaced acceleration: AI has been applied to effortful
 commercial_value_dimensions: Speed to customer, return on AI spend, reviewer capacity, competitive response time and AI governance
 sources:
   - https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part | https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part
-  - https://www.nist.gov/itl/ai-risk-management-framework | https://www.nist.gov/itl/ai-risk-management-framework
+  - AI Risk Management Framework | https://www.nist.gov/itl/ai-risk-management-framework
+related:
+  - Why AI Cannot Fix Fragmented Systems by Itself | /patterns/why-ai-cannot-fix-fragmented-systems-by-itself/
+  - When your business wants agents but has no defined workflow | /patterns/when-your-business-wants-agents-but-has-no-defined-workflow/
+  - Why buying AI does not automatically create business value | /patterns/why-buying-ai-does-not-automatically-create-business-value/
 summary: Staff draft emails, summaries and quotes faster with AI, yet orders, approvals and customer responses take just as long. Why individual speed-ups do not shorten the process.
 layout: plain
 ---

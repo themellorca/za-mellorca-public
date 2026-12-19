@@ -15,8 +15,12 @@ human_dividend: Time and attention: a visible list of who decides what lets peop
 trade_off: Lists go stale when people change roles; clear ownership can feel like a loss of flexibility; owners can become bottlenecks; not every question fits a category.
 epistemic_state: HYPOTHESISED: reasoned from established responsibility-assignment practice and workplace role-clarity guidance, not from measured search time in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Responsibility_assignment_matrix | https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
+  - Responsibility assignment matrix - Wikipedia | https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+related:
+  - When Finding the Latest Version Is a Search Party | /moments/when-finding-the-latest-version-is-a-search-party/
+  - The Tiny Delays That Make Customers Give Up | /moments/the-tiny-delays-that-make-customers-give-up/
+  - The Friction Customers Feel Before They Ever Speak to You | /moments/the-friction-customers-feel-before-they-ever-speak-to-you/
 summary: The decision takes two minutes. Finding the person who can make it takes two days. Why unclear ownership turns simple approvals into a hunt, and how a small business can make the right person easy to find.
 layout: plain
 ---

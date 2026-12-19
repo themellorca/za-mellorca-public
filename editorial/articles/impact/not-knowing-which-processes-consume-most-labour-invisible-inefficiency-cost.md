@@ -13,8 +13,12 @@ commercial_domain: Operations
 primary_pain: The business knows its total payroll but not how much staff time each core process consumes
 primary_cost_mechanism: Payroll absorbed by unmeasured processes, improvement and automation money spent on low-value targets, and hiring to relieve pressure that better processes would have removed
 sources:
-  - https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction | https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction
+  - Measuring cost per transaction | https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction
   - https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday | https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday
+related:
+  - Hiring Blind: The Cost of Not Knowing Your Team's Real Capacity | /impact/team-workload-capacity-unknown-unnecessary-hiring-missed-delivery-cost/
+  - Growth That Adds Admin Faster Than Output: The Margin Cost of Complexity | /impact/business-growth-administration-outpacing-productive-capacity-margin-cost/
+  - New Branches, Old Habits: The Cost of Copying Inconsistent Processes as You Expand | /impact/opening-new-branches-copying-inconsistent-processes-scaling-bad-operations-cost/
 summary: Most businesses know their total payroll to the rand but cannot say how much of it goes into quoting, invoicing, onboarding or fixing errors. Without that view, improvement money goes to the loudest complaint rather than the largest cost.
 layout: plain
 ---

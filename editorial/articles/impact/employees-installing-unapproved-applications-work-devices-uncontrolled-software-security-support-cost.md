@@ -13,8 +13,12 @@ commercial_domain: Information Security
 primary_pain: Employees install free utilities, portable programs and browser extensions, and connect outside apps to work accounts, without any review or approval
 primary_cost_mechanism: Extra support tickets and slower diagnosis, malware and mailbox compromise through unreviewed software, company data uploaded to outside services, licence breaches and larger clean-up projects later
 sources:
-  - https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a
-  - https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent | https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent
+  - Protecting Against Malicious Use of Remote Monitoring and Management Software - CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a
+  - Configure How Users Consent to Applications - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent
+related:
+  - The Contractor Who Never Logged Out: The Cost of Forgotten Vendor Access | /impact/vendors-access-systems-after-work-complete-forgotten-third-party-access-security-cost/
+  - Guests on the Business Network: The Hidden Cost of Poor Separation | /impact/guest-devices-sharing-network-with-business-systems-poor-network-separation-financial-security-risk/
+  - Suppliers With Broad System Access: The Cost When One of Them Is Breached | /impact/third-party-suppliers-broad-access-business-systems-supplier-security-exposure-cost/
 summary: Free utilities, browser extensions and apps connected to work accounts never pass through procurement. Each one adds support work and a route into company data that nobody has reviewed.
 layout: plain
 ---
