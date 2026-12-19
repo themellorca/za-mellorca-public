@@ -11,6 +11,7 @@ export const HUBS = {
   patterns: { label: 'Patterns', publisher: 'Mellorca Patterns', contentType: 'pattern' },
   discovery: { label: 'Discovery', publisher: 'Mellorca Discovery', contentType: 'discovery' },
   moments: { label: 'Moments', publisher: 'Mellorca Moments', contentType: 'moment' },
+  guides: { label: 'Guides', publisher: 'Mellorca Guides', contentType: 'guide' },
 };
 
 const REQUIRED = ['hub', 'record_id', 'slug', 'title', 'description', 'lead', 'category', 'published_date', 'updated_date', 'sources'];
@@ -23,6 +24,7 @@ const LISTS = new Set(['sources', 'tags', 'related', 'side_notes']);
 export const PROVENANCE_FIELDS = {
   common: ['editorial_system', 'topic_id', 'content_id'],
   insights: [],
+  guides: [],
   impact: ['commercial_domain', 'primary_pain', 'primary_cost_mechanism', 'evidence_basis'],
   patterns: ['pattern_family', 'observable_condition', 'primary_identification', 'commercial_value_dimensions'],
   discovery: ['problem_domain', 'problem_owner', 'budget_owner', 'next_content_opportunity'],

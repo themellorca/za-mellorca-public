@@ -124,3 +124,16 @@ test('an article with a Common questions section gets FAQPage data from the visi
   assert.equal((out.match(/"@type":"FAQPage"/g) || []).length, 1);
   assert.equal((renderSeo(out, '/insights/t/').match(/"@type":"FAQPage"/g) || []).length, 1);
 });
+
+test('a topic pillar guide shows first on its topic page and guide types are listed on the topics index', async () => {
+  const { GUIDE_TYPES, guideCards, pillarFor, readGuideCards } = await import('./topic-pages.mjs');
+  const cards = readGuideCards('website');
+  for (const topic of TOPICS) {
+    const pillar = pillarFor(topic, cards);
+    const page = readFileSync(`website/topics/${topic.slug}/index.html`, 'utf8');
+    assert.equal(page.includes('<div class="eyebrow">Start here</div>'), Boolean(pillar), `${topic.slug}: Start here section out of step`);
+    if (pillar) assert.ok(page.indexOf(`href="${pillar.href}"`) < page.indexOf('articles from'), `${topic.slug}: pillar guide is not first`);
+  }
+  const index = readFileSync('website/topics/index.html', 'utf8');
+  for (const type of GUIDE_TYPES) for (const item of guideCards(cards, type.category)) assert.ok(index.includes(`href="${item.href}"`), `${item.href} missing from /topics/`);
+});

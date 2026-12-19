@@ -129,7 +129,7 @@ export function sitemapWithLastmod(sitemapXml, pageFor) {
 // RSS 2.0 feeds per hub and site-wide, built from each article's
 // own title, description and datePublished. Dates come from the pages, so two builds
 // of the same source produce identical feeds.
-export const FEED_HUBS = { insights: 'Insights', impact: 'Impact', patterns: 'Patterns', discovery: 'Discovery', moments: 'Moments' };
+export const FEED_HUBS = { insights: 'Insights', impact: 'Impact', patterns: 'Patterns', discovery: 'Discovery', moments: 'Moments', guides: 'Guides' };
 const SITE_URL = 'https://mellorca.com';
 const FEED_LIMIT = 50;
 
@@ -190,7 +190,7 @@ function writeFeeds(source, output) {
     all.push(...items);
     writeFileSync(join(output, hub, 'feed.xml'), renderFeed({ title: `Mellorca ${name}`, link: `${SITE_URL}/${hub}/`, description: `New ${name} articles from Mellorca.` }, items), 'utf8');
   }
-  writeFileSync(join(output, 'feed.xml'), renderFeed({ title: 'Mellorca', link: `${SITE_URL}/`, description: 'New articles from Mellorca across Insights, Impact, Patterns, Discovery and Moments.' }, all), 'utf8');
+  writeFileSync(join(output, 'feed.xml'), renderFeed({ title: 'Mellorca', link: `${SITE_URL}/`, description: 'New articles from Mellorca across Insights, Impact, Patterns, Discovery, Moments and Guides.' }, all), 'utf8');
 }
 
 export function buildSite({ sourceDirectory = 'website', outputDirectory = 'dist' } = {}) {

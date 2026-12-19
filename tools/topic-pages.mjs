@@ -126,6 +126,38 @@ export const TOPICS = [
 
 const SITE_URL = 'https://mellorca.com';
 
+// Long-form page types of the Jotform Content Way (owner approval 19 Dec 2026).
+// They live in the Guides section (/guides/), told apart by their category; a
+// pillar guide for a topic lives at /guides/<topic slug>/ and is shown first on
+// that topic's page.
+export const GUIDE_TYPES = [
+  { category: 'Pillar guide', heading: 'Complete guides', intro: 'Start here: each guide covers one problem area from first principles to practical steps, and links to every article on it.' },
+  { category: 'Comparison', heading: 'Compare your options', intro: 'Ways to fix a common problem in a South African business, what each option involves, and how to choose.' },
+  { category: 'Industry guide', heading: 'Guides by industry', intro: 'The operational problems that matter most in one South African sector, and where to read more about each.' },
+];
+
+export function readGuideCards(source) {
+  const file = join(source, 'guides', 'index.html');
+  if (!existsSync(file)) return [];
+  const cards = [];
+  for (const [, href, inner] of readFileSync(file, 'utf8').matchAll(/<a class="card card-link" href="(\/guides\/[^"]+\/)">([\s\S]*?)<\/a>/g)) {
+    if (!existsSync(join(source, href.slice(1), 'index.html')) || cards.some(item => item.href === href)) continue;
+    const kicker = (inner.match(/<span class="kicker">([^<]*)<\/span>/) || [])[1] || '';
+    const heading = (inner.match(/<h3>([\s\S]*?)<\/h3>/) || [])[1] || '';
+    const summary = (inner.match(/<p>([\s\S]*?)<\/p>/) || [])[1] || '';
+    cards.push({ hub: 'guides', hubName: 'Guides', href, kicker: kicker.split(' · ')[0], heading, summary });
+  }
+  return cards;
+}
+
+export function guideCards(cards, category) {
+  return cards.filter(item => item.hub === 'guides' && decode(item.kicker) === category);
+}
+
+export function pillarFor(topic, cards) {
+  return cards.find(item => item.href === `/guides/${topic.slug}/`);
+}
+
 function decode(text) {
   return text.replace(/&amp;/g, '&');
 }
@@ -193,27 +225,33 @@ function faqSection(topic) {
   return `<section class="section" data-faq><div class="shell"><div class="section-head"><div><div class="eyebrow">Common questions</div><h2>${html(topic.name)}: common questions.</h2></div></div><div class="faq-list">${items}</div></div><script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script></section>`;
 }
 
-export function topicPage(topic, items) {
+export function topicPage(topic, items, pillar) {
   const others = TOPICS.filter(other => other.slug !== topic.slug).map(other => `<a class="tag" href="/topics/${other.slug}/">${html(other.name)}</a>`).join('');
   const sections = HUBS.map(([hub, hubName]) => {
     const list = items.filter(item => item.hub === hub);
     if (!list.length) return '';
     return `<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">${hubName}</div><h2>${list.length} ${list.length === 1 ? 'article' : 'articles'} from ${hubName}</h2></div></div><div class="grid grid-2">${list.map(card).join('')}</div></div></section>`;
   }).join('');
-  const body = `<section class="detail-hero"><div class="shell"><div class="eyebrow"><a href="/topics/">Topics</a></div><h1>${html(topic.title)}</h1><p class="lead">${html(topic.intro)}</p></div></section>${sections}${faqSection(topic)}<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">More topics</div><h2>Explore another problem area.</h2></div><p class="section-intro">Facing something specific in your own business? <a href="/contact/">Tell Mellorca what is happening</a> and we will point you to the right starting point.</p></div><div class="tag-row">${others}</div></div></section>`;
+  const body = `<section class="detail-hero"><div class="shell"><div class="eyebrow"><a href="/topics/">Topics</a></div><h1>${html(topic.title)}</h1><p class="lead">${html(topic.intro)}</p></div></section>${pillar ? `<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">Start here</div><h2>The complete guide.</h2></div></div><div class="grid grid-2">${card(pillar)}</div></div></section>` : ''}${sections}${faqSection(topic)}<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">More topics</div><h2>Explore another problem area.</h2></div><p class="section-intro">Facing something specific in your own business? <a href="/contact/">Tell Mellorca what is happening</a> and we will point you to the right starting point.</p></div><div class="tag-row">${others}</div></div></section>`;
   return page({ title: `${topic.title} | Mellorca`, description: topic.description, canonical: `${SITE_URL}/topics/${topic.slug}/`, body });
 }
 
-export function topicsIndex(groups) {
+export function topicsIndex(groups, guideList = []) {
+  const guides = GUIDE_TYPES.map(type => {
+    const list = guideCards(guideList, type.category);
+    if (!list.length) return '';
+    return `<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">${html(type.category)}</div><h2>${html(type.heading)}</h2></div><p class="section-intro">${html(type.intro)}</p></div><div class="grid grid-2">${list.map(card).join('')}</div></div></section>`;
+  }).join('');
   const cards = TOPICS.map(topic => `<a class="card card-link" href="/topics/${topic.slug}/"><span class="kicker">${groups.get(topic.slug).length} articles</span><h3>${html(topic.title)}</h3><p>${html(topic.description)}</p></a>`).join('');
-  const body = `<section class="detail-hero"><div class="shell"><div class="eyebrow">Topics</div><h1>Browse Mellorca by the problem you are facing.</h1><p class="lead">Every Mellorca article, grouped by the business problem it deals with. Each topic brings together practical guides, cost analysis, warning signs, problem explainers and human stories in one place.</p></div></section><section class="section"><div class="shell"><div class="grid grid-2">${cards}</div></div></section>`;
+  const body = `<section class="detail-hero"><div class="shell"><div class="eyebrow">Topics</div><h1>Browse Mellorca by the problem you are facing.</h1><p class="lead">Every Mellorca article, grouped by the business problem it deals with. Each topic brings together practical guides, cost analysis, warning signs, problem explainers and human stories in one place.</p></div></section><section class="section"><div class="shell"><div class="grid grid-2">${cards}</div></div></section>${guides}`;
   return page({ title: 'Topics: Digital Operations Problems by Area | Mellorca', description: 'Browse Mellorca articles by business problem: automation and AI, integration, data and reporting, finance, sales, inventory, security, cloud, manual work, resilience and people.', canonical: `${SITE_URL}/topics/`, body });
 }
 
 export function renderTopicPages(source) {
   const groups = groupByTopic(readCards(source));
-  const files = new Map([['topics/index.html', topicsIndex(groups)]]);
-  for (const topic of TOPICS) files.set(`topics/${topic.slug}/index.html`, topicPage(topic, groups.get(topic.slug)));
+  const guides = readGuideCards(source);
+  const files = new Map([['topics/index.html', topicsIndex(groups, guides)]]);
+  for (const topic of TOPICS) files.set(`topics/${topic.slug}/index.html`, topicPage(topic, groups.get(topic.slug), pillarFor(topic, guides)));
   return files;
 }
 

@@ -57,7 +57,7 @@ export function pageFacts(html) {
 }
 
 // "How X Works | Mellorca Insights" -> "How X Works"; "Mellorca | Digital ..." stays whole.
-const FEED_HUBS = new Map([['insights', 'Insights'], ['impact', 'Impact'], ['patterns', 'Patterns'], ['discovery', 'Discovery'], ['moments', 'Moments']]);
+const FEED_HUBS = new Map([['insights', 'Insights'], ['impact', 'Impact'], ['patterns', 'Patterns'], ['discovery', 'Discovery'], ['moments', 'Moments'], ['guides', 'Guides']]);
 
 export function shareTitle(title) {
   const stripped = title.replace(/\s*\|\s*(Mellorca|Human Dividend)[^|]*$/, '').trim();
