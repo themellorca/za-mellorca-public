@@ -1,0 +1,5 @@
+# How to report a security problem with mellorca.com (RFC 9116).
+Contact: https://mellorca.com/contact/
+Expires: 2027-12-19T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://mellorca.com/.well-known/security.txt

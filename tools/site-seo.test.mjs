@@ -87,3 +87,12 @@ test('build-time topic links reach hub pages and article endings', () => {
   const article = link('<article><p>Body</p><div class="callout">Summary</div></article>', first.href);
   assert.match(article, /Topics:<\/span><a class="tag" href="\/topics\/[a-z-]+\/">.*<div class="callout">/);
 });
+
+test('pages advertise the site feed, and hub pages their hub feed, once', () => {
+  const html = renderSeo(head(''), '/insights/cash-flow/');
+  assert.match(html, /<link rel="alternate" type="application\/rss\+xml" title="Mellorca" href="https:\/\/mellorca\.com\/feed\.xml">/);
+  assert.match(html, /<link rel="alternate" type="application\/rss\+xml" title="Mellorca Insights" href="https:\/\/mellorca\.com\/insights\/feed\.xml">/);
+  const about = renderSeo(head(''), '/about/');
+  assert.equal((about.match(/application\/rss\+xml/g) || []).length, 1);
+  assert.equal((renderSeo(html, '/insights/cash-flow/').match(/application\/rss\+xml/g) || []).length, 2);
+});

@@ -42,3 +42,14 @@ for (const [name, expected] of [
     assert.equal(globalRules[0]?.get(name.toLowerCase()), expected, `/* must retain ${name}: ${expected}`);
   });
 }
+
+test('all pages tell browsers to use HTTPS only (HSTS)', () => {
+  assert.match(globalRules[0]?.get('strict-transport-security') || '', /^max-age=\d{7,}/);
+});
+
+test('security.txt says how to report a problem and has not expired', () => {
+  const txt = readFileSync(new URL('../website/.well-known/security.txt', import.meta.url), 'utf8');
+  assert.match(txt, /^Contact: https:\/\/mellorca\.com\/contact\/$/m);
+  const expires = txt.match(/^Expires: (.+)$/m);
+  assert.ok(expires && new Date(expires[1]) > new Date(), 'security.txt Expires must be in the future');
+});

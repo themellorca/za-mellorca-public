@@ -57,6 +57,8 @@ export function pageFacts(html) {
 }
 
 // "How X Works | Mellorca Insights" -> "How X Works"; "Mellorca | Digital ..." stays whole.
+const FEED_HUBS = new Map([['insights', 'Insights'], ['impact', 'Impact'], ['patterns', 'Patterns'], ['discovery', 'Discovery'], ['moments', 'Moments']]);
+
 export function shareTitle(title) {
   const stripped = title.replace(/\s*\|\s*(Mellorca|Human Dividend)[^|]*$/, '').trim();
   return stripped && stripped !== SITE_NAME ? stripped : title;
@@ -102,6 +104,12 @@ export function seoHead(html, route) {
     tags.push(`<meta name="twitter:image" content="${SHARE_IMAGE.url}">`);
     tags.push(`<meta name="twitter:title" content="${attribute(shareTitle(facts.title))}">`);
     if (facts.description) tags.push(`<meta name="twitter:description" content="${attribute(facts.description)}">`);
+  }
+  // Advertise the RSS feeds that the build writes (site-wide, plus the hub's own feed inside a hub).
+  if (!/application\/rss\+xml/.test(html)) {
+    tags.push(`<link rel="alternate" type="application/rss+xml" title="${SITE_NAME}" href="${SITE_URL}/feed.xml">`);
+    const hub = route.split('/').filter(Boolean)[0];
+    if (FEED_HUBS.has(hub)) tags.push(`<link rel="alternate" type="application/rss+xml" title="${attribute(`${SITE_NAME} ${FEED_HUBS.get(hub)}`)}" href="${SITE_URL}/${hub}/feed.xml">`);
   }
   if (route === '/' && !/"@type"\s*:\s*"WebSite"/.test(html)) {
     tags.push(jsonLd({ '@graph': [ORGANIZATION, { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: SITE_NAME, url: `${SITE_URL}/`, inLanguage: 'en-ZA', publisher: { '@id': `${SITE_URL}/#organization` } }] }));
