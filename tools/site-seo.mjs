@@ -82,6 +82,22 @@ export function breadcrumbs(route, facts) {
   };
 }
 
+// The Jotform Content Way: an article whose body has a "Common questions"
+// section of <h3> questions, each answered by the paragraph(s) after it, gets
+// FAQPage data built from that visible text, so search engines see the same answers.
+export function articleFaq(html) {
+  const section = html.match(/<h2[^>]*>\s*Common questions\s*<\/h2>([\s\S]*?)(?=<h2|<\/article>|<\/main>|<div class="callout">|$)/i);
+  if (!section) return [];
+  const text = fragment => unescapeHtml(fragment.replace(/<\/?(?:p|li|ul|ol|br|div|blockquote)\b[^>]*>/gi, ' ').replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+  const pairs = [];
+  for (const [, question, answer] of section[1].matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3|$)/gi)) {
+    const q = text(question);
+    const a = text(answer);
+    if (q.endsWith('?') && a) pairs.push([q, a]);
+  }
+  return pairs;
+}
+
 export function seoHead(html, route) {
   const facts = pageFacts(html);
   if (!facts.title || facts.noindex || !facts.canonical) return '';
@@ -129,6 +145,10 @@ export function seoHead(html, route) {
   }
   if (route.startsWith('/about/') && route !== '/about/' && !/application\/ld\+json/.test(html)) {
     tags.push(jsonLd({ '@type': 'ProfilePage', name: shareTitle(facts.title), url: facts.canonical, mainEntity: { '@type': 'Person', name: facts.h1 || shareTitle(facts.title), worksFor: { '@id': `${SITE_URL}/#organization`, name: SITE_NAME } } }));
+  }
+  if (!/"@type"\s*:\s*"FAQPage"/.test(html)) {
+    const faq = articleFaq(html);
+    if (faq.length) tags.push(jsonLd({ '@type': 'FAQPage', mainEntity: faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) }));
   }
   if (!/"@type"\s*:\s*"BreadcrumbList"/.test(html)) {
     const trail = breadcrumbs(route, facts);

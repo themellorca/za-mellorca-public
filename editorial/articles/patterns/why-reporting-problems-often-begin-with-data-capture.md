@@ -2,12 +2,12 @@
 hub: patterns
 record_id: PAT-229
 slug: why-reporting-problems-often-begin-with-data-capture
-title: Why reporting problems often begin with data capture
-description: Late, contested and hand-corrected reports are usually blamed on the report, but the cause is often how data was typed in. Here is how to fix it.
+title: Why reports are wrong: the problem often starts at data capture
+description: Reports late, disputed or fixed by hand? The fault usually starts where data is typed in, not in the report. How to trace it and fix capture at source.
 lead: Late, contested and hand-corrected reports are usually blamed on the report. The cause is more often how the data was typed in at the start. Here is how to find and fix it.
 category: Data, Reporting & Decision Visibility
 published_date: 2026-10-08
-updated_date: 2026-10-08
+updated_date: 2026-12-19
 eyebrow: Data, Reporting & Decision Visibility
 pattern_family: Data, Reporting & Decision Visibility
 observable_condition: Reports arrive late, totals disagree between teams, and an analyst spends days correcting duplicates, formats and missing values before each release.
@@ -45,7 +45,7 @@ That is why fixing the report does not fix the problem. The analyst's clean-up i
 
 This is a pattern of downstream correction of upstream capture. The visible symptom is a reporting problem: delay, disagreement or manual patching. The common assumption is that the report logic, the tool or the analyst is at fault. The structural cause is that data is captured without agreed definitions, without validation at the point of entry, and without any feedback to the people who enter it.
 
-The published Pattern [when good processes keep failing because of the data fed into them](/patterns/when-good-processes-keep-failing-because-of-the-data-fed-into-them/) covers the same dependency from the process side, and the Insight [poor data is an operations problem, not just a data problem](/insights/poor-data-is-an-operations-problem-not-just-a-data-problem/) explains why ownership belongs with operations. This article concentrates on the moment of capture as the place where reporting quality is decided.
+The published Pattern [when good processes keep failing because of the data fed into them](/patterns/when-good-processes-keep-failing-because-of-the-data-fed-into-them/) covers the same dependency from the process side, and the Insight [poor data is an operations problem, not just a data problem](/insights/poor-data-is-an-operations-problem-not-just-a-data-problem/) explains why ownership belongs with operations. This article concentrates on the moment of capture as the place where reporting quality is decided. More articles on trustworthy numbers are gathered on the [data, reporting and visibility](/topics/data-reporting-and-visibility/) topic page.
 
 ## Diagnosis
 
@@ -95,4 +95,18 @@ For the building supplies group, the report would still be produced by head offi
 
 ## Bottom line
 
-Reporting problems usually look like report problems, but they begin when a person types a record into a system that lets them type anything. Better formulas and dashboards help only at the margin. Defining the fields, validating at entry, capturing each fact once and showing people their own errors fixes the cause, shortens the reporting cycle, and gives management numbers it can act on without a second opinion.
+Reporting problems usually look like report problems, but they begin when a person types a record into a system that lets them type anything. Better formulas and dashboards help only at the margin. Defining the fields, validating at entry, capturing each fact once and showing people their own errors fixes the cause, shortens the reporting cycle, and gives management numbers it can act on without a second opinion. If you are not sure where your own numbers go wrong, a [Digital Systems Audit](/services/digital-systems-audit/) traces them back to their source.
+
+## Common questions
+
+### Why do our reports show different numbers for the same thing?
+
+Usually because the same fact was captured in more than one place, or each team uses a different definition for it. A one-page data dictionary and a single system of record for each key field remove most of the disagreement.
+
+### Can a better dashboard or Power Query fix bad data?
+
+It can clean the data on the way in, and that beats cleaning it by hand. But a rule that repairs the same fault every period is a permanent cost that hides the cause, and model relationships in Power BI do not enforce data integrity. Fixing the capture screen removes the fault for good.
+
+### Where should we start fixing data capture?
+
+Trace the most disputed figure in your last report back to the person and screen where it was first typed. Then turn the free-text fields behind it into lists, make the important fields required, and show the people who capture data the errors they cause each week.

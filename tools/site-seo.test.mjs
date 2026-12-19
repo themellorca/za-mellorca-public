@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { existsSync, readFileSync } from 'node:fs';
-import { breadcrumbs, pageFacts, renderSeo, shareTitle } from './site-seo.mjs';
+import { articleFaq, breadcrumbs, pageFacts, renderSeo, shareTitle } from './site-seo.mjs';
 import { TOPICS, readCards, renderTopicPages, sitemapWithTopics, topicLinker, topicsFor } from './topic-pages.mjs';
 
 const head = extra => `<!doctype html><html><head><title>Cash &amp; Flow | Mellorca Insights</title><meta name="description" content="Why &quot;late&quot; invoices hurt"><link rel="canonical" href="https://mellorca.com/insights/cash-flow/">${extra}</head><body><h1>Cash &amp; Flow</h1></body></html>`;
@@ -113,4 +113,14 @@ test('every topic page has common questions whose structured data matches the vi
       if (f.service) assert.ok(existsSync(`website${f.service[0]}index.html`), `${f.service[0]} does not exist`);
     }
   }
+});
+
+test('an article with a Common questions section gets FAQPage data from the visible text', () => {
+  const body = '<main><article><h2>Why it happens</h2><p>Text.</p><h2>Common questions</h2><h3>Who owns the fix?</h3><p>The process owner &amp; finance.</p><h3>Not a question</h3><p>Skipped.</p><h3>How long does it take?</h3><p>Usually <strong>weeks</strong>.</p><ul><li>Plan first.</li></ul><h2>Sources and further reading</h2><p>x</p></article></main>';
+  assert.deepEqual(articleFaq(body), [['Who owns the fix?', 'The process owner & finance.'], ['How long does it take?', 'Usually weeks. Plan first.']]);
+  assert.deepEqual(articleFaq('<main><h2>Other</h2><h3>Q?</h3><p>A</p></main>'), []);
+  const page = '<html><head><title>T | Mellorca</title><meta name="description" content="d"><link rel="canonical" href="https://mellorca.com/insights/t/"></head><body>' + body + '</body></html>';
+  const out = renderSeo(page, '/insights/t/');
+  assert.equal((out.match(/"@type":"FAQPage"/g) || []).length, 1);
+  assert.equal((renderSeo(out, '/insights/t/').match(/"@type":"FAQPage"/g) || []).length, 1);
 });
