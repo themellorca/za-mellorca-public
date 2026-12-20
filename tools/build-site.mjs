@@ -193,6 +193,17 @@ function writeFeeds(source, output) {
   writeFileSync(join(output, 'feed.xml'), renderFeed({ title: 'Mellorca', link: `${SITE_URL}/`, description: 'New articles from Mellorca across Insights, Impact, Patterns, Discovery, Moments and Guides.' }, all), 'utf8');
 }
 
+// Links to other websites open in a new tab, so a reader keeps their place in the article (owner, 20 Dec 2026).
+// Links within mellorca.com, mailto: and tel: are unchanged. rel="noopener noreferrer" stops the new page
+// reaching back into this one. A link that already sets target or rel is left as it is.
+export function externalLinksNewTab(html) {
+  return html.replace(/<a\b([^>]*?)\bhref="(https?:\/\/[^"]*)"([^>]*)>/gi, (tag, before, href, after) => {
+    if (/^https?:\/\/(www\.)?mellorca\.com(\/|$)/i.test(href)) return tag;
+    if (/\btarget=|\brel=/i.test(before + after)) return tag;
+    return `<a${before}href="${href}"${after} target="_blank" rel="noopener noreferrer">`;
+  });
+}
+
 export function buildSite({ sourceDirectory = 'website', outputDirectory = 'dist' } = {}) {
   const source = resolve(sourceDirectory);
   const output = resolve(outputDirectory);
@@ -216,7 +227,7 @@ export function buildSite({ sourceDirectory = 'website', outputDirectory = 'dist
     const html = readFileSync(sourceFile, 'utf8');
     assertSourceIsClean(rel, html);
     const route = '/' + rel.split(sep).join('/').replace(/index\.html$/, '');
-    let built = inject(renderSeo(linkTopics(renderLayout(stripProvenance(html), route), route), route));
+    let built = inject(externalLinksNewTab(renderSeo(linkTopics(renderLayout(stripProvenance(html), route), route), route)));
     for (const [path, versioned] of assets) {
       built = built.replaceAll(`"${path}"`, `"${versioned}"`);
     }
