@@ -14,8 +14,12 @@ observable_condition: Payroll, admin and IT staff receive a steady stream of sma
 primary_identification: Unmanaged internal demand: recurring request types are undefined, arrive through many channels and are handled manually from scratch each time.
 commercial_value_dimensions: Administrative capacity, productivity, employee experience and avoided hiring
 sources:
-  - https://support.atlassian.com/jira-service-management-cloud/docs/what-are-request-types/ | https://support.atlassian.com/jira-service-management-cloud/docs/what-are-request-types/
-  - https://learn.microsoft.com/en-us/power-automate/overview-cloud | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+  - Categorize customer requests into request types - Jira Service Management Cloud - Atlassian Support | https://support.atlassian.com/jira-service-management-cloud/docs/what-are-request-types/
+  - Overview of cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+related:
+  - Why Internal Service Can Be as Frictional as Customer Service | /patterns/why-internal-service-can-be-as-frictional-as-customer-service/
+  - Why HR Data Is Different in Payroll, IT and Operations | /patterns/why-hr-data-differs-between-payroll-it-and-operations/
+  - When a new employee's first months run on emails and memory | /patterns/when-a-new-employees-first-months-run-on-emails-and-memory/
 summary: Letters, payslip copies, access cards and bookings arrive by chat, phone and email all day. Individually small, together they absorb skilled staff time. Here is how to manage them.
 layout: plain
 ---

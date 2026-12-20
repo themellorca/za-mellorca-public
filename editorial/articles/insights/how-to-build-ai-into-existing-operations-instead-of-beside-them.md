@@ -10,8 +10,12 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI and Automation
 sources:
-  - https://www.anthropic.com/engineering/building-effective-agents | https://www.anthropic.com/engineering/building-effective-agents
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Building Effective AI Agents | https://www.anthropic.com/engineering/building-effective-agents
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - How to Decide Between Rules-Based Automation and AI | /insights/how-to-decide-between-rules-based-automation-and-ai/
+  - How to Move an AI Workflow From Experiment to Production | /insights/how-to-move-an-ai-workflow-from-experiment-to-production-a-readiness-checklist/
+  - How AI Changes the Importance of APIs and Integration | /insights/how-ai-changes-the-importance-of-apis-and-integration/
 summary: AI tools that sit beside the real workflow create copy-and-paste work, side records and results nobody checks. How to place AI inside the systems and steps people already use, so its output flows into the work and its mistakes are caught.
 layout: plain
 ---

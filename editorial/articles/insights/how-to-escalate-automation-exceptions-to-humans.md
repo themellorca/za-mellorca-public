@@ -10,8 +10,12 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: Automation
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
-  - https://sre.google/sre-book/being-on-call/ | https://sre.google/sre-book/being-on-call/
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Google SRE - On Call Engineer Best Practices for IT Services | https://sre.google/sre-book/being-on-call/
+related:
+  - How to choose the first workflow to automate | /insights/how-to-choose-the-first-workflow-to-automate/
+  - When to Retire an Automation | /insights/when-to-retire-an-automation/
+  - How to Measure Whether an Automation Is Still Valuable | /insights/how-to-measure-whether-an-automation-is-still-valuable/
 summary: When an automation meets a case it cannot handle, the hand-off to a person decides whether the work is rescued or lost. How to design escalations with clear triggers, context, owners, time limits and a way back.
 layout: plain
 ---

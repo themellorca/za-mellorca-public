@@ -15,9 +15,13 @@ human_dividend: Time: when contractors get scoped, time-limited access under the
 trade_off: Setting up and reviewing guest access takes effort; some systems need extra licences; tight scoping can slow work; contractor devices bring risk; some work may stay restricted to permanent staff.
 epistemic_state: HYPOTHESISED: reasoned from vendor identity documentation and POPIA's security safeguards, not from measured contractor idle time in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/entra/external-id/what-is-b2b | https://learn.microsoft.com/en-us/entra/external-id/what-is-b2b
+  - What is Microsoft Entra B2B collaboration? - Microsoft Entra External ID | https://learn.microsoft.com/en-us/entra/external-id/what-is-b2b
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
-  - https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+  - What are lifecycle workflows? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+related:
+  - The Owner-Manager Who Can't Afford the Consultant Version | /moments/the-owner-manager-who-cant-afford-the-consultant-version/
+  - When a Device Shortage Delays Someone's Whole Career Start | /moments/when-a-device-shortage-delays-someones-whole-career-start/
+  - When Disability Accommodations Depend on Manual Workarounds | /moments/when-disability-accommodations-depend-on-manual-workarounds/
 summary: Borrowed passwords and idle first weeks are a poor welcome for freelancers. Why guest accounts with an end date suit both the freelancer and the firm.
 layout: plain
 ---

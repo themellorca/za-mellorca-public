@@ -14,9 +14,13 @@ observable_condition: Sales and order books grow, but cash stays tight because c
 primary_identification: Operationally delayed cash conversion: completion data, billing and collections are loosely connected, so earned revenue takes weeks to turn into cash before payment terms even start.
 commercial_value_dimensions: Cash flow, working capital, borrowing cost, finance capacity and VAT invoice compliance
 sources:
-  - https://www.sars.gov.za/businesses-and-employers/government/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/government/tax-invoices/
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
-  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/government/tax-invoices/
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - IFRS - IFRS 15 Revenue from Contracts with Customers | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+related:
+  - The Operational Causes of Slow Cash Conversion | /patterns/the-operational-causes-of-slow-cash-conversion/
+  - Why supplier invoices still need so many hands before they are paid | /patterns/why-supplier-invoices-still-need-so-many-hands-before-they-are-paid/
+  - When Revenue Is Earned but Billing Still Waits | /patterns/when-revenue-is-earned-but-billing-still-waits/
 summary: Revenue and cash are not the same. Late job records, incomplete invoices and ad hoc collections hold earned money back, so operational fixes often help the bank balance first.
 layout: plain
 ---

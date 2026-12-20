@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: The business relies on cyber or business interruption insurance as its recovery strategy instead of maintaining a tested ability to restore operations
 primary_cost_mechanism: Uninsured losses from exclusions, waiting periods and limits, prolonged downtime while claims are assessed, customer attrition that insurance cannot reverse, cash-flow strain before payouts, and higher premiums or reduced cover after a claim
 sources:
-  - https://www.ncsc.gov.uk/guidance/cyber-insurance-guidance | https://www.ncsc.gov.uk/guidance/cyber-insurance-guidance
-  - https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/business-continuity-plan-bcp.html | https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/business-continuity-plan-bcp.html
+  - Understanding cyber insurance policies | https://www.ncsc.gov.uk/guidance/cyber-insurance-guidance
+  - Business Continuity Plan (BCP) - Disaster Recovery of Workloads on AWS: Recovery in the Cloud | https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/business-continuity-plan-bcp.html
+related:
+  - A Recovery Plan That Depends on One Person Is Not a Plan | /impact/recovery-plan-depends-on-one-employee-unavailable-person-financial-risk/
+  - How long until we are back? The cost of not knowing your recovery time | /impact/not-knowing-recovery-time-after-major-outage-unplanned-downtime-cost/
+  - When phones, email and payments all go down together: The cost of no fallback | /impact/no-alternative-communication-method-during-internet-outage-revenue-cost/
 summary: Some owners treat a cyber or business interruption policy as their recovery strategy. Insurance can reimburse certain losses, but it cannot restore systems, keep customers or shorten an outage on the day it happens.
 layout: plain
 ---

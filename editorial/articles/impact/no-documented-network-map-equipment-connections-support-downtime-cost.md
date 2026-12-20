@@ -13,9 +13,13 @@ commercial_domain: Digital Infrastructure
 primary_pain: There is no current diagram or inventory of the business's routers, switches, access points, cabling and connections, so nobody knows exactly how the network is built
 primary_cost_mechanism: Longer fault-finding and higher support fees, extended downtime when equipment fails, accidental outages from changes made without understanding dependencies, unknown and unsecured devices, and dependency on whoever installed the network
 sources:
-  - https://www.ncsc.gov.uk/guidance/network-security-fundamentals | https://www.ncsc.gov.uk/guidance/network-security-fundamentals
-  - https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
-  - https://www.ncsc.gov.uk/guidance/decommissioning-assets | https://www.ncsc.gov.uk/guidance/decommissioning-assets
+  - Network security fundamentals | https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+  - Securing Network Infrastructure Devices - CISA | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
+  - Decommissioning assets | https://www.ncsc.gov.uk/guidance/decommissioning-assets
+related:
+  - Every Branch Built Differently: The Cost of Non-Standard Office Networks | /impact/new-offices-without-standard-network-design-multi-site-support-cost/
+  - Untested network changes: The cost of outages nobody saw coming | /impact/network-changes-without-testing-business-systems-preventable-outage-cost/
+  - Premium plans for basic work: The cost of overbuying software | /impact/premium-software-plans-basic-needs-overbuying-cost/
 summary: Many offices have no diagram of their routers, switches, access points and cabling. Every fault starts with someone tracing cables and guessing which device does what, and every change risks breaking something unseen.
 layout: plain
 ---

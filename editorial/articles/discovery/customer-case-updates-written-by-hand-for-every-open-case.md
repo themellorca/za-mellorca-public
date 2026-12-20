@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support lead
 budget_owner: Operations director or managing director
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408844187034-Creating-macros-for-tickets | https://support.zendesk.com/hc/en-us/articles/4408844187034-Creating-macros-for-tickets
-  - https://support.zendesk.com/hc/en-us/articles/4408822236058-About-triggers-and-how-they-work | https://support.zendesk.com/hc/en-us/articles/4408822236058-About-triggers-and-how-they-work
+  - Creating macros for repetitive ticket responses and actions | https://support.zendesk.com/hc/en-us/articles/4408844187034-Creating-macros-for-tickets
+  - About Zendesk triggers and how they work | https://support.zendesk.com/hc/en-us/articles/4408822236058-About-triggers-and-how-they-work
+related:
+  - Support agents keep troubleshooting notes outside the knowledge base | /discovery/support-agents-keep-troubleshooting-notes-outside-the-knowledge-base/
+  - Support managers cannot tell a demand spike from a growing backlog | /discovery/support-managers-cannot-tell-a-demand-spike-from-a-growing-backlog/
+  - Customers have to repeat their problem after every handoff | /discovery/customers-repeat-the-same-problem-after-every-handoff/
 summary: When every open case needs a hand-written progress note, update effort grows with the queue. How clearer statuses, shared replies and rules take routine updates off agents.
 layout: plain
 ---

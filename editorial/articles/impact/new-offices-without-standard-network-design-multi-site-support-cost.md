@@ -13,9 +13,13 @@ commercial_domain: Digital Infrastructure
 primary_pain: Each new office is set up with different equipment, address ranges, security settings and suppliers, so no two sites work the same way
 primary_cost_mechanism: Extra technician time to understand each site, slower and more expensive multi-site projects, uneven security across connected sites, and duplicate equipment and support contracts without volume pricing or shared spares
 sources:
-  - https://www.ready.gov/it-disaster-recovery-plan | https://www.ready.gov/it-disaster-recovery-plan
-  - https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
-  - https://www.ncsc.gov.uk/guidance/network-security-fundamentals | https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+  - IT Disaster Recovery Plan | https://www.ready.gov/it-disaster-recovery-plan
+  - Securing Network Infrastructure Devices - CISA | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
+  - Network security fundamentals | https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+related:
+  - No map of the network: The support and downtime cost of guesswork | /impact/no-documented-network-map-equipment-connections-support-downtime-cost/
+  - Premium plans for basic work: The cost of overbuying software | /impact/premium-software-plans-basic-needs-overbuying-cost/
+  - Old computers kept too long: The false saving on hardware | /impact/ageing-computers-false-hardware-savings-cost/
 summary: When each new branch gets whatever equipment and settings a local installer prefers, support, security and every later project cost more. A simple site template stops the business paying to relearn each network.
 layout: plain
 ---

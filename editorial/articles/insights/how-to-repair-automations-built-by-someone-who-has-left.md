@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: Automation
 sources:
-  - https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org | https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org
-  - https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner | https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Manage orphaned flows when owner leaves organization - Power Automate | https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org
+  - Change the owner of a cloud flow in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - When to Retire an Automation | /insights/when-to-retire-an-automation/
+  - What a Mature Business Automation Capability Looks Like | /insights/what-a-mature-business-automation-capability-looks-like/
+  - How to Test a Business Automation Before It Goes Live | /insights/how-to-test-a-business-automation-before-it-goes-live/
 summary: Inherited automations with no documentation and connections tied to a departed employee are common. A step-by-step way to find them, stabilise them, understand them and bring them under proper ownership.
 layout: plain
 ---

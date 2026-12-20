@@ -14,8 +14,12 @@ observable_condition: Each month a group accountant exports several companies' t
 primary_identification: Structural consolidation dependency: entities' charts of accounts, dimensions and intercompany rules were never designed to fit together, so the fit is made by hand in a spreadsheet each period.
 commercial_value_dimensions: Decision speed, reporting reliability, finance capacity and key-person continuity
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting
-  - https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query | https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query
+  - Consolidate data from multiple companies - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting
+  - What Is Power Query? - Power Query | https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query
+related:
+  - When Pricing Rules Live in People's Heads | /patterns/when-pricing-rules-live-in-peoples-heads/
+  - Signs Your Financial Process Depends Too Much on Handoffs | /patterns/signs-your-financial-process-depends-too-much-on-handoffs/
+  - When Finance Has to Ask Operations What Happened | /patterns/when-finance-has-to-ask-operations-what-happened/
 summary: Group and multi-entity figures often exist only after one person rebuilds a large workbook. Here is why the ledgers do not fit together and how to make consolidation routine.
 layout: plain
 ---

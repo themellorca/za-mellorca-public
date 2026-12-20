@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: Phones, email, messaging, card payments and order systems all depend on one connection, and there is no planned alternative way to communicate or trade when it fails
 primary_cost_mechanism: Lost sales and bookings during outages, missed customer calls, idle staff time, delayed deliveries and service failures, and reputational damage when customers cannot reach the business
 sources:
-  - https://learn.microsoft.com/en-us/microsoftteams/direct-routing-survivable-branch-appliance | https://learn.microsoft.com/en-us/microsoftteams/direct-routing-survivable-branch-appliance
-  - https://www.ready.gov/business/emergency-plans/continuity-planning | https://www.ready.gov/business/emergency-plans/continuity-planning
+  - Direct Routing SBA - Microsoft Teams | https://learn.microsoft.com/en-us/microsoftteams/direct-routing-survivable-branch-appliance
+  - Business Continuity Planning | https://www.ready.gov/business/emergency-plans/continuity-planning
+related:
+  - Critical Suppliers With Untested Continuity Plans: When Their Outage Becomes Yours | /impact/critical-suppliers-unproven-continuity-arrangements-supplier-downtime-becomes-your-downtime-cost/
+  - Insurance pays later, downtime costs now: Why cover is not a recovery plan | /impact/insurance-not-substitute-for-tested-recovery-capability-downtime-cost/
+  - Backups in the same place as the data: The risk of losing both | /impact/backups-same-environment-losing-both-copies-risk/
 summary: Cloud phones, email, card machines and order systems now share the same internet connection, so one outage silences the business completely. Without a planned way to reach staff and customers and keep taking money, a few hours offline becomes lost sales and anxious clients.
 layout: plain
 ---

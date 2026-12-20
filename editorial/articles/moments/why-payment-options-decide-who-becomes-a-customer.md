@@ -15,9 +15,13 @@ human_dividend: Financial breathing room: when a business accepts a few reliable
 trade_off: Payment providers charge fees; each method adds fraud risk, including fake proof of payment; too many options confuse staff and customers; phone methods depend on data; cash must remain for some customers.
 epistemic_state: HYPOTHESISED: reasoned from World Bank account and phone ownership data, the SARB's stated payment system role and Statistics South Africa household figures, not from measured sales lost to payment friction in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.worldbank.org/en/publication/globalfindex | https://www.worldbank.org/en/publication/globalfindex
-  - https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements | https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements
-  - https://www.gov.za/news/media-statements/statssa-releases-general-household-survey-2024-27-may-2025 | https://www.gov.za/news/media-statements/statssa-releases-general-household-survey-2024-27-may-2025
+  - The Global Findex Database 2025 | https://www.worldbank.org/en/publication/globalfindex
+  - Payments and Settlements | https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements
+  - StatsSA releases General Household Survey 2024 - South African Government | https://www.gov.za/news/media-statements/statssa-releases-general-household-survey-2024-27-may-2025
+related:
+  - Why Language Barriers Show Up in Software Choices | /moments/why-language-barriers-show-up-in-the-software-a-business-chooses/
+  - The Supplier Who Can't Get Paid Because Onboarding Is Too Complex | /moments/the-supplier-who-cant-get-paid-because-onboarding-is-too-complex/
+  - When rural connectivity decides who can work remotely | /moments/when-a-weak-signal-decides-who-gets-flexible-work/
 summary: The ways you accept money quietly decide who can buy from you. How a few well-chosen, reliable payment options widen access and ease cash flow.
 layout: plain
 ---

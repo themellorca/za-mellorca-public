@@ -14,8 +14,12 @@ observable_condition: Staff needing equipment, reimbursements or access are pass
 primary_identification: Undesigned internal service: cross-department requests have no front door, journey owner, visible status or agreed turnaround.
 commercial_value_dimensions: Employee productivity, employee experience and retention, support department capacity and client delivery
 sources:
-  - https://support.atlassian.com/jira-service-management-cloud/docs/what-are-request-types/ | https://support.atlassian.com/jira-service-management-cloud/docs/what-are-request-types/
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Categorize customer requests into request types - Jira Service Management Cloud - Atlassian Support | https://support.atlassian.com/jira-service-management-cloud/docs/what-are-request-types/
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+related:
+  - Why HR Data Is Different in Payroll, IT and Operations | /patterns/why-hr-data-differs-between-payroll-it-and-operations/
+  - The Cost of Repetitive Internal Requests | /patterns/the-cost-of-repetitive-internal-requests/
+  - When People Processes Depend on One Person's HR Knowledge | /patterns/when-people-processes-depend-on-one-persons-hr-knowledge/
 summary: Staff chasing IT, finance and HR face the same frustrations a poorly served client would: no owner, no status, no date. Here is why internal service needs design too.
 layout: plain
 ---

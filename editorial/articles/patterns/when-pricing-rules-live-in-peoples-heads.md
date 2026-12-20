@@ -14,8 +14,12 @@ observable_condition: Experienced salespeople apply special prices, discounts an
 primary_identification: Tacit pricing rules: customer-specific prices, discount bands, volume breaks and validity periods are agreed in conversation but never recorded as rules the system applies.
 commercial_value_dimensions: Gross margin, price increase realisation, sales capacity, customer trust and consumer protection compliance
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-record-sales-price-discount-payment-agreements | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-record-sales-price-discount-payment-agreements
-  - https://www.acts.co.za/consumer-protection-act-2008/23_disclosure_of_price_of_goods_or_services | https://www.acts.co.za/consumer-protection-act-2008/23_disclosure_of_price_of_goods_or_services
+  - Record special sales prices and discounts - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-record-sales-price-discount-payment-agreements
+  - Consumer Protection Act, 2008 (Act No. 68 of 2008) - 23. Disclosure of price of goods or services - Acts Online | https://www.acts.co.za/consumer-protection-act-2008/23_disclosure_of_price_of_goods_or_services
+related:
+  - Why Revenue Leakage Hides Inside Billing Exceptions | /patterns/why-revenue-leakage-hides-inside-billing-exceptions/
+  - Why Finance Reporting Still Depends on Spreadsheet Consolidation | /patterns/why-finance-reporting-still-depends-on-spreadsheet-consolidation/
+  - Signs Your Financial Process Depends Too Much on Handoffs | /patterns/signs-your-financial-process-depends-too-much-on-handoffs/
 summary: Special prices, discounts and volume breaks are often known only to a few experienced salespeople. Here is what that does to margin and consistency, and how to turn it into recorded rules.
 layout: plain
 ---

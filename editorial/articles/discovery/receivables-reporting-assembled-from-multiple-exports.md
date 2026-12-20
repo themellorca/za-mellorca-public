@@ -13,8 +13,12 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit controller or finance operations lead
 budget_owner: Financial director or CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-manage-receivables | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-manage-receivables
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - Overview of tasks to manage receivables - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-manage-receivables
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+related:
+  - Why customer statements still take days to compile by hand | /discovery/why-customer-statements-still-take-days-to-compile-by-hand/
+  - Payment reminders are still sent by hand from individual inboxes | /discovery/payment-reminders-sent-manually-from-individual-inboxes/
+  - Large invoices are chased the same way as routine ones, and arrive late | /discovery/large-invoices-chased-the-same-way-as-routine-ones/
 summary: When the monthly debtors pack needs an ageing download, a bank file and a dispute workbook merged by hand, it arrives late and nobody trusts it. How to report from one source.
 layout: plain
 ---

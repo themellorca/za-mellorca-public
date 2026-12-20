@@ -13,9 +13,13 @@ commercial_domain: Business Continuity
 primary_pain: After a major outage there is no agreed order for restoring systems, so recovery effort goes to whatever is noticed first rather than what the business needs first
 primary_cost_mechanism: Longer downtime of revenue-critical services, rework when systems are restored before the systems they depend on, idle staff, missed orders and delayed billing, and overtime or emergency support fees during a disorganised recovery
 sources:
-  - https://learn.microsoft.com/en-us/azure/site-recovery/recovery-plan-overview | https://learn.microsoft.com/en-us/azure/site-recovery/recovery-plan-overview
-  - https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html | https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html
-  - https://cyber.gc.ca/en/guidance/developing-your-it-recovery-plan-itsap40004 | https://cyber.gc.ca/en/guidance/developing-your-it-recovery-plan-itsap40004
+  - About recovery plans in Azure Site Recovery - Azure Site Recovery | https://learn.microsoft.com/en-us/azure/site-recovery/recovery-plan-overview
+  - REL13-BP01 Define recovery objectives for downtime and data loss - AWS Well-Architected Framework | https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html
+  - Developing your IT recovery plan (ITSAP.40.004) - Canadian Centre for Cyber Security | https://cyber.gc.ca/en/guidance/developing-your-it-recovery-plan-itsap40004
+related:
+  - The Outage Nobody Rehearsed: The Cost of Improvising When Systems Go Down | /impact/never-practising-technology-outage-operations-confusion-prolonged-interruption-cost/
+  - A Recovery Plan That Depends on One Person Is Not a Plan | /impact/recovery-plan-depends-on-one-employee-unavailable-person-financial-risk/
+  - One backup method, no fallback: The financial cost of a single point of recovery | /impact/single-backup-method-no-recovery-fallback-cost/
 summary: After a major failure, the team restores whatever is in front of them first. Without an agreed order based on dependencies and business impact, critical services stay down while less important systems come back.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations or revenue operations lead, with the CRM administrator
 budget_owner: Chief revenue officer, sales director or COO
 sources:
-  - https://knowledge.hubspot.com/user-management/remove-hubspot-users | https://knowledge.hubspot.com/user-management/remove-hubspot-users
-  - https://learn.microsoft.com/en-us/dynamics365/sales/set-up-sales-territories | https://learn.microsoft.com/en-us/dynamics365/sales/set-up-sales-territories
-  - https://learn.microsoft.com/en-us/dynamics365/sales/wa-manage-unassigned-records | https://learn.microsoft.com/en-us/dynamics365/sales/wa-manage-unassigned-records
+  - Deactivate and remove HubSpot users | https://knowledge.hubspot.com/user-management/remove-hubspot-users
+  - Set up Sales territories | https://learn.microsoft.com/en-us/dynamics365/sales/set-up-sales-territories
+  - View assigned records and details | https://learn.microsoft.com/en-us/dynamics365/sales/wa-manage-unassigned-records
+related:
+  - Opportunities remain open long after buyers go quiet | /discovery/why-dead-deals-stay-open-in-the-crm-and-distort-the-sales-forecast/
+  - Win-loss reasons in the CRM are too vague to change strategy | /discovery/win-loss-reasons-in-the-crm-are-too-vague-to-change-strategy/
+  - Quotes move to spreadsheets when CRM pricing cannot be trusted | /discovery/quotes-move-to-spreadsheets-when-crm-pricing-cannot-be-trusted/
 summary: Accounts move when territories are redrawn, but open opportunities, quotes and renewals often stay behind. A territory change rule, a checklist and a weekly orphan report close the gap.
 layout: plain
 ---

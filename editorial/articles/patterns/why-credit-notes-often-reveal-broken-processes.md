@@ -14,8 +14,12 @@ observable_condition: Credit notes for wrong prices, short deliveries, returns a
 primary_identification: Downstream correction for upstream failure: pricing, order capture, delivery confirmation and change control have no feedback loop, so finance corrects the same faults one document at a time.
 commercial_value_dimensions: Margin, cash flow, finance capacity, VAT compliance and customer trust
 sources:
-  - https://www.acts.co.za/value-added-tax-act-1991/21__credit_and_debit_notes | https://www.acts.co.za/value-added-tax-act-1991/21__credit_and_debit_notes
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice
+  - Value-Added Tax Act, 1991 (Act No. 89 of 1991) - 21. Credit and debit notes - Acts Online | https://www.acts.co.za/value-added-tax-act-1991/21__credit_and_debit_notes
+  - Correct or cancel a posted sales invoice - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice
+related:
+  - The Operational Causes of Slow Cash Conversion | /patterns/the-operational-causes-of-slow-cash-conversion/
+  - Why does sending an invoice require so much work? | /patterns/why-sending-an-invoice-requires-so-much-work/
+  - When Finance Has to Ask Operations What Happened | /patterns/when-finance-has-to-ask-operations-what-happened/
 summary: A rising pile of credit notes is usually treated as a finance chore. Read properly, each one points to the upstream step where a price, quantity or delivery went wrong.
 layout: plain
 ---

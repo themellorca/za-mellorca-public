@@ -13,9 +13,13 @@ commercial_domain: Business Continuity
 primary_pain: Disaster recovery procedures were written for an earlier set of systems and have not been updated after software, server, cloud or supplier changes
 primary_cost_mechanism: Longer outages while staff discover that documented steps no longer work, emergency support fees, missed recovery targets, data loss from systems the plan does not cover, and false confidence that delays investment
 sources:
-  - https://learn.microsoft.com/en-us/azure/site-recovery/recovery-plan-overview | https://learn.microsoft.com/en-us/azure/site-recovery/recovery-plan-overview
-  - https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final | https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
-  - https://cyber.gc.ca/en/guidance/developing-your-it-recovery-plan-itsap40004 | https://cyber.gc.ca/en/guidance/developing-your-it-recovery-plan-itsap40004
+  - About recovery plans in Azure Site Recovery - Azure Site Recovery | https://learn.microsoft.com/en-us/azure/site-recovery/recovery-plan-overview
+  - SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems - CSRC | https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+  - Developing your IT recovery plan (ITSAP.40.004) - Canadian Centre for Cyber Security | https://cyber.gc.ca/en/guidance/developing-your-it-recovery-plan-itsap40004
+related:
+  - Locked out during the emergency: The cost of unreachable recovery credentials | /impact/recovery-credentials-unavailable-during-emergency-delayed-restoration-cost/
+  - A Recovery Plan That Depends on One Person Is Not a Plan | /impact/recovery-plan-depends-on-one-employee-unavailable-person-financial-risk/
+  - Insurance pays later, downtime costs now: Why cover is not a recovery plan | /impact/insurance-not-substitute-for-tested-recovery-capability-downtime-cost/
 summary: Recovery procedures are written once, then the business moves to new software, adds cloud services and replaces servers. When disaster strikes, the plan describes systems that no longer exist and misses the ones that matter.
 layout: plain
 ---

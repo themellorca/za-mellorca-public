@@ -13,9 +13,13 @@ commercial_domain: Business Continuity
 primary_pain: The settings that make critical systems work, such as firewall rules, server roles, integrations, permissions and licences, are not recorded anywhere outside the systems themselves
 primary_cost_mechanism: Extended downtime while systems are reconstructed by trial and error, high emergency support fees, errors and security gaps introduced during rebuilding, and dependency on the one person who remembers how things were set up
 sources:
-  - https://csrc.nist.gov/pubs/sp/800/128/upd1/final | https://csrc.nist.gov/pubs/sp/800/128/upd1/final
-  - https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
-  - https://www.ncsc.gov.uk/guidance/decommissioning-assets | https://www.ncsc.gov.uk/guidance/decommissioning-assets
+  - SP 800-128, Guide for Security-Focused Configuration Management of Information Systems - CSRC | https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+  - Securing Network Infrastructure Devices - CISA | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
+  - Decommissioning assets | https://www.ncsc.gov.uk/guidance/decommissioning-assets
+related:
+  - A Recovery Plan That Depends on One Person Is Not a Plan | /impact/recovery-plan-depends-on-one-employee-unavailable-person-financial-risk/
+  - Locked out during the emergency: The cost of unreachable recovery credentials | /impact/recovery-credentials-unavailable-during-emergency-delayed-restoration-cost/
+  - One building, one point of failure: The cost of a single-site setup | /impact/single-physical-location-critical-equipment-connectivity-site-failure-cost/
 summary: Firewall rules, server settings, application integrations and user permissions often exist only on the devices themselves and in one person's head. When a system fails, the business pays for days of guesswork to recreate it.
 layout: plain
 ---

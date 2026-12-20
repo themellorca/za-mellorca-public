@@ -13,8 +13,12 @@ commercial_domain: Information Security
 primary_pain: One Wi-Fi password is shared by all staff and has not changed for years, so former employees, contractors and visitors can still connect and access cannot be withdrawn from any individual
 primary_cost_mechanism: Unauthorised devices on the business network, exposure of internal systems and data, bandwidth consumed by people who should not be connected, support disruption when the password finally has to change, and weaker evidence of reasonable security measures
 sources:
-  - https://www.cisa.gov/news-events/news/securing-wireless-networks | https://www.cisa.gov/news-events/news/securing-wireless-networks
-  - https://csrc.nist.gov/pubs/sp/800/153/final | https://csrc.nist.gov/pubs/sp/800/153/final
+  - Securing Wireless Networks - CISA | https://www.cisa.gov/news-events/news/securing-wireless-networks
+  - SP 800-153, Guidelines for Securing Wireless Local Area Networks (WLANs) - CSRC | https://csrc.nist.gov/pubs/sp/800/153/final
+related:
+  - The Contractor Who Never Logged Out: The Cost of Forgotten Vendor Access | /impact/vendors-access-systems-after-work-complete-forgotten-third-party-access-security-cost/
+  - Unapproved Apps on Work Devices: The Security and Support Cost of Free Software | /impact/employees-installing-unapproved-applications-work-devices-uncontrolled-software-security-support-cost/
+  - Suppliers With Broad System Access: The Cost When One of Them Is Breached | /impact/third-party-suppliers-broad-access-business-systems-supplier-security-exposure-cost/
 summary: The same office Wi-Fi password has been used for years and is known to former staff, contractors, visitors and neighbours. Nobody can remove one person's access without disrupting everyone, so nothing ever changes.
 layout: plain
 ---

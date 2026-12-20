@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: Critical suppliers are relied on daily but nobody has confirmed, in writing or by test evidence, that they can keep delivering during a disruption
 primary_cost_mechanism: Lost trading days and margin when a supplier fails, manual workarounds and reconciliation labour, penalties and obligations the business still carries, and weak contractual recourse capped at a fraction of the loss
 sources:
-  - https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/understand-the-risks | https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/understand-the-risks
-  - https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/check-your-arrangements | https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/check-your-arrangements
+  - I. Understand the risks | https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/understand-the-risks
+  - III. Check your arrangements | https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/check-your-arrangements
+related:
+  - One backup method, no fallback: The financial cost of a single point of recovery | /impact/single-backup-method-no-recovery-fallback-cost/
+  - When phones, email and payments all go down together: The cost of no fallback | /impact/no-alternative-communication-method-during-internet-outage-revenue-cost/
+  - A Recovery Plan That Depends on One Person Is Not a Plan | /impact/recovery-plan-depends-on-one-employee-unavailable-person-financial-risk/
 summary: A business can invest in its own backup power, internet failover and recovery plan and still stop trading when a payroll bureau, hosting partner or payment provider goes down with no working fallback.
 layout: plain
 ---

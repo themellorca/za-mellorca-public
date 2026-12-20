@@ -10,8 +10,12 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI and Automation
 sources:
-  - https://www.anthropic.com/engineering/building-effective-agents | https://www.anthropic.com/engineering/building-effective-agents
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+  - Building Effective AI Agents | https://www.anthropic.com/engineering/building-effective-agents
+  - AI strategy - Guidance to set your organization's AI strategy - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+related:
+  - How to Give AI the Context It Needs Without Giving It Everything | /insights/how-to-give-ai-the-context-it-needs-without-giving-it-everything/
+  - Why giving AI access to more systems is not automatically better | /insights/why-giving-ai-access-to-more-systems-is-not-automatically-better/
+  - How to Build AI Into Existing Operations Instead of Beside Them | /insights/how-to-build-ai-into-existing-operations-instead-of-beside-them/
 summary: Not every automation needs AI, and not every AI use needs an agent. A practical test for choosing between fixed rules, AI-assisted steps and autonomous agents, based on the work, the risk and the cost of running it.
 layout: plain
 ---

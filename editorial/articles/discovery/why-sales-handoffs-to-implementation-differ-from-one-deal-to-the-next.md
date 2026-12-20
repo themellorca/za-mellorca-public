@@ -13,8 +13,12 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations lead, with the implementation or delivery lead
 budget_owner: COO or chief revenue officer
 sources:
-  - https://knowledge.hubspot.com/workflows/create-records-with-workflows | https://knowledge.hubspot.com/workflows/create-records-with-workflows
-  - https://learn.microsoft.com/dynamics365/project-operations/sales/win-quote | https://learn.microsoft.com/dynamics365/project-operations/sales/win-quote
+  - Create records with workflows | https://knowledge.hubspot.com/workflows/create-records-with-workflows
+  - Close project-based quotes | https://learn.microsoft.com/dynamics365/project-operations/sales/win-quote
+related:
+  - Salespeople update the CRM only before forecast meetings | /discovery/why-crm-updates-happen-only-before-forecast-meetings/
+  - Sales activity metrics that reward volume instead of deal progress | /discovery/sales-activity-metrics-that-reward-volume-instead-of-deal-progress/
+  - CRM required fields create admin without improving decisions | /discovery/why-crm-required-fields-add-admin-without-better-sales-decisions/
 summary: Some won deals arrive with a full brief, others with a two-line note. Define a handoff standard per deal type, capture it in fields and let delivery accept it before kick-off.
 layout: plain
 ---

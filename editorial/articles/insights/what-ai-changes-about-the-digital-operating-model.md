@@ -10,8 +10,12 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI in Business Operations
 sources:
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
-  - https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning | https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
+  - AI strategy - Guidance to set your organization's AI strategy - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+  - MLOps: Continuous delivery and automation pipelines in machine learning - Cloud Architecture Center - Google Cloud Documentation | https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
+related:
+  - What Existing Systems Need to Change Before AI Can Scale | /insights/what-existing-systems-need-to-change-before-ai-can-scale/
+  - Why AI Pilots Do Not Automatically Become Business Operations | /insights/why-ai-pilots-do-not-automatically-become-business-operations/
+  - Why AI Projects Need Operational Owners | /insights/why-ai-projects-need-operational-owners/
 summary: AI is not just another application on the stack. It changes who does which work, how decisions are governed, what must be monitored and how quickly systems need to adapt. What shifts in a business's digital operating model, and what stays the same.
 layout: plain
 ---

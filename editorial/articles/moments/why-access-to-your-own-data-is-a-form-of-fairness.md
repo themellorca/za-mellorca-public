@@ -15,8 +15,12 @@ human_dividend: Autonomy: people who can see the records held about them can spo
 trade_off: Opening records takes setup and care; some information must be withheld to protect others; identity must be checked before disclosure; visible records can prompt more queries at first.
 epistemic_state: HYPOTHESISED: reasoned from POPIA's purpose and the text of section 23 on access to personal information, not from measured outcomes in South African businesses; the worked example is illustrative and not legal advice.
 sources:
-  - https://www.gov.za/documents/protection-personal-information-act | https://www.gov.za/documents/protection-personal-information-act
-  - https://popia.co.za/section-23-access-to-personal-information/ | https://popia.co.za/section-23-access-to-personal-information/
+  - Protection of Personal Information Act 4 of 2013 - South African Government | https://www.gov.za/documents/protection-personal-information-act
+  - Section 23 Access to personal information - POPIA | https://popia.co.za/section-23-access-to-personal-information/
+related:
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
+  - When Only Head Office Has the Full Picture | /moments/when-only-head-office-has-the-full-picture/
+  - The Part-Time Worker Who Misses Every Update | /moments/the-part-time-worker-who-misses-every-update/
 summary: When a business holds records about people but they cannot see them, every dispute starts unequal. Giving staff and customers easy access to their own information is a legal duty, and a quieter kind of respect.
 layout: plain
 ---

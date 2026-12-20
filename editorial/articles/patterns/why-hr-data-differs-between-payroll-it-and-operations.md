@@ -14,8 +14,12 @@ observable_condition: The same employee appears with different names, titles, ma
 primary_identification: Divergent workforce data: no agreed system of record per employee attribute and no flow that carries changes from that record to dependent systems.
 commercial_value_dimensions: Administrative capacity, decision quality, access risk and POPIA information quality
 sources:
-  - https://learn.microsoft.com/en-us/entra/identity/app-provisioning/what-is-hr-driven-provisioning | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/what-is-hr-driven-provisioning
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
+  - What is HR-driven provisioning with Microsoft Entra ID? - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/what-is-hr-driven-provisioning
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+related:
+  - Why Internal Service Can Be as Frictional as Customer Service | /patterns/why-internal-service-can-be-as-frictional-as-customer-service/
+  - When People Processes Depend on One Person's HR Knowledge | /patterns/when-people-processes-depend-on-one-persons-hr-knowledge/
+  - Why does hiring someone create so much internal admin? | /patterns/why-does-hiring-someone-create-so-much-internal-admin/
 summary: The same employee often has a different title, manager, site or status in each system. Here is why copies of workforce data drift apart and how to give each fact one owner.
 layout: plain
 ---

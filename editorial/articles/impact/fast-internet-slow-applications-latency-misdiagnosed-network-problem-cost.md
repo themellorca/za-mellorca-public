@@ -13,8 +13,12 @@ commercial_domain: IT Infrastructure
 primary_pain: Speed tests show ample bandwidth but cloud applications and calls still feel slow, so the business spends on the wrong fix
 primary_cost_mechanism: Unneeded line upgrades on multi-year contracts, premature hardware replacement, continuing paid waiting time, repeated support call-outs that chase symptoms, and client-facing damage from poor calls
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles | https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles
-  - https://learn.microsoft.com/en-us/microsoftteams/prepare-network | https://learn.microsoft.com/en-us/microsoftteams/prepare-network
+  - Microsoft 365 network connectivity principles - Microsoft 365 Enterprise | https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles
+  - Prepare your organization's network for Teams - Microsoft Teams | https://learn.microsoft.com/en-us/microsoftteams/prepare-network
+related:
+  - When Home Internet Becomes the Office Network: The Cost of Unreliable Remote Work | /impact/remote-employees-unreliable-home-connectivity-inconsistent-productivity-cost/
+  - Branches That Wait on Head Office: The Cost of Slow Access to Central Systems | /impact/branch-offices-slow-access-central-business-systems-labour-customer-service-cost/
+  - Old Switches and Routers: The Hidden Slowdown in Your Office | /impact/old-network-switches-routers-hidden-office-bottleneck-productivity-cost/
 summary: A speed test shows plenty of bandwidth, yet cloud systems freeze and calls break up. Businesses often upgrade the line or the laptops when the real cause is latency, routing or local equipment.
 layout: plain
 ---

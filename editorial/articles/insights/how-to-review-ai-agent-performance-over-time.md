@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI Agents
 sources:
-  - https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning | https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
-  - https://www.anthropic.com/engineering/building-effective-agents | https://www.anthropic.com/engineering/building-effective-agents
+  - MLOps: Continuous delivery and automation pipelines in machine learning - Cloud Architecture Center - Google Cloud Documentation | https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+  - Building Effective AI Agents | https://www.anthropic.com/engineering/building-effective-agents
+related:
+  - How to Define Boundaries for AI Agents | /insights/how-to-define-boundaries-for-ai-agents/
+  - When an AI Agent Is Overkill | /insights/when-an-ai-agent-is-overkill/
+  - Why AI Agents Need Kill Switches and Boundaries | /insights/why-ai-agents-need-kill-switches-and-boundaries/
 summary: An AI agent that performed well at launch can quietly get worse as customers, data, policies and models change. A practical review routine covering outcome measures, case sampling, cost, escalations and drift, and what to do when the numbers move.
 layout: plain
 ---

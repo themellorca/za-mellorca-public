@@ -14,8 +14,12 @@ observable_condition: Cash arrives well after agreed payment terms because order
 primary_identification: Operational drag on cash conversion: order capture, delivery proof, invoicing and query handling are not designed to produce a payable invoice quickly and correctly the first time.
 commercial_value_dimensions: Cash flow, working capital and financing cost, finance capacity and customer relationships
 sources:
-  - https://www.sars.gov.za/businesses-and-employers/government/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/government/tax-invoices/
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/government/tax-invoices/
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+related:
+  - Why Credit Notes Often Reveal Broken Processes | /patterns/why-credit-notes-often-reveal-broken-processes/
+  - Why does sending an invoice require so much work? | /patterns/why-sending-an-invoice-requires-so-much-work/
+  - When Finance Has to Ask Operations What Happened | /patterns/when-finance-has-to-ask-operations-what-happened/
 summary: Cash often arrives far later than payment terms suggest, and the cause is usually upstream of collections. Here is how order capture, delivery proof and invoice accuracy slow cash, and how to fix them.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support lead
 budget_owner: Customer experience director or operations director
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/5608652527386-About-intelligent-triage | https://support.zendesk.com/hc/en-us/articles/5608652527386-About-intelligent-triage
-  - https://support.zendesk.com/hc/en-us/articles/6712096584090-Understanding-omnichannel-routing-queues | https://support.zendesk.com/hc/en-us/articles/6712096584090-Understanding-omnichannel-routing-queues
+  - Getting started with AI features in the Zendesk Copilot add-on | https://support.zendesk.com/hc/en-us/articles/5608652527386-About-intelligent-triage
+  - Understanding how omnichannel routing uses queues to route work to agents | https://support.zendesk.com/hc/en-us/articles/6712096584090-Understanding-omnichannel-routing-queues
+related:
+  - When support cases bounce between regional teams and nobody owns them | /discovery/support-cases-bounce-between-regional-teams-with-no-clear-owner/
+  - Help articles cannot fix account problems when they cannot see the account | /discovery/help-articles-cannot-fix-account-problems-without-live-account-data/
+  - Support cannot tell which product changes are creating new tickets | /discovery/support-cannot-tell-which-product-changes-create-new-ticket-demand/
 summary: Help desks can flag an angry customer, yet the ticket still waits in the normal queue. How to turn sentiment, repeat contact and account value into a routing rule with an owner.
 layout: plain
 ---

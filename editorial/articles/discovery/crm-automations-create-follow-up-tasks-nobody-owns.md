@@ -13,8 +13,12 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations lead or CRM administrator
 budget_owner: Sales director, chief revenue officer or COO
 sources:
-  - https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows | https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows
-  - https://knowledge.hubspot.com/workflows/assign-tickets-using-workflows | https://knowledge.hubspot.com/workflows/assign-tickets-using-workflows
+  - Assign and rotate record owners using workflows | https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows
+  - Assign and rotate record owners using workflows | https://knowledge.hubspot.com/workflows/assign-tickets-using-workflows
+related:
+  - Duplicate CRM accounts that split a customer's history in two | /discovery/duplicate-crm-accounts-that-split-a-customers-history-in-two/
+  - Why sales managers keep private pipeline spreadsheets beside the CRM | /discovery/why-sales-managers-keep-private-pipeline-spreadsheets-beside-the-crm/
+  - Opportunities remain open long after buyers go quiet | /discovery/why-dead-deals-stay-open-in-the-crm-and-distort-the-sales-forecast/
 summary: Automated tasks inherit the record owner, and when that owner is empty or has moved on, follow-up quietly stops. How to assign by task type and add fallbacks.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: Every week finance matches batched, net-of-fee payouts fro
 primary_identification: Unmapped settlement flows: the business never defined how each platform's sales, fees, refunds and payouts link to its own records, so the translation is redone manually every period.
 commercial_value_dimensions: Finance capacity, channel margin visibility, cash flow, control and compliance
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/cash-bank-management/reconcile-bank-statements-advanced-bank-reconciliation | https://learn.microsoft.com/en-us/dynamics365/finance/cash-bank-management/reconcile-bank-statements-advanced-bank-reconciliation
-  - https://www.sars.gov.za/businesses-and-employers/record-keeping/ | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+  - Reconcile bank statements by using advanced bank reconciliation - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/cash-bank-management/reconcile-bank-statements-advanced-bank-reconciliation
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+related:
+  - When the Bank Knows a Payment Landed but Operations Does Not | /patterns/when-the-bank-knows-a-payment-landed-but-operations-does-not/
+  - Why supplier invoices still need so many hands before they are paid | /patterns/why-supplier-invoices-still-need-so-many-hands-before-they-are-paid/
+  - Why Better Operations Often Improve Cash Flow Before Revenue | /patterns/why-better-operations-often-improve-cash-flow-before-revenue/
 summary: Card machines, online payment gateways, marketplaces and the bank all report the same sales differently. Why matching them by hand never ends, and how to design the matching in.
 layout: plain
 ---

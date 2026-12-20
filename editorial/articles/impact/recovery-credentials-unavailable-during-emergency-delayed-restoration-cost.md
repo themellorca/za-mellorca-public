@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: The passwords, security keys and multi-factor devices needed to restore systems are held by one person or stored in places that may be unavailable during an emergency
 primary_cost_mechanism: Delayed restoration while access is recovered through suppliers or account recovery processes, extended downtime and lost revenue, emergency support fees, and risk from insecure workarounds adopted under pressure
 sources:
-  - https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
-  - https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world | https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
+  - Manage emergency access admin accounts - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+  - Offline backups in an online world | https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
+related:
+  - Rebuilding from memory: The cost of undocumented system configuration | /impact/undocumented-critical-system-configuration-rebuilding-from-memory-cost/
+  - One backup method, no fallback: The financial cost of a single point of recovery | /impact/single-backup-method-no-recovery-fallback-cost/
+  - Backups nobody has tested: The cost when recovery fails | /impact/backups-never-tested-restore-financial-cost/
 summary: Administrator passwords, backup logins and multi-factor devices are often held by one person or stored inside the systems that have failed. When disaster strikes, recovery stalls before it starts.
 layout: plain
 ---

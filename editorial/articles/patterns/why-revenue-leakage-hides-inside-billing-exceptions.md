@@ -14,8 +14,12 @@ observable_condition: Credits, free months, suspensions and reduced rates are pr
 primary_identification: Unmanaged billing exceptions: concessions are granted outside the billing system with no structured record, approval or expiry, so they cannot be controlled, reversed or totalled.
 commercial_value_dimensions: Recurring revenue, margin, financial control, revenue reliability and audit readiness
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice
-  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - Correct or cancel a posted sales invoice - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice
+  - IFRS - IFRS 15 Revenue from Contracts with Customers | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+related:
+  - Signs Your Financial Process Depends Too Much on Handoffs | /patterns/signs-your-financial-process-depends-too-much-on-handoffs/
+  - When Pricing Rules Live in People's Heads | /patterns/when-pricing-rules-live-in-peoples-heads/
+  - Why does sending an invoice require so much work? | /patterns/why-sending-an-invoice-requires-so-much-work/
 summary: Credits, waivers, suspensions and temporary rates are granted by many people and recorded in notes. Here is why revenue leaks through these exceptions and how to give them structure and an end date.
 layout: plain
 ---

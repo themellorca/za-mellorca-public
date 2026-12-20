@@ -13,8 +13,12 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations or revenue operations lead, with the product owner
 budget_owner: Chief revenue officer or COO
 sources:
-  - https://knowledge.hubspot.com/account-management/track-activation-and-product-usage-in-the-customer-success-workspace | https://knowledge.hubspot.com/account-management/track-activation-and-product-usage-in-the-customer-success-workspace
-  - https://www.twilio.com/docs/segment/connections/reverse-etl | https://www.twilio.com/docs/segment/connections/reverse-etl
+  - Track activation and product usage in the customer success workspace | https://knowledge.hubspot.com/account-management/track-activation-and-product-usage-in-the-customer-success-workspace
+  - Reverse ETL - Twilio | https://www.twilio.com/docs/segment/connections/reverse-etl
+related:
+  - Sales cannot see a customer's credit or service problems | /discovery/sales-cannot-see-a-customer-s-credit-or-service-problems/
+  - Sales activity metrics that reward volume instead of deal progress | /discovery/sales-activity-metrics-that-reward-volume-instead-of-deal-progress/
+  - Sales tasks are created but not prioritised by commercial importance | /discovery/sales-tasks-created-but-not-ranked-by-commercial-importance/
 summary: Usage data sits with the product team while renewals and expansion are decided in the CRM. How to choose a few signals and put them where account managers work.
 layout: plain
 ---

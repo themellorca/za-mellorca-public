@@ -15,8 +15,12 @@ human_dividend: Autonomy: help that is easy to find, plainly worded and does not
 trade_off: Human contact costs money; visible phone numbers raise call volumes; plain language takes effort to write; some complex cases will always need escalation.
 epistemic_state: HYPOTHESISED: reasoned from W3C guidance on consistent help and cognitive accessibility and common support practice, not from measured support outcomes; the worked example is illustrative.
 sources:
-  - https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html | https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html
-  - https://www.w3.org/TR/coga-usable/ | https://www.w3.org/TR/coga-usable/
+  - Understanding Success Criterion 3.2.6: Consistent Help - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html
+  - Making Content Usable for People with Cognitive and Learning Disabilities | https://www.w3.org/TR/coga-usable/
+related:
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
+  - The Learner Who Can't Reach Training Outside the Office | /moments/the-learner-who-cant-reach-training-outside-the-office/
+  - Why Load-Shedding Turns Into an Access Problem | /moments/why-load-shedding-turns-into-an-access-problem/
 summary: Support that is technically open to everyone can still favour people who know the right words, push back on a bot and phone again. Designing help for the hesitant customer changes who actually gets served.
 layout: plain
 ---

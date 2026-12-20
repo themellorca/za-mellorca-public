@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: Automation
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/guidance/adoption/maturity-model | https://learn.microsoft.com/en-us/power-platform/guidance/adoption/maturity-model
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html
+  - Adoption maturity model: Repeatable patterns for successful Power Platform adoption - Power Platform | https://learn.microsoft.com/en-us/power-platform/guidance/adoption/maturity-model
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - OPS07-BP03 Use runbooks to perform procedures - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html
+related:
+  - What Should Happen When an Automation Fails? | /insights/what-should-happen-when-an-automation-fails/
+  - When to Retire an Automation | /insights/when-to-retire-an-automation/
+  - How to Repair Automations Built by Someone Who Has Left | /insights/how-to-repair-automations-built-by-someone-who-has-left/
 summary: Owning a few dozen automations is not the same as having an automation capability. What maturity looks like in practice: portfolio, ownership, standards, monitoring, support and a steady habit of retiring what no longer earns its place.
 layout: plain
 ---

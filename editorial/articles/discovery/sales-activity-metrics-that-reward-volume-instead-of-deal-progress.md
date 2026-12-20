@@ -13,8 +13,12 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations or revenue operations lead, with sales managers
 budget_owner: Chief revenue officer, sales director or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/sales/goals-overview | https://learn.microsoft.com/en-us/dynamics365/sales/goals-overview
-  - https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines | https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines
+  - Define and track your sales goals | https://learn.microsoft.com/en-us/dynamics365/sales/goals-overview
+  - Set up and manage object pipelines | https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines
+related:
+  - Sales pipeline stages mean different things to different teams | /discovery/sales-pipeline-stages-mean-different-things-to-different-teams/
+  - Account managers cannot see how their customers actually use the product | /discovery/product-usage-signals-never-reach-account-teams/
+  - Opportunities remain open long after buyers go quiet | /discovery/why-dead-deals-stay-open-in-the-crm-and-distort-the-sales-forecast/
 summary: Call and email counts rise while deals stand still. Define stage exit criteria, measure conversion and time in stage, and use activity data for coaching rather than as the target.
 layout: plain
 ---

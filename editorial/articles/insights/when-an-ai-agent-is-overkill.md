@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI Agents
 sources:
-  - https://www.anthropic.com/engineering/building-effective-agents | https://www.anthropic.com/engineering/building-effective-agents
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
-  - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+  - Building Effective AI Agents | https://www.anthropic.com/engineering/building-effective-agents
+  - AI strategy - Guidance to set your organization's AI strategy - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+  - LLM06:2025 Excessive Agency | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+related:
+  - Why AI Agents Need Kill Switches and Boundaries | /insights/why-ai-agents-need-kill-switches-and-boundaries/
+  - How to Define Boundaries for AI Agents | /insights/how-to-define-boundaries-for-ai-agents/
+  - How to Review AI Agent Performance Over Time | /insights/how-to-review-ai-agent-performance-over-time/
 summary: An AI agent is an impressive answer to many problems that need something much smaller. The warning signs that an agent is overkill, the cheaper options that usually work better, and how to tell when an agent really is justified.
 layout: plain
 ---

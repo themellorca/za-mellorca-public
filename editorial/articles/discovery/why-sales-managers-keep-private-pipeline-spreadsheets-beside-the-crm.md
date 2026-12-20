@@ -13,8 +13,12 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations or revenue operations lead, with regional sales managers
 budget_owner: Chief revenue officer, sales director or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/sales/adjust-values-in-forecast | https://learn.microsoft.com/en-us/dynamics365/sales/adjust-values-in-forecast
-  - https://knowledge.hubspot.com/forecast/use-the-forecast-tool | https://knowledge.hubspot.com/forecast/use-the-forecast-tool
+  - Adjust values in a forecast | https://learn.microsoft.com/en-us/dynamics365/sales/adjust-values-in-forecast
+  - Use the forecast tool | https://knowledge.hubspot.com/forecast/use-the-forecast-tool
+related:
+  - Sales pipeline stages mean different things to different teams | /discovery/sales-pipeline-stages-mean-different-things-to-different-teams/
+  - CRM automations that create follow-up tasks nobody owns | /discovery/crm-automations-create-follow-up-tasks-nobody-owns/
+  - Nobody keeps customer contact roles current after the deal | /discovery/nobody-keeps-customer-contact-roles-current-after-the-deal/
 summary: Managers export the pipeline and add their own judgment in a file nobody else sees. Give that judgment a recorded home in the CRM so the forecast finance uses is the one managers believe.
 layout: plain
 ---

@@ -15,8 +15,12 @@ human_dividend: Optionality: staged, affordable advice and small reversible chan
 trade_off: Free and low-cost support varies in quality and capacity; staged changes take longer; some problems do need specialist help; the owner's time is still consumed.
 epistemic_state: HYPOTHESISED: reasoned from public small-business support and SARS guidance and common consulting practice, not from measured outcomes or pricing data; the worked example is illustrative.
 sources:
-  - https://www.gov.za/faq/finance-business/where-do-i-get-assistance-establish-small-business | https://www.gov.za/faq/finance-business/where-do-i-get-assistance-establish-small-business
-  - https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/ | https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/
+  - Where do I get assistance to establish a small business? - South African Government | https://www.gov.za/faq/finance-business/where-do-i-get-assistance-establish-small-business
+  - Small Businesses - Taxpayers - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/
+related:
+  - Why Inclusive Hiring Breaks Down at the Systems Stage | /moments/why-inclusive-hiring-breaks-down-at-the-systems-stage/
+  - The Contract Worker Without Access to the Systems They Need | /moments/the-contract-worker-without-access-to-the-systems-they-need/
+  - The New Employee Who Can't Find the Unwritten Rules | /moments/the-new-employee-who-cannot-find-the-unwritten-rules/
 summary: Good practice in systems and process design is often sold as a large project with a large fee. For an owner-manager who makes every decision personally, that can put sound advice out of reach, but it need not.
 layout: plain
 ---

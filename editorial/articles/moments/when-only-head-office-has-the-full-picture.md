@@ -15,8 +15,12 @@ human_dividend: Predictability: when each manager has a current, scoped view of 
 trade_off: Misconfigured access can expose personal information; tools and licences cost money; real-time visibility can feel exposing; visibility without authority adds pressure; access must be reviewed as roles change.
 epistemic_state: HYPOTHESISED: reasoned from POPIA's framework and vendor documentation on row-level reporting access, not from measured decision delays in South African multi-site businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security | https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security
-  - https://www.gov.za/documents/protection-personal-information-act | https://www.gov.za/documents/protection-personal-information-act
+  - Row-level security (RLS) with Power BI - Microsoft Fabric | https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security
+  - Protection of Personal Information Act 4 of 2013 - South African Government | https://www.gov.za/documents/protection-personal-information-act
+related:
+  - Why Access to Your Own Data Is a Form of Fairness | /moments/why-access-to-your-own-data-is-a-form-of-fairness/
+  - When Information Lives Only in One Person's Language | /moments/when-key-information-exists-only-in-one-persons-language/
+  - The Learner Who Can't Reach Training Outside the Office | /moments/the-learner-who-cant-reach-training-outside-the-office/
 summary: Branch managers held responsible for numbers they cannot see. How scoped, current reporting gives each site its own view without exposing everything.
 layout: plain
 ---

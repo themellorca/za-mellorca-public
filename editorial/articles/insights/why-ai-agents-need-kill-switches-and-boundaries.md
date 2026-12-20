@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI Agents
 sources:
-  - https://artificialintelligenceact.eu/article/14/ | https://artificialintelligenceact.eu/article/14/
-  - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
-  - https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker | https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker
+  - Article 14: Human Oversight - EU Artificial Intelligence Act | https://artificialintelligenceact.eu/article/14/
+  - LLM06:2025 Excessive Agency | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+  - Circuit Breaker Pattern - Azure Architecture Center | https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker
+related:
+  - When an AI Agent Is Overkill | /insights/when-an-ai-agent-is-overkill/
+  - How to Review AI Agent Performance Over Time | /insights/how-to-review-ai-agent-performance-over-time/
+  - What AI agents need before they can do useful work | /insights/what-ai-agents-need-before-they-can-do-useful-work/
 summary: An AI agent that can act in your systems needs a way to be stopped quickly and limits it cannot cross. How to design kill switches, action limits and safe fallbacks so a misbehaving agent is contained in minutes rather than discovered days later.
 layout: plain
 ---

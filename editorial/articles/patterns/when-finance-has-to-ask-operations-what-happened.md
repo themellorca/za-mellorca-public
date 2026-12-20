@@ -14,8 +14,12 @@ observable_condition: Each month finance sends lists of questions to site and op
 primary_identification: Missing operational context: costs and activity are recorded without project, reason, approval or evidence because capture is separate from the work and happens later in the office.
 commercial_value_dimensions: Project margin visibility, billing completeness, audit readiness, decision quality and staff capacity
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/projects-how-invoice-jobs | https://learn.microsoft.com/en-us/dynamics365/business-central/projects-how-invoice-jobs
-  - https://www.sars.gov.za/businesses-and-employers/record-keeping/ | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+  - Create a project sales invoice to invoice a project - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/projects-how-invoice-jobs
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+related:
+  - When finance teams become data clean-up teams | /patterns/when-finance-teams-become-data-clean-up-teams/
+  - The Operational Causes of Slow Cash Conversion | /patterns/the-operational-causes-of-slow-cash-conversion/
+  - When the Bank Knows a Payment Landed but Operations Does Not | /patterns/when-the-bank-knows-a-payment-landed-but-operations-does-not/
 summary: Finance teams often spend each month sending questions to site and operations staff about costs, usage and variations. Here is why the context goes missing and how to capture it when the work is done.
 layout: plain
 ---

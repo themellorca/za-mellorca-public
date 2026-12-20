@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: Automation
 sources:
-  - https://sre.google/sre-book/simplicity/ | https://sre.google/sre-book/simplicity/
-  - https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/ | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/
-  - https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
+  - Google SRE - Operational Simplicity: Stability and Agility | https://sre.google/sre-book/simplicity/
+  - Power Automate coding guidelines for cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/
+  - Employ robust error handling - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
+related:
+  - What business automation should actually solve | /insights/what-business-automation-should-actually-solve/
+  - How to Version and Change Live Automations Safely | /insights/how-to-version-and-change-live-automations-safely/
+  - How to Escalate Automation Exceptions to Humans | /insights/how-to-escalate-automation-exceptions-to-humans/
 summary: The most impressive automation is often the hardest to keep running. Why plain, predictable designs outlast clever ones, and the design habits that make automations easy for the next person to change.
 layout: plain
 ---

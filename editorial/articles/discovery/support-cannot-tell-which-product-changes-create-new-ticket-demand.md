@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support lead, with the product or systems owner
 budget_owner: COO or customer experience director
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408827996058-Using-the-Zendesk-Support-for-Jira-integration | https://support.zendesk.com/hc/en-us/articles/4408827996058-Using-the-Zendesk-Support-for-Jira-integration
-  - https://dora.dev/guides/dora-metrics/ | https://dora.dev/guides/dora-metrics/
+  - Using the Zendesk Support for Jira integration | https://support.zendesk.com/hc/en-us/articles/4408827996058-Using-the-Zendesk-Support-for-Jira-integration
+  - DORA - DORA’s software delivery performance metrics | https://dora.dev/guides/dora-metrics/
+related:
+  - Support managers cannot tell a demand spike from a growing backlog | /discovery/support-managers-cannot-tell-a-demand-spike-from-a-growing-backlog/
+  - Customer sentiment is detected but never changes how tickets are routed | /discovery/customer-sentiment-is-detected-but-never-changes-routing/
+  - Support agents cannot see recent orders, billing or service changes | /discovery/support-agents-cannot-see-recent-orders-billing-or-service-changes/
 summary: Support sees the effect of a release before anyone else but cannot prove the cause. How to link tickets to changes so spikes are caught in days, not weeks.
 layout: plain
 ---

@@ -15,9 +15,13 @@ human_dividend: Autonomy and time: when information is reachable away from the d
 trade_off: Some roles need fixed times and others may cover them more; remote access raises security questions; managers lose direct oversight; flexibility can blur into constant availability; some caregivers need support beyond flexibility.
 epistemic_state: HYPOTHESISED: reasoned from the BCEA framework, WHO psychosocial risk guidance and Acas flexible working guidance, not from measured retention of caregivers in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
-  - https://www.acas.org.uk/flexible-working | https://www.acas.org.uk/flexible-working
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+  - Flexible working - Acas | https://www.acas.org.uk/flexible-working
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - Why Shift Workers Can't Reach Office-Hours Services | /moments/why-shift-workers-cant-reach-office-hours-services/
+  - When the Help Desk Only Helps the Confident | /moments/when-the-help-desk-only-helps-the-confident/
+  - When Information Lives Only in One Person's Language | /moments/when-key-information-exists-only-in-one-persons-language/
 summary: Fixed hours, paper approvals and office-only information push caregivers out. How reachable systems and clear limits help them keep working.
 layout: plain
 ---

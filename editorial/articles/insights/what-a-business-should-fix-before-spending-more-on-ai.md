@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI and Automation
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+  - AI strategy - Guidance to set your organization's AI strategy - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+related:
+  - Why AI Cannot Fix an Undefined Process | /insights/why-ai-cannot-fix-an-undefined-process/
+  - Why giving AI access to more systems is not automatically better | /insights/why-giving-ai-access-to-more-systems-is-not-automatically-better/
+  - How to Monitor AI Usage Costs Before They Surprise You | /insights/how-to-monitor-ai-usage-costs-before-they-surprise-you/
 summary: When AI results disappoint, the usual instinct is a better tool or a bigger licence. Often the problem is underneath: unclear processes, poor data, disconnected systems and missing ownership. What to fix first, and how to tell which fix matters most.
 layout: plain
 ---

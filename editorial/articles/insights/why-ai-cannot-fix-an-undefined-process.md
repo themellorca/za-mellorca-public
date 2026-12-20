@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI and Automation
 sources:
-  - https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html | https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html
-  - https://www.gov.uk/service-manual/design/map-a-users-whole-problem | https://www.gov.uk/service-manual/design/map-a-users-whole-problem
-  - https://www.lean.org/lexicon-terms/standardized-work/ | https://www.lean.org/lexicon-terms/standardized-work/
+  - Artificial Intelligence Playbook for the UK Government (HTML) | https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html
+  - Map and understand a user's whole problem | https://www.gov.uk/service-manual/design/map-a-users-whole-problem
+  - Standardized Work - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/standardized-work/
+related:
+  - What a Business Should Fix Before Spending More on AI | /insights/what-a-business-should-fix-before-spending-more-on-ai/
+  - How to design alerts for automation failures | /insights/how-to-design-alerts-for-automation-failures/
+  - How to Decide Between Rules-Based Automation and AI | /insights/how-to-decide-between-rules-based-automation-and-ai/
 summary: When nobody has agreed the outcome, inputs, rules or owner of a process, an AI tool fills the gaps with guesses. What an undefined process looks like, why AI hides the problem, and the minimum definition to agree first.
 layout: plain
 ---

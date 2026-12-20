@@ -15,9 +15,13 @@ human_dividend: Time: when staff sign in once and can reset their own password, 
 trade_off: SSO concentrates risk on one account; not all apps support it and some charge extra; an identity provider outage affects many systems; self-service reset needs upfront registration; passwordless methods need devices.
 epistemic_state: HYPOTHESISED: reasoned from vendor SSO and password reset documentation and W3C accessible authentication guidance, not from measured lockout rates in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/what-is-single-sign-on | https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/what-is-single-sign-on
-  - https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html | https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html
-  - https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks | https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks
+  - What is single sign-on in Microsoft Entra ID? - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/what-is-single-sign-on
+  - Understanding Success Criterion 3.3.8: Accessible Authentication (Minimum) - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html
+  - Self-service password reset deep dive - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks
+related:
+  - When Information Lives Only in One Person's Language | /moments/when-key-information-exists-only-in-one-persons-language/
+  - The Learner Who Can't Reach Training Outside the Office | /moments/the-learner-who-cant-reach-training-outside-the-office/
+  - When Disability Accommodations Depend on Manual Workarounds | /moments/when-disability-accommodations-depend-on-manual-workarounds/
 summary: Every extra login is another memory test that some staff fail. How one well-supported sign-in, with self-service reset, widens who can do the job.
 layout: plain
 ---

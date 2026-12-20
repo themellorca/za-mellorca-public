@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support lead, with regional team leads
 budget_owner: COO or customer experience director
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4828787357210 | https://support.zendesk.com/hc/en-us/articles/4828787357210
-  - https://trailhead.salesforce.com/content/learn/modules/service_lex/service_lex_case_manage | https://trailhead.salesforce.com/content/learn/modules/service_lex/service_lex_case_manage
+  - Managing your omnichannel routing configuration | https://support.zendesk.com/hc/en-us/articles/4828787357210
+  - Automate Case Management for Faster Service Outcomes | https://trailhead.salesforce.com/content/learn/modules/service_lex/service_lex_case_manage
+related:
+  - When one customer problem becomes three support cases across email, chat and phone | /discovery/email-chat-and-phone-contacts-that-become-duplicate-support-cases/
+  - Customer sentiment is detected but never changes how tickets are routed | /discovery/customer-sentiment-is-detected-but-never-changes-routing/
+  - Help articles cannot fix account problems when they cannot see the account | /discovery/help-articles-cannot-fix-account-problems-without-live-account-data/
 summary: Site region, account region or skill: when each team applies a different rule, cases move without being worked. How to write one ownership rule the help desk can apply.
 layout: plain
 ---

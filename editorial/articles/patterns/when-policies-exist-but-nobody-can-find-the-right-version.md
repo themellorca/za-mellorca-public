@@ -14,8 +14,12 @@ observable_condition: Approved workplace policies circulate in several versions 
 primary_identification: Uncontrolled policy distribution: policies are sent as copies rather than published from one owned, versioned location, so every revision leaves outdated versions in use.
 commercial_value_dimensions: Employment risk, cost leakage, HR capacity, consistency and management time
 sources:
-  - https://support.microsoft.com/en-us/office/require-approval-of-items-in-a-list-or-library-cd0761c4-8c3f-4ea2-9435-13c28aa23d08 | https://support.microsoft.com/en-us/office/require-approval-of-items-in-a-list-or-library-cd0761c4-8c3f-4ea2-9435-13c28aa23d08
-  - https://learn.microsoft.com/en-us/sharepoint/document-library-version-history-limits | https://learn.microsoft.com/en-us/sharepoint/document-library-version-history-limits
+  - Require approval of items in a list or library - Microsoft Support | https://support.microsoft.com/en-us/office/require-approval-of-items-in-a-list-or-library-cd0761c4-8c3f-4ea2-9435-13c28aa23d08
+  - Version history limits for document library and OneDrive overview - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/document-library-version-history-limits
+related:
+  - When People Processes Depend on One Person's HR Knowledge | /patterns/when-people-processes-depend-on-one-persons-hr-knowledge/
+  - Why HR Data Is Different in Payroll, IT and Operations | /patterns/why-hr-data-differs-between-payroll-it-and-operations/
+  - Why Internal Service Can Be as Frictional as Customer Service | /patterns/why-internal-service-can-be-as-frictional-as-customer-service/
 summary: The leave, travel or disciplinary policy was approved, but staff quote an old copy from a WhatsApp group. Why policy versions drift, and how to keep one current copy people trust.
 layout: plain
 ---

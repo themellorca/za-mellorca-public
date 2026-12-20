@@ -10,8 +10,12 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI and Automation
 sources:
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
+  - AI strategy - Guidance to set your organization's AI strategy - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+related:
+  - How to Give AI the Context It Needs Without Giving It Everything | /insights/how-to-give-ai-the-context-it-needs-without-giving-it-everything/
+  - How to Decide Between Rules-Based Automation and AI | /insights/how-to-decide-between-rules-based-automation-and-ai/
+  - How to Avoid Automating Bad Decisions With AI | /insights/how-to-avoid-automating-bad-decisions-with-ai/
 summary: AI workflows are often designed around what the technology can do rather than what the business needs. How to start from the outcome, define measures that matter to customers and the business, and build only the AI steps that move them.
 layout: plain
 ---

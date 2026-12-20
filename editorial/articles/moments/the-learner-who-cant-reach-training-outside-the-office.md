@@ -15,9 +15,13 @@ human_dividend: Optionality: when courses work on a phone, survive weak signal a
 trade_off: Content may need rebuilding in lighter formats; personal-device access raises security and privacy questions; data costs money; some skills need hands-on training; learning anywhere can creep into personal time.
 epistemic_state: HYPOTHESISED: reasoned from the Skills Development Act framework, Statistics South Africa household connectivity figures and W3C accessibility guidance, not from measured training completion rates in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/skills-development-act | https://www.gov.za/documents/skills-development-act
-  - https://www.gov.za/news/media-statements/statssa-releases-general-household-survey-2024-27-may-2025 | https://www.gov.za/news/media-statements/statssa-releases-general-household-survey-2024-27-may-2025
-  - https://www.w3.org/WAI/fundamentals/accessibility-intro/ | https://www.w3.org/WAI/fundamentals/accessibility-intro/
+  - Skills Development Act 97 of 1998 - South African Government | https://www.gov.za/documents/skills-development-act
+  - StatsSA releases General Household Survey 2024 - South African Government | https://www.gov.za/news/media-statements/statssa-releases-general-household-survey-2024-27-may-2025
+  - Introduction to Web Accessibility | https://www.w3.org/WAI/fundamentals/accessibility-intro/
+related:
+  - Why Shift Workers Can't Reach Office-Hours Services | /moments/why-shift-workers-cant-reach-office-hours-services/
+  - When the Help Desk Only Helps the Confident | /moments/when-the-help-desk-only-helps-the-confident/
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
 summary: When courses only open on an office computer, field and shift staff fall behind. How phone-friendly, offline-ready training widens who gets to learn.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI and Automation
 sources:
-  - https://popia.co.za/section-71-automated-decision-making/ | https://popia.co.za/section-71-automated-decision-making/
-  - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
-  - https://artificialintelligenceact.eu/article/14/ | https://artificialintelligenceact.eu/article/14/
+  - Section 71 Automated decision making - POPIA | https://popia.co.za/section-71-automated-decision-making/
+  - LLM06:2025 Excessive Agency | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+  - Article 14: Human Oversight - EU Artificial Intelligence Act | https://artificialintelligenceact.eu/article/14/
+related:
+  - How to Move an AI Workflow From Experiment to Production | /insights/how-to-move-an-ai-workflow-from-experiment-to-production-a-readiness-checklist/
+  - How to Design AI Workflows Around Business Outcomes | /insights/how-to-design-ai-workflows-around-business-outcomes/
+  - Why giving AI access to more systems is not automatically better | /insights/why-giving-ai-access-to-more-systems-is-not-automatically-better/
 summary: AI can make a poor decision faster, more often and with more confidence than a person ever could. How to check that a decision deserves to be automated, keep people meaningfully involved and stop errors from compounding.
 layout: plain
 ---

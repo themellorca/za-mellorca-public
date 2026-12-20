@@ -10,8 +10,12 @@ published_date: 2026-12-20
 updated_date: 2026-12-20
 eyebrow: AI in Business Operations
 sources:
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
-  - https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning | https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
+  - AI strategy - Guidance to set your organization's AI strategy - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+  - MLOps: Continuous delivery and automation pipelines in machine learning - Cloud Architecture Center - Google Cloud Documentation | https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
+related:
+  - What AI Changes About the Digital Operating Model | /insights/what-ai-changes-about-the-digital-operating-model/
+  - How to Design Better Human-in-the-Loop Work | /insights/how-to-design-better-human-in-the-loop-work/
+  - What Existing Systems Need to Change Before AI Can Scale | /insights/what-existing-systems-need-to-change-before-ai-can-scale/
 summary: AI projects often have a sponsor and a builder but nobody who owns the result once it is live. Why every AI system in daily operations needs an operational owner, what that role does, and how to set it up in a smaller business.
 layout: plain
 ---

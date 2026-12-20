@@ -14,8 +14,12 @@ observable_condition: Managers and staff route every leave, contract, pay-rule a
 primary_identification: Key-person dependency in people operations: HR rules, timelines and procedures were never captured as defined processes with steps, owners and shared records.
 commercial_value_dimensions: Resilience, employment compliance risk, management capacity and consistent employee experience
 sources:
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - Why HR Data Is Different in Payroll, IT and Operations | /patterns/why-hr-data-differs-between-payroll-it-and-operations/
+  - Why does hiring someone create so much internal admin? | /patterns/why-does-hiring-someone-create-so-much-internal-admin/
+  - When a new employee's first months run on emails and memory | /patterns/when-a-new-employees-first-months-run-on-emails-and-memory/
 summary: Overtime rules, contract renewals and disciplinary steps often live in one HR person's memory. Here is why that is a resilience and compliance risk, and how to capture it.
 layout: plain
 ---

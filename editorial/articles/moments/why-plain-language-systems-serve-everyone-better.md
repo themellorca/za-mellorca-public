@@ -15,8 +15,12 @@ human_dividend: Predictability: messages that say what happened and what to do n
 trade_off: Rewriting takes effort and some systems cannot be edited; legal terms sometimes must stay; careless simplifying loses nuance; plain English alone does not serve people who read best in another language.
 epistemic_state: HYPOTHESISED: reasoned from UK and US government plain-language guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/ | https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/
-  - https://digital.gov/guides/plain-language/principles | https://digital.gov/guides/plain-language/principles
+  - Use clear language | https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/
+  - Principles of plain language | https://digital.gov/guides/plain-language/principles
+related:
+  - When the Help Desk Only Helps the Confident | /moments/when-the-help-desk-only-helps-the-confident/
+  - The Caregiver Who Needs Work to Fit Around Life | /moments/the-caregiver-who-needs-work-to-fit-around-life/
+  - The Part-Time Worker Who Misses Every Update | /moments/the-part-time-worker-who-misses-every-update/
 summary: Error messages, invoice lines and status labels written for insiders turn into support calls and suspicion. Government guidance suggests clear wording helps experts as much as newcomers. Where to start rewriting.
 layout: plain
 ---

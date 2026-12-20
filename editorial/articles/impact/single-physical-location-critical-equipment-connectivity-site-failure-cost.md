@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: Critical servers, network equipment, backups and internet connectivity are all concentrated at one physical location, so a single site event stops the business
 primary_cost_mechanism: Extended downtime after fire, flood, theft or power failure, loss of on-site backups along with primary systems, emergency replacement of equipment at premium prices, lost revenue and customer attrition during prolonged recovery
 sources:
-  - https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/business-continuity-plan-bcp.html | https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/business-continuity-plan-bcp.html
-  - https://www.ready.gov/it-disaster-recovery-plan | https://www.ready.gov/it-disaster-recovery-plan
+  - Business Continuity Plan (BCP) - Disaster Recovery of Workloads on AWS: Recovery in the Cloud | https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/business-continuity-plan-bcp.html
+  - IT Disaster Recovery Plan | https://www.ready.gov/it-disaster-recovery-plan
+related:
+  - One backup method, no fallback: The financial cost of a single point of recovery | /impact/single-backup-method-no-recovery-fallback-cost/
+  - A Recovery Plan That Depends on One Person Is Not a Plan | /impact/recovery-plan-depends-on-one-employee-unavailable-person-financial-risk/
+  - Rebuilding from memory: The cost of undocumented system configuration | /impact/undocumented-critical-system-configuration-rebuilding-from-memory-cost/
 summary: Servers, network equipment, backups and the only internet line often sit in the same building. A fire, flood, theft or extended power failure at that one site can stop the whole business at once.
 layout: plain
 ---

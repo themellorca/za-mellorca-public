@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support lead, with a named knowledge owner
 budget_owner: Operations director or customer experience director
 sources:
-  - https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide | https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide
-  - https://support.zendesk.com/hc/en-us/articles/4408835161114-Creating-and-requesting-articles-in-Knowledge | https://support.zendesk.com/hc/en-us/articles/4408835161114-Creating-and-requesting-articles-in-Knowledge
+  - KCS v6 Practices Guide | https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide
+  - Creating and requesting articles while working on tickets | https://support.zendesk.com/hc/en-us/articles/4408835161114-Creating-and-requesting-articles-in-Knowledge
+related:
+  - Customer updates are written by hand for every open case | /discovery/customer-case-updates-written-by-hand-for-every-open-case/
+  - Support managers cannot tell a demand spike from a growing backlog | /discovery/support-managers-cannot-tell-a-demand-spike-from-a-growing-backlog/
+  - Support agents cannot see recent orders, billing or service changes | /discovery/support-agents-cannot-see-recent-orders-billing-or-service-changes/
 summary: The fixes your best agents rely on often sit in private notebooks. Why that happens, what it costs as the team grows, and how to capture knowledge inside the case instead.
 layout: plain
 ---

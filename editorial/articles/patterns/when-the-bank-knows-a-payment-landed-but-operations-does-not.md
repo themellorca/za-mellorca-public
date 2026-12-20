@@ -14,8 +14,12 @@ observable_condition: Dispatch, sales and credit control repeatedly ask accounts
 primary_identification: Payment status latency: bank transactions are matched to customer accounts late and by hand, so payment status is not visible where operational decisions are made.
 commercial_value_dimensions: Cash flow, credit risk, staff capacity and customer experience
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - Reconcile payments using automatic application - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+related:
+  - The Cost of Manual Reconciliation Across Platforms | /patterns/the-cost-of-manual-reconciliation-across-platforms/
+  - When Finance Has to Ask Operations What Happened | /patterns/when-finance-has-to-ask-operations-what-happened/
+  - Signs Your Financial Process Depends Too Much on Handoffs | /patterns/signs-your-financial-process-depends-too-much-on-handoffs/
 summary: Dispatch, sales and credit control keep phoning accounts to ask whether a customer has paid. Here is why payment status gets stuck at the bank and how to make it visible where decisions are made.
 layout: plain
 ---

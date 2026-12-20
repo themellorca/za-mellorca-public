@@ -14,8 +14,12 @@ observable_condition: Supplier invoices, credit applications, refunds and journa
 primary_identification: Handoff-dependent financial processing: the route financial documents travel is undesigned, relies on people forwarding items, and leaves no shared queue or recorded approval.
 commercial_value_dimensions: Cash conversion, supplier terms, finance capacity, approval evidence and audit readiness
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows
-  - https://www.sars.gov.za/businesses-and-employers/record-keeping/ | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+  - Approve or reject documents in workflows - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+related:
+  - Why Revenue Leakage Hides Inside Billing Exceptions | /patterns/why-revenue-leakage-hides-inside-billing-exceptions/
+  - Why does sending an invoice require so much work? | /patterns/why-sending-an-invoice-requires-so-much-work/
+  - When Pricing Rules Live in People's Heads | /patterns/when-pricing-rules-live-in-peoples-heads/
 summary: When invoices, credit applications and refunds pass through many people, the waiting outweighs the work. Here are the signs, the cause and how to redesign the route.
 layout: plain
 ---

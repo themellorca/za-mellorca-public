@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support manager
 budget_owner: Operations director or customer experience director
 sources:
-  - https://confluence.atlassian.com/servicemanagementserver111/setting-up-service-project-reports-1652922590.html | https://confluence.atlassian.com/servicemanagementserver111/setting-up-service-project-reports-1652922590.html
-  - https://support.zendesk.com/hc/en-us/articles/6712096584090-Understanding-omnichannel-routing-queues | https://support.zendesk.com/hc/en-us/articles/6712096584090-Understanding-omnichannel-routing-queues
+  - Setting up service project reports - Jira Service Management Data Center 11.1 - Atlassian Documentation | https://confluence.atlassian.com/servicemanagementserver111/setting-up-service-project-reports-1652922590.html
+  - Understanding how omnichannel routing uses queues to route work to agents | https://support.zendesk.com/hc/en-us/articles/6712096584090-Understanding-omnichannel-routing-queues
+related:
+  - Support cannot tell which product changes are creating new tickets | /discovery/support-cannot-tell-which-product-changes-create-new-ticket-demand/
+  - Customer updates are written by hand for every open case | /discovery/customer-case-updates-written-by-hand-for-every-open-case/
+  - Support agents keep troubleshooting notes outside the knowledge base | /discovery/support-agents-keep-troubleshooting-notes-outside-the-knowledge-base/
 summary: A rising open-case count can mean a passing surge or a backlog that keeps compounding. How to separate the two before deciding on overtime, hiring or upstream fixes.
 layout: plain
 ---

@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: Printers, cameras and smart devices are connected to the business network by suppliers or staff without anyone checking passwords, updates, remote access or stored data
 primary_cost_mechanism: Incident recovery and downtime when an unmanaged device is compromised, exposure of personal information held on devices, slower diagnosis and support time, and call-out fees from supplier dependency
 sources:
-  - https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home | https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home
-  - https://www.ncsc.gov.uk/guidance/network-security-fundamentals | https://www.ncsc.gov.uk/guidance/network-security-fundamentals
-  - https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
+  - Smart devices: using them safely in your home | https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home
+  - Network security fundamentals | https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+  - Securing Network Infrastructure Devices - CISA | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
+related:
+  - Unapproved Apps on Work Devices: The Security and Support Cost of Free Software | /impact/employees-installing-unapproved-applications-work-devices-uncontrolled-software-security-support-cost/
+  - Passwords in Spreadsheets and Chats: The Business Risk of Insecure Storage | /impact/business-passwords-stored-documents-spreadsheets-chat-credential-risk/
+  - Suppliers With Broad System Access: The Cost When One of Them Is Breached | /impact/third-party-suppliers-broad-access-business-systems-supplier-security-exposure-cost/
 summary: Printers, security cameras, attendance clocks and smart gadgets are often plugged in by suppliers and never checked again. Default logins, missing updates and stored data make them an easy route into business systems.
 layout: plain
 ---

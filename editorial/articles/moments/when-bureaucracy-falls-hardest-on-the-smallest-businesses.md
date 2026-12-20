@@ -15,9 +15,13 @@ human_dividend: Time: when compliance documents live in one place and deadlines 
 trade_off: Getting organised takes upfront time; software and help cost money; online channels need connectivity and confidence; some burden remains until reform; stored documents must be secured.
 epistemic_state: HYPOTHESISED: reasoned from parliamentary and Presidency statements on red tape and SARS's description of eFiling, not from measured administrative hours in South African small businesses; the worked example is illustrative.
 sources:
-  - https://www.parliament.gov.za/press-releases/media-statement-small-business-development-committee-welcomes-progress-red-tape-reduction-framework | https://www.parliament.gov.za/press-releases/media-statement-small-business-development-committee-welcomes-progress-red-tape-reduction-framework
-  - https://www.sanews.gov.za/node/80804 | https://www.sanews.gov.za/node/80804
-  - https://www.sars.gov.za/about/sars-tax-and-customs-system/efiling-features/ | https://www.sars.gov.za/about/sars-tax-and-customs-system/efiling-features/
+  - Media Statement: Small Business Development Committee Welcomes Progress on Red Tape Reduction Framework - Parliament of South Africa | https://www.parliament.gov.za/press-releases/media-statement-small-business-development-committee-welcomes-progress-red-tape-reduction-framework
+  - President drives red tape cuts and local business support to unlock township economies | https://www.sanews.gov.za/node/80804
+  - eFiling features - South African Revenue Service | https://www.sars.gov.za/about/sars-tax-and-customs-system/efiling-features/
+related:
+  - The Customer Who Gives Up Because the Process Assumes Too Much | /moments/the-customer-who-gives-up-because-the-process-assumes-too-much/
+  - The Part-Time Worker Who Misses Every Update | /moments/the-part-time-worker-who-misses-every-update/
+  - When Only Head Office Has the Full Picture | /moments/when-only-head-office-has-the-full-picture/
 summary: Paperwork takes similar effort at any size, so small firms pay most. How organising records once and automating routine filing gives owners time back.
 layout: plain
 ---

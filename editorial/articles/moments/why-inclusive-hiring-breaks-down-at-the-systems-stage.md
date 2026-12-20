@@ -15,9 +15,13 @@ human_dividend: Optionality: when systems work for different people, a business 
 trade_off: Reviewing systems takes time; some vendors are slow to fix accessibility; security controls must stay strong; small teams may need outside help to test.
 epistemic_state: HYPOTHESISED: reasoned from W3C accessibility guidance on authentication and cognitive accessibility, not from measured retention or hiring outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html | https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html
-  - https://www.w3.org/TR/coga-usable/ | https://www.w3.org/TR/coga-usable/
-  - https://www.w3.org/WAI/fundamentals/accessibility-intro/ | https://www.w3.org/WAI/fundamentals/accessibility-intro/
+  - Understanding Success Criterion 3.3.8: Accessible Authentication (Minimum) - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html
+  - Making Content Usable for People with Cognitive and Learning Disabilities | https://www.w3.org/TR/coga-usable/
+  - Introduction to Web Accessibility | https://www.w3.org/WAI/fundamentals/accessibility-intro/
+related:
+  - The Owner-Manager Who Can't Afford the Consultant Version | /moments/the-owner-manager-who-cant-afford-the-consultant-version/
+  - Why Single Sign-On Can Be an Inclusion Measure | /moments/why-single-sign-on-can-be-an-inclusion-measure/
+  - Why Older Customers Get Stuck at the Login Screen | /moments/why-older-customers-get-stuck-at-the-login-screen/
 summary: A business can recruit with good intentions and still exclude people at the login screen. Inclusion often fails after the offer letter, in the portals, timesheets and leave forms nobody thought to test.
 layout: plain
 ---

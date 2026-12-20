@@ -13,9 +13,13 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations or revenue operations lead, with sales managers owning day-to-day follow-up
 budget_owner: Chief revenue officer, sales director or chief operating officer
 sources:
-  - https://knowledge.hubspot.com/tasks/use-task-queues | https://knowledge.hubspot.com/tasks/use-task-queues
-  - https://learn.microsoft.com/en-us/dynamics365/sales/sales-accelerator-intro | https://learn.microsoft.com/en-us/dynamics365/sales/sales-accelerator-intro
-  - https://learn.microsoft.com/en-us/dynamics365/sales/work-predictive-opportunity-scoring | https://learn.microsoft.com/en-us/dynamics365/sales/work-predictive-opportunity-scoring
+  - Use task queues | https://knowledge.hubspot.com/tasks/use-task-queues
+  - Understand what is sales accelerator | https://learn.microsoft.com/en-us/dynamics365/sales/sales-accelerator-intro
+  - Prioritize Opportunities with Predictive Opportunity Scoring | https://learn.microsoft.com/en-us/dynamics365/sales/work-predictive-opportunity-scoring
+related:
+  - Account managers cannot see how their customers actually use the product | /discovery/product-usage-signals-never-reach-account-teams/
+  - Sales activity metrics that reward volume instead of deal progress | /discovery/sales-activity-metrics-that-reward-volume-instead-of-deal-progress/
+  - CRM automations that create follow-up tasks nobody owns | /discovery/crm-automations-create-follow-up-tasks-nobody-owns/
 summary: The CRM lists sixty tasks sorted by due date, and the call that protects the biggest deal sits halfway down. How to give tasks a priority the sales team can trust.
 layout: plain
 ---

@@ -13,9 +13,13 @@ commercial_domain: Digital Infrastructure
 primary_pain: Changes to routers, firewalls, switches and Wi-Fi are made without checking which business systems depend on them, without a rollback plan and often during working hours
 primary_cost_mechanism: Self-inflicted outages of payments, phones, remote access and cloud systems, idle staff and lost sales during the outage, emergency support time to diagnose and reverse changes, and security gaps when rushed fixes open more than needed
 sources:
-  - https://csrc.nist.gov/pubs/sp/800/128/upd1/final | https://csrc.nist.gov/pubs/sp/800/128/upd1/final
-  - https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
-  - https://learn.microsoft.com/en-us/microsoftteams/prepare-network | https://learn.microsoft.com/en-us/microsoftteams/prepare-network
+  - SP 800-128, Guide for Security-Focused Configuration Management of Information Systems - CSRC | https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+  - Securing Network Infrastructure Devices - CISA | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
+  - Prepare your organization's network for Teams - Microsoft Teams | https://learn.microsoft.com/en-us/microsoftteams/prepare-network
+related:
+  - Shared passwords at work: The cost of losing accountability and control | /impact/shared-passwords-lost-accountability-breach-exposure/
+  - No map of the network: The support and downtime cost of guesswork | /impact/no-documented-network-map-equipment-connections-support-downtime-cost/
+  - Subscriptions that outlive the employee: The cost of orphaned software | /impact/orphaned-software-subscriptions-after-employee-leaves-cost/
 summary: A firewall rule is tightened, a router is replaced or a setting is changed during working hours. Without checking what depends on it, card machines, phones or remote access stop working and the business pays for an outage it caused itself.
 layout: plain
 ---

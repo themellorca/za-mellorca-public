@@ -15,9 +15,13 @@ human_dividend: Presence: remote participants who can hear, see and be heard tak
 trade_off: More preparation and chairing skill; room equipment costs; captions and transcripts raise recording and storage questions; less spontaneity; some discussions suit fully in-person or fully online formats better.
 epistemic_state: HYPOTHESISED: reasoned from vendor meeting-design documentation and HSE workplace guidance, not from measured participation in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/microsoftteams/rooms/manage-front-row | https://learn.microsoft.com/en-us/microsoftteams/rooms/manage-front-row
-  - https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260 | https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260
-  - https://www.hse.gov.uk/stress/standards/relationships.htm | https://www.hse.gov.uk/stress/standards/relationships.htm
+  - Front Row layout in Teams Rooms - Microsoft Teams | https://learn.microsoft.com/en-us/microsoftteams/rooms/manage-front-row
+  - Use live captions in Microsoft Teams meetings - Microsoft Support | https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260
+  - Management Standards - Relationships - HSE | https://www.hse.gov.uk/stress/standards/relationships.htm
+related:
+  - The Part-Time Worker Who Misses Every Update | /moments/the-part-time-worker-who-misses-every-update/
+  - Why Inclusive Hiring Breaks Down at the Systems Stage | /moments/why-inclusive-hiring-breaks-down-at-the-systems-stage/
+  - Why Older Customers Get Stuck at the Login Screen | /moments/why-older-customers-get-stuck-at-the-login-screen/
 summary: Hybrid meetings often let the boardroom set the pace while colleagues on screen struggle to hear, see and speak. Habits, simple room set-up and a few tool features can give everyone an equal seat.
 layout: plain
 ---

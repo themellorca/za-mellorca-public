@@ -15,8 +15,12 @@ human_dividend: Time: a process that explains itself, asks only for what is need
 trade_off: Some information is legally required; extra explanation can clutter; human help needs staffing; some abandonment is unrelated to design.
 epistemic_state: HYPOTHESISED: reasoned from W3C accessibility guidance on forms and cognitive load, not from measured abandonment in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.w3.org/TR/coga-usable/ | https://www.w3.org/TR/coga-usable/
-  - https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html | https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html
+  - Making Content Usable for People with Cognitive and Learning Disabilities | https://www.w3.org/TR/coga-usable/
+  - Understanding Success Criterion 3.3.2: Labels or Instructions - WAI - W3C | https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html
+related:
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
+  - The Supplier Who Can't Get Paid Because Onboarding Is Too Complex | /moments/the-supplier-who-cant-get-paid-because-onboarding-is-too-complex/
+  - When Bureaucracy Falls Hardest on the Smallest Businesses | /moments/when-bureaucracy-falls-hardest-on-the-smallest-businesses/
 summary: Unexplained jargon, documents demanded at the first step and no visible way to ask for help: forms built on what the business knows lose willing customers. Most of the fix is editorial, not technical.
 layout: plain
 ---

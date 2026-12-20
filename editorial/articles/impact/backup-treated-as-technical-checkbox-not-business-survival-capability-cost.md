@@ -13,9 +13,13 @@ commercial_domain: Business Continuity
 primary_pain: Backup is treated as a technical task that is set up once and assumed to work, rather than a business capability designed around what must be restored, how quickly and in what state
 primary_cost_mechanism: Operations that cannot be restored in time after an incident, permanent loss of data that was never included, extended downtime and lost revenue, emergency recovery costs, and in severe cases business failure
 sources:
-  - https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security/backing-up-your-data | https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security/backing-up-your-data
-  - https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world | https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
-  - https://www.ready.gov/it-disaster-recovery-plan | https://www.ready.gov/it-disaster-recovery-plan
+  - Backing up your data | https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security/backing-up-your-data
+  - Offline backups in an online world | https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
+  - IT Disaster Recovery Plan | https://www.ready.gov/it-disaster-recovery-plan
+related:
+  - Backups nobody has tested: The cost when recovery fails | /impact/backups-never-tested-restore-financial-cost/
+  - One building, one point of failure: The cost of a single-site setup | /impact/single-physical-location-critical-equipment-connectivity-site-failure-cost/
+  - Insurance pays later, downtime costs now: Why cover is not a recovery plan | /impact/insurance-not-substitute-for-tested-recovery-capability-downtime-cost/
 summary: Backups are often bought, configured once and reported as done. When they are not designed around what the business needs to keep operating, a serious incident reveals that data exists but operations cannot be restored.
 layout: plain
 ---

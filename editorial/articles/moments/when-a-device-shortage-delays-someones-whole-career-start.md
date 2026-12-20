@@ -15,9 +15,13 @@ human_dividend: Time and optionality: a device ready on day one lets early-caree
 trade_off: Spare machines tie up money; management tools need licences and expertise; early purchases risk withdrawn offers; BYOD shifts cost and security risk onto staff; technical readiness does not replace a human welcome.
 epistemic_state: HYPOTHESISED: reasoned from vendor device-management documentation and NCSC guidance, not from measured onboarding times in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/autopilot/overview | https://learn.microsoft.com/en-us/autopilot/overview
-  - https://learn.microsoft.com/en-us/autopilot/windows-autopilot-reset | https://learn.microsoft.com/en-us/autopilot/windows-autopilot-reset
-  - https://www.ncsc.gov.uk/collection/device-security-guidance/bring-your-own-device | https://www.ncsc.gov.uk/collection/device-security-guidance/bring-your-own-device
+  - Overview of Windows Autopilot | https://learn.microsoft.com/en-us/autopilot/overview
+  - Windows Autopilot Reset | https://learn.microsoft.com/en-us/autopilot/windows-autopilot-reset
+  - Bring your own device (BYOD) | https://www.ncsc.gov.uk/collection/device-security-guidance/bring-your-own-device
+related:
+  - The Contract Worker Without Access to the Systems They Need | /moments/the-contract-worker-without-access-to-the-systems-they-need/
+  - When a Mobile-Only Customer Meets a Desktop-Only Process | /moments/when-a-mobile-only-customer-meets-a-desktop-only-process/
+  - The Part-Time Worker Who Misses Every Update | /moments/the-part-time-worker-who-misses-every-update/
 summary: A graduate or learnership candidate who waits two weeks for a working laptop loses learning time they cannot easily recover. Treating the device as part of the hiring decision changes the first month.
 layout: plain
 ---

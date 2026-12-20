@@ -13,9 +13,13 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support lead, with the owners of the order and billing systems
 budget_owner: COO or customer experience director
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4572971586586-Using-the-Make-API-call-step-in-an-AI-agent-for-messaging-Legacy | https://support.zendesk.com/hc/en-us/articles/4572971586586-Using-the-Make-API-call-step-in-an-AI-agent-for-messaging-Legacy
-  - https://support.zendesk.com/hc/en-us/articles/8357756844442-About-the-integration-builder-for-advanced-AI-agents | https://support.zendesk.com/hc/en-us/articles/8357756844442-About-the-integration-builder-for-advanced-AI-agents
-  - https://www.gov.za/documents/protection-personal-information-act | https://www.gov.za/documents/protection-personal-information-act
+  - Using the Make API call step in an AI agent for messaging (Legacy) | https://support.zendesk.com/hc/en-us/articles/4572971586586-Using-the-Make-API-call-step-in-an-AI-agent-for-messaging-Legacy
+  - About the integration builder for AI agents (Legacy) | https://support.zendesk.com/hc/en-us/articles/8357756844442-About-the-integration-builder-for-advanced-AI-agents
+  - Protection of Personal Information Act 4 of 2013 - South African Government | https://www.gov.za/documents/protection-personal-information-act
+related:
+  - Customer sentiment is detected but never changes how tickets are routed | /discovery/customer-sentiment-is-detected-but-never-changes-routing/
+  - When support cases bounce between regional teams and nobody owns them | /discovery/support-cases-bounce-between-regional-teams-with-no-clear-owner/
+  - When one customer problem becomes three support cases across email, chat and phone | /discovery/email-chat-and-phone-contacts-that-become-duplicate-support-cases/
 summary: Generic help content answers how things usually work, not what happened to this customer. How to connect self-service to order and billing data safely.
 layout: plain
 ---
