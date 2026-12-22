@@ -53,14 +53,16 @@ test('an enquiry is not acknowledged when every configured channel fails', async
   assert.equal(response.status, 502);
 });
 
-test('a sign-up is stored without emailing the owner unless NOTIFY_SIGNUPS is set', async () => {
+test('a sign-up is stored and passed to the mailer, with the owner alert only when NOTIFY_SIGNUPS is set', async () => {
   const DB = fakeDb(); const MAILER = fakeMailer();
   assert.equal((await subscribe({ request: signup(), env: { DB, MAILER } })).status, 200);
   assert.equal(DB.rows.length, 1);
   assert.equal(DB.rows[0].args[0], 'briefing-signup');
-  assert.equal(MAILER.calls.length, 0);
-  await subscribe({ request: signup(), env: { DB, MAILER, NOTIFY_SIGNUPS: '1' } });
   assert.equal(MAILER.calls.length, 1);
+  assert.equal(MAILER.calls[0].body.notifyOwner, false);
+  assert.match(MAILER.calls[0].body.unsubToken, /^[0-9a-f-]{36}$/);
+  await subscribe({ request: signup(), env: { DB, MAILER, NOTIFY_SIGNUPS: '1' } });
+  assert.equal(MAILER.calls[1].body.notifyOwner, true);
 });
 
 test('a sign-up with only a failing database is not acknowledged', async () => {

@@ -26,12 +26,13 @@ export async function onRequestPost({request,env}){
   try{input=await readInput(request);}catch{return respond(400,{message:'The sign-up could not be read.'});}
   if(!input||typeof input!=='object'||Array.isArray(input)) return respond(400,{message:'The sign-up could not be read.'});
   if(text(input.company_site,200)) return respond(200,{ok:true});
-  const payload={type:'briefing-signup',email:text(input.email,160),industry:text(input.industry,120),role:text(input.role,120),page:pagePath(input,request),source:'mellorca.com',receivedAt:new Date().toISOString()};
+  const payload={type:'briefing-signup',email:text(input.email,160),industry:text(input.industry,120),role:text(input.role,120),page:pagePath(input,request),source:'mellorca.com',receivedAt:new Date().toISOString(),unsubToken:crypto.randomUUID(),notifyOwner:Boolean(env.NOTIFY_SIGNUPS)};
   if(!validEmail(payload.email)) return respond(400,{message:'Please enter a valid email address.'});
   const webhook=env.SUBSCRIBE_WEBHOOK_URL||env.CONTACT_WEBHOOK_URL;
   const webhookAuth=env.SUBSCRIBE_WEBHOOK_URL?env.SUBSCRIBE_WEBHOOK_AUTH:env.CONTACT_WEBHOOK_AUTH;
-  // Sign-ups are stored; the owner is emailed per sign-up only when NOTIFY_SIGNUPS is set.
-  const result=await deliver(env,'briefing-signup',payload,{webhook,webhookAuth,notify:Boolean(env.NOTIFY_SIGNUPS)});
+  // Sign-ups are stored and passed to the mailer, which sends the welcome; the owner is emailed per
+  // sign-up only when NOTIFY_SIGNUPS is set (notifyOwner). unsubToken backs the one-click unsubscribe.
+  const result=await deliver(env,'briefing-signup',payload,{webhook,webhookAuth});
   if(!result.configured) return respond(503,{message:'Sign-up is not available yet. Your email has not been saved.'});
   if(!result.delivered) return respond(502,{message:'Sign-up is temporarily unavailable. Please try again later.'});
   const accepts=request.headers.get('accept')||'';
