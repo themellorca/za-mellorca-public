@@ -23,7 +23,7 @@ const cases = [
   ['incorrect canonical', 'index.html', html => html.replace('rel="canonical" href="https://mellorca.com/"', 'rel="canonical" href="https://mellorca.com/services/"'), /self canonical/],
   ['unrecognised Contact intent', 'index.html', html => html.replace('href="/contact/"', 'href="/contact/?intent=unknown-offer"'), /unsupported Contact intent/],
   ['missing form label', 'contact/index.html', html => html.replace('for="email"', 'for="missing-email"'), /needs a label/],
-  ['skipped core heading level', 'contact/index.html', html => html.replace('<h2>Useful context</h2>', '<h3>Useful context</h3>'), /core-page heading level skipped/],
+  ['skipped core heading level', 'contact/index.html', html => html.replace('<h2>Prefer email?</h2>', '<h3>Prefer email?</h3>').replace('<h2>Useful context</h2>', '<h3>Useful context</h3>'), /core-page heading level skipped/],
   ['obsolete public identity', 'about/index.html', html => html.replaceAll('Qwaname Kenobisan', 'Aba Radebe'), /obsolete public identity/],
   ['sitemap drift', 'sitemap.xml', html => html.replace('<loc>https://mellorca.com/</loc>', '<loc>https://mellorca.com/missing/</loc>'), /exactly the indexable/],
   ['missing redirect destination', '_redirects', html => html.replace('/pages/what-i-do.html /services/ 301', '/pages/what-i-do.html /missing-destination/ 301'), /missing direct destination/],

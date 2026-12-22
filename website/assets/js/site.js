@@ -39,6 +39,11 @@
     header.classList.add('is-enhanced');
   }
 
+  // The address is assembled in the browser so it never appears whole in the HTML that scrapers read.
+  document.querySelectorAll('[data-mail-user]').forEach(el=>{
+    const a=document.createElement('a');const addr=el.dataset.mailUser+'@'+el.dataset.mailHost+'.'+el.dataset.mailTld;
+    a.href='mailto:'+addr;a.textContent=addr;el.replaceWith(a);
+  });
   document.querySelectorAll('[data-year]').forEach(el=>{el.textContent=String(new Date().getFullYear());});
 
   if(current==='insights'){
