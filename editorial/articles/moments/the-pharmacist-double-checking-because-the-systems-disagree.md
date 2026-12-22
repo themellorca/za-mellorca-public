@@ -15,9 +15,13 @@ human_dividend: Predictability: when post-discharge reconciliation is expected, 
 trade_off: Reconciliation takes unpaid pharmacist time; standard sheets add paperwork; integrations may be costly or unavailable; evidence on reconciliation's effect on clinical outcomes is mixed, so it is one safety layer, not a cure.
 epistemic_state: HYPOTHESISED: reasoned from WHO patient safety material and the AHRQ PSNet reconciliation primer, not from measured discrepancy rates in South African pharmacies; the worked example is illustrative and not clinical guidance.
 sources:
-  - https://psnet.ahrq.gov/primer/medication-reconciliation | https://psnet.ahrq.gov/primer/medication-reconciliation
-  - https://www.who.int/news-room/fact-sheets/detail/patient-safety | https://www.who.int/news-room/fact-sheets/detail/patient-safety
-  - https://www.who.int/initiatives/medication-without-harm | https://www.who.int/initiatives/medication-without-harm
+  - Medication Reconciliation - PSNet | https://psnet.ahrq.gov/primer/medication-reconciliation
+  - Patient safety | https://www.who.int/news-room/fact-sheets/detail/patient-safety
+  - Medication Without Harm | https://www.who.int/initiatives/medication-without-harm
+related:
+  - Why Phishing Training Isn't Enough Without Better Systems | /moments/why-phishing-training-isnt-enough-without-better-systems/
+  - When Unsafe Shortcuts Are Built Into the Workflow | /moments/when-unsafe-shortcuts-are-built-into-the-finance-workflow/
+  - The Small Business Owner Carrying Risk Alone | /moments/the-small-business-owner-carrying-risk-alone/
 summary: Discharge scripts, dispensing records and chronic authorisations often disagree. How a defined reconciliation step and better contact routes ease the load.
 layout: plain
 ---

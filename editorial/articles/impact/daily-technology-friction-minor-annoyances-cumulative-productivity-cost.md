@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: Recurring small technology problems are treated as normal annoyances rather than fixable faults, so they persist for months or years
 primary_cost_mechanism: Cumulative paid time lost across all employees every day, poorer customer interactions on calls and in meetings, lower morale and frustration, and repeated support effort on problems that are never fixed at the root
 sources:
-  - https://learn.microsoft.com/en-us/intune/endpoint-analytics/ | https://learn.microsoft.com/en-us/intune/endpoint-analytics/
-  - https://learn.microsoft.com/en-us/microsoftteams/prepare-network | https://learn.microsoft.com/en-us/microsoftteams/prepare-network
+  - Endpoint analytics overview - Microsoft Intune | https://learn.microsoft.com/en-us/intune/endpoint-analytics/
+  - Prepare your organization's network for Teams - Microsoft Teams | https://learn.microsoft.com/en-us/microsoftteams/prepare-network
+related:
+  - Invisible IT Friction: The Cost of Not Measuring Employee Downtime | /impact/employee-downtime-from-it-problems-not-measured-invisible-friction-cost/
+  - Supporting Laptops by Phone and Courier: The Cost of No Remote Management | /impact/no-remote-device-management-distributed-employees-manual-support-cost/
+  - Days Before a New Laptop Is Ready: The Cost of Slow Device Provisioning | /impact/new-computers-slow-provisioning-zero-touch-onboarding-it-labour-cost/
 summary: A slow start-up here, a frozen call there, a printer that needs two tries. Each glitch is shrugged off as normal office life, but repeated across every person and every working day, the lost hours add up to a real budget line.
 layout: plain
 ---

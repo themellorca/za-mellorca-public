@@ -14,9 +14,13 @@ observable_condition: Sales, warehouse and admin staff regularly wait for the sa
 primary_identification: Person-mediated information access: authoritative routine information is not stored where others can reach and trust it, so key people become the access route, causing both delay and dependency.
 commercial_value_dimensions: Turnaround speed, team and expert capacity, operational resilience and key-person risk
 sources:
-  - https://learn.microsoft.com/en-us/microsoftsearch/overview-microsoft-search | https://learn.microsoft.com/en-us/microsoftsearch/overview-microsoft-search
-  - https://www.lean.org/lexicon-terms/muda/ | https://www.lean.org/lexicon-terms/muda/
-  - https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37 | https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37
+  - Microsoft Search Overview | https://learn.microsoft.com/en-us/microsoftsearch/overview-microsoft-search
+  - Muda, Mura, Muri - Get a Quick Introduction - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/muda/
+  - Enable and configure versioning for a list or library - Microsoft Support | https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37
+related:
+  - When Customer Information Lives Inside Email Threads | /patterns/when-customer-information-lives-inside-email-threads/
+  - When AI search fails because the underlying knowledge is chaotic | /patterns/when-ai-search-fails-because-knowledge-is-chaotic/
+  - Why Procedure Knowledge Disappears When Someone Leaves | /patterns/why-procedure-knowledge-disappears-when-someone-leaves/
 summary: Slow turnaround and over-reliance on a few experts often share one cause: routine answers reachable only through a person. Better access reduces both waiting and key-person risk.
 layout: plain
 ---

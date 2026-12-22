@@ -13,9 +13,13 @@ commercial_domain: Digital Infrastructure
 primary_pain: The business keeps servers and systems on-premises on the assumption that owning is cheaper, without ever comparing the full cost against cloud or hosted alternatives
 primary_cost_mechanism: Hidden operating costs of power, backup power, cooling, support and licensing; large unplanned capital outlays when hardware fails or ages out; downtime and security risk from ageing equipment; and missed savings or capabilities from alternatives that were never evaluated
 sources:
-  - https://techcommunity.microsoft.com/blog/finopsblog/understanding-the-total-cost-of-ownership/4419195/ | https://techcommunity.microsoft.com/blog/finopsblog/understanding-the-total-cost-of-ownership/4419195/
-  - https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/obsolete-products | https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/obsolete-products
-  - https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
+  - Understanding the Total Cost of Ownership - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/finopsblog/understanding-the-total-cost-of-ownership/4419195/
+  - Obsolete products | https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/obsolete-products
+  - Managing technical lock-in in the cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
+related:
+  - Warranties Nobody Was Tracking: The Cost of Surprise Repairs and Replacements | /impact/equipment-warranties-support-agreements-expiring-unnoticed-repair-replacement-cost/
+  - Buying Servers on a Supplier's Say-So: The Cost of Unmeasured Capacity | /impact/infrastructure-bought-on-vendor-recommendation-without-measuring-demand-unnecessary-capacity-cost/
+  - Infrastructure Only One Supplier Understands: The Cost of Dependency | /impact/infrastructure-only-one-supplier-understands-dependency-negotiating-power-cost/
 summary: The server in the back room was paid off years ago, so it feels free. But power, backup, support, replacement and the risk of failure all cost money, and without a like-for-like comparison nobody knows whether ownership is still the cheaper option.
 layout: plain
 ---

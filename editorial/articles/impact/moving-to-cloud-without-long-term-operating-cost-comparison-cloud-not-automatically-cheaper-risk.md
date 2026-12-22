@@ -13,9 +13,13 @@ commercial_domain: Cloud and Infrastructure
 primary_pain: Moving workloads to the cloud on the assumption that it will be cheaper, without a multi-year, workload-by-workload cost comparison
 primary_cost_mechanism: Higher lifetime cost for always-on workloads, storage and data transfer growth, exchange-rate exposure on dollar-priced services, unbudgeted management effort, and decisions that are hard to reverse once on-site capacity is gone
 sources:
-  - https://learn.microsoft.com/en-us/azure/migrate/concepts-business-case-calculation | https://learn.microsoft.com/en-us/azure/migrate/concepts-business-case-calculation
-  - https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html | https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html
-  - https://a16z.com/the-cost-of-cloud-a-trillion-dollar-paradox/ | https://a16z.com/the-cost-of-cloud-a-trillion-dollar-paradox/
+  - Business Case in Azure Catalyst - Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/concepts-business-case-calculation
+  - Cost Optimization Pillar - AWS Well-Architected Framework - Cost Optimization Pillar | https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html
+  - The Cost of Cloud, a Trillion Dollar Paradox - Andreessen Horowitz | https://a16z.com/the-cost-of-cloud-a-trillion-dollar-paradox/
+related:
+  - Premium Cloud Tiers for Modest Workloads: The Cost of Overengineering | /impact/premium-cloud-services-workloads-that-do-not-need-them-overengineering-cost/
+  - Paying Twice for Hosting: The Cost of Duplicated Environments | /impact/duplicated-hosting-environments-consolidation-infrastructure-cost/
+  - Paying All Year for the Busiest Week: The Cost of Infrastructure Sized for Peaks | /impact/infrastructure-sized-for-rare-peak-demand-all-year-unused-capacity-cost/
 summary: Many migrations are approved on a one-year comparison or a reseller's headline. Always-on workloads, growing storage, data transfer and a dollar-priced bill can make cloud cost more than the servers it replaced.
 layout: plain
 ---

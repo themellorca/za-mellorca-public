@@ -13,10 +13,14 @@ problem_domain: Identity & Access Lifecycle
 problem_owner: Group CIO or head of IT, with the acquisition integration lead
 budget_owner: Group chief financial officer or chief executive, through the integration budget
 sources:
-  - https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-user-management-introduction | https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-user-management-introduction
-  - https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-common-considerations | https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-common-considerations
-  - https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview | https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview
+  - Configuring multitenant user management in Microsoft Entra ID - Microsoft Entra | https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-user-management-introduction
+  - Common considerations for multitenant user management in Microsoft Entra ID - Microsoft Entra | https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-common-considerations
+  - What is cross-tenant synchronization in Microsoft Entra ID? - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf
+related:
+  - When HR and IT disagree about whether an employee still works here | /discovery/hr-and-it-disagree-about-whether-an-employee-is-still-active/
+  - Staff keep old application access after they change roles | /discovery/staff-keep-old-application-access-after-they-change-roles/
+  - Dormant user accounts that stay active long after anyone uses them | /discovery/dormant-user-accounts-stay-active-long-after-use-stops/
 summary: The deal closes but the acquired company keeps its own tenant, rules and leavers. How to apply minimum controls fast and link cross-tenant access to employment.
 layout: plain
 ---

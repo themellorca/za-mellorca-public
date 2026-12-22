@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Process Improvement
 sources:
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
-  - https://sre.google/sre-book/managing-incidents/ | https://sre.google/sre-book/managing-incidents/
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Google SRE - Incident Management: Key to Restore Operations | https://sre.google/sre-book/managing-incidents/
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - How to Measure Rework | /insights/how-to-measure-rework/
+  - How to Measure Process Cycle Time | /insights/how-to-measure-process-cycle-time/
+  - How to Measure the Cost of Operational Friction | /insights/how-to-measure-the-cost-of-operational-friction/
 summary: A hand-off can be fast and still fail if the receiving team has to chase missing information or redo work. How to measure hand-off quality through first-pass acceptance, rework, waiting time and questions asked, and use the results to improve.
 layout: plain
 ---

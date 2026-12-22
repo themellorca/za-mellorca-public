@@ -13,8 +13,12 @@ commercial_domain: Cloud and Infrastructure
 primary_pain: Growth events such as campaigns, launches, new branches and large contracts push systems past capacity limits nobody measured, causing slowdowns and failures at peak moments
 primary_cost_mechanism: Lost sales and wasted marketing spend during peak-time slowdowns, emergency upgrade fees and after-hours engineering, oversized capacity bought in a crisis and left in place, and growth opportunities avoided for fear of another failure
 sources:
-  - https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/capacity-planning | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/capacity-planning
-  - https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html | https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html
+  - Architecture strategies for capacity planning - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/capacity-planning
+  - What is Amazon EC2 Auto Scaling? - Amazon EC2 Auto Scaling | https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html
+related:
+  - Paying Twice for Hosting: The Cost of Duplicated Environments | /impact/duplicated-hosting-environments-consolidation-infrastructure-cost/
+  - The Server Nobody Planned to Replace: The Cost of Postponed Migration Planning | /impact/old-on-premises-systems-kept-migration-planning-postponed-maintenance-risk-cost/
+  - Premium Cloud Tiers for Modest Workloads: The Cost of Overengineering | /impact/premium-cloud-services-workloads-that-do-not-need-them-overengineering-cost/
 summary: A successful campaign, a new branch or a big contract can push systems past limits nobody measured. The result is slow service at the worst moment, rush upgrades at premium rates and growth plans that stall.
 layout: plain
 ---

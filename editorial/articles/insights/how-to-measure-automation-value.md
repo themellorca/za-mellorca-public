@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Automation
 sources:
-  - https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
-  - https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction | https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction
-  - https://learn.microsoft.com/en-us/power-automate/guidance/automation-coe/strategy | https://learn.microsoft.com/en-us/power-automate/guidance/automation-coe/strategy
+  - How to set performance metrics for your service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+  - Measuring cost per transaction | https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction
+  - Automation CoE Strategy - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/automation-coe/strategy
+related:
+  - How to Monitor Automation Costs | /insights/how-to-monitor-automation-costs-before-small-charges-become-a-budget-problem/
+  - Why automating a broken process makes the problem worse | /insights/why-automating-a-broken-process-makes-the-problem-worse/
+  - Why Managed Automation Is Different From Building Automation | /insights/why-managed-automation-is-different-from-building-automation/
 summary: Time saved is only one part of what an automation is worth. A method for setting a baseline, counting successful runs, valuing error reduction and speed, and subtracting the running costs people forget.
 layout: plain
 ---

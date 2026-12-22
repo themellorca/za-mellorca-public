@@ -14,9 +14,13 @@ observable_condition: Several departments see unrelated errors on the same custo
 primary_identification: High-impact fields treated as ordinary data: values that drive pricing, routing and reporting can be changed freely, without validation, ownership or change history.
 commercial_value_dimensions: Margin, customer experience, decision quality and risk
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/admin/manage-dataverse-auditing | https://learn.microsoft.com/en-us/power-platform/admin/manage-dataverse-auditing
-  - https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-create-business-rule | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-create-business-rule
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
+  - Manage Dataverse auditing - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/manage-dataverse-auditing
+  - Create a business rule in Microsoft Dataverse - Power Apps | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-create-business-rule
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+related:
+  - The Pattern Behind Conflicting Customer Records | /patterns/the-pattern-behind-conflicting-customer-records/
+  - Why Clean Data Is a Revenue, Service and Risk Issue, Not an IT Issue | /patterns/why-clean-data-is-a-revenue-service-and-risk-issue-not-an-it-issue/
+  - Why Data Standards Become Commercial Infrastructure | /patterns/why-data-standards-become-commercial-infrastructure/
 summary: A single wrong branch code, category or payment term can surface as picking errors, billing disputes and distorted sales figures at once, each treated as a separate incident.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Finance operations manager or credit controller responsible for cash application
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-map-text-recurring-payments-accounts-auto-reconcilliation | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-map-text-recurring-payments-accounts-auto-reconcilliation
+  - Reconcile payments using automatic application - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application
+  - Setting up Text-to-Account mapping for recurring payments - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-map-text-recurring-payments-accounts-auto-reconcilliation
+related:
+  - Payment reminders are still sent by hand from individual inboxes | /discovery/payment-reminders-sent-manually-from-individual-inboxes/
+  - Why your debtors report is still stitched together from several exports | /discovery/receivables-reporting-assembled-from-multiple-exports/
+  - Why credit notes take too long to reach the people chasing payment | /discovery/why-credit-notes-take-too-long-to-reach-the-people-chasing-payment/
 summary: When receipts are matched in a personal workbook before they reach the ledger, paid customers look overdue. How to move matching, review and posting into the finance system.
 layout: plain
 ---

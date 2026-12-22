@@ -13,8 +13,12 @@ commercial_domain: Digital Infrastructure
 primary_pain: Network, server and security infrastructure has been designed, configured and documented in a way that only one supplier or technician understands, and the business does not hold its own credentials or configuration copies
 primary_cost_mechanism: Above-market pricing and weak negotiating power, high switching costs when changing provider, slow recovery if the supplier is unavailable, and continuity risk if the supplier fails or the technician leaves
 sources:
-  - https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
-  - https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
+  - Managing technical lock-in in the cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
+  - Securing Network Infrastructure Devices - CISA | https://www.cisa.gov/news-events/news/securing-network-infrastructure-devices
+related:
+  - Business data locked in apps nobody understands: The cost of vendor dependency | /impact/business-data-locked-in-applications-nobody-understands-export-vendor-dependency-risk/
+  - Software that grew by accident: The price of complexity nobody designed | /impact/software-environment-grew-by-accident-complexity-duplication-lost-productivity-cost/
+  - Who decides on technology? The cost of unclear accountability for IT choices | /impact/unclear-accountability-technology-decisions-cost/
 summary: The firewall, network and servers were set up by one provider in a way nobody else can easily follow. Prices creep up and service slips, but changing supplier feels impossible because the business does not hold the keys or the documentation.
 layout: plain
 ---

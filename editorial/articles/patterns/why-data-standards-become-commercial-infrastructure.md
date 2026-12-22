@@ -14,9 +14,13 @@ observable_condition: Listing products, onboarding customers or joining new sale
 primary_identification: Missing data standards: no single identifier, naming convention, unit of measure or shared list for core records, so every external exchange needs manual translation.
 commercial_value_dimensions: Revenue, speed to market, automation readiness and margin
 sources:
-  - https://gs1za.org/barcodes/ | https://gs1za.org/barcodes/
-  - https://gs1za.org/solutions/gdsn-page/ | https://gs1za.org/solutions/gdsn-page/
-  - https://learn.microsoft.com/en-us/power-apps/maker/data-platform/custom-picklists | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/custom-picklists
+  - Barcodes - GS1 | https://gs1za.org/barcodes/
+  - Solutions GDSN Page - GS1 | https://gs1za.org/solutions/gdsn-page/
+  - Create a choice column - Power Apps | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/custom-picklists
+related:
+  - Why Businesses Need Data Ownership Before More Dashboards | /patterns/why-businesses-need-data-ownership-before-more-dashboards/
+  - Why Integration Can Spread Bad Data Faster | /patterns/why-integration-can-spread-bad-data-faster/
+  - When nobody owns the definition of a business metric | /patterns/when-nobody-owns-the-definition-of-a-business-metric/
 summary: Once you trade with retailers, distributors and marketplaces through systems, how you name, code and measure products decides how fast you can sell. Without agreed standards, every new channel means rebuilding the data by hand.
 layout: plain
 ---

@@ -14,9 +14,13 @@ observable_condition: Team chats carry daily requests to find documents, staff k
 primary_identification: Knowledge retrieval failure: inconsistent storage, missing descriptions, unclear authoritative versions and no feedback on failed searches make finding information hidden work.
 commercial_value_dimensions: Staff time, client service quality, decision quality and dependency on key individuals
 sources:
-  - https://learn.microsoft.com/en-us/microsoftsearch/plan-your-content | https://learn.microsoft.com/en-us/microsoftsearch/plan-your-content
-  - https://support.google.com/drive/answer/2375114 | https://support.google.com/drive/answer/2375114
-  - https://learn.microsoft.com/en-us/sharepoint/dev/general-development/search-in-sharepoint | https://learn.microsoft.com/en-us/sharepoint/dev/general-development/search-in-sharepoint
+  - Plan your content | https://learn.microsoft.com/en-us/microsoftsearch/plan-your-content
+  - Search for files in Google Drive - Computer - Google Drive Help | https://support.google.com/drive/answer/2375114
+  - Search in SharePoint | https://learn.microsoft.com/en-us/sharepoint/dev/general-development/search-in-sharepoint
+related:
+  - Why can nobody find the document they know exists? | /patterns/why-can-nobody-find-the-document-they-know-exists/
+  - The Cost of Knowledge That Cannot Be Found at the Point of Work | /patterns/the-cost-of-knowledge-that-cannot-be-found-at-the-point-of-work/
+  - The Pattern Behind Duplicate Documents | /patterns/the-pattern-behind-duplicate-documents/
 summary: Find requests in chat, private desktop copies and re-requested documents are signs that locating information has become hidden work. How to recognise and measure the problem.
 layout: plain
 ---

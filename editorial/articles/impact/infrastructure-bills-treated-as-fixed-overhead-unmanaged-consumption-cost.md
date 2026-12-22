@@ -13,9 +13,13 @@ commercial_domain: Technology Operations
 primary_pain: Cloud, hosting and infrastructure charges are booked as fixed overhead, so consumption grows month by month without anyone owning, explaining or steering it
 primary_cost_mechanism: Unapproved growth in monthly consumption, paying for idle or oversized resources, missed commitment discounts on stable workloads, and new technology spending added without its running cost being known
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html | https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html
-  - https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management
-  - https://www.finops.org/introduction/what-is-finops/ | https://www.finops.org/introduction/what-is-finops/
+  - Cost Optimization Pillar - AWS Well-Architected Framework - Cost Optimization Pillar | https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html
+  - Overview of Cost Management - Microsoft Cost Management | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management
+  - FinOps Foundation - What is FinOps? | https://www.finops.org/introduction/what-is-finops/
+related:
+  - Local Administrator Rights Nobody Reviewed: The Cost of Unmanaged Devices | /impact/local-administrator-rights-unneeded-unmanaged-device-changes-support-security-cost/
+  - Undocumented Servers and Cloud Systems: The Cost of Slow Fixes and Risky Changes | /impact/undocumented-server-hosting-cloud-architecture-slow-troubleshooting-risky-change-cost/
+  - Connected but Undocumented: The Cost of Integrations Only One Person Understands | /impact/system-connections-undocumented-maintenance-outages-individual-dependency-cost/
 summary: Cloud and hosting charges rise with every server left running and every backup kept forever. Filing them as fixed overhead means nobody owns the drift, the waste or the discounts that were never claimed.
 layout: plain
 ---

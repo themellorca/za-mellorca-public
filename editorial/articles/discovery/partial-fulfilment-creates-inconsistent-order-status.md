@@ -13,9 +13,13 @@ problem_domain: Inventory & Order Operations
 problem_owner: Operations or supply chain manager
 budget_owner: COO or managing director
 sources:
-  - https://shopify.dev/docs/api/storefront/latest/enums/OrderFulfillmentStatus | https://shopify.dev/docs/api/storefront/latest/enums/OrderFulfillmentStatus
-  - https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentOrderStatus | https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentOrderStatus
-  - https://woocommerce.com/document/managing-orders/order-statuses/ | https://woocommerce.com/document/managing-orders/order-statuses/
+  - OrderFulfillmentStatus - Storefront API | https://shopify.dev/docs/api/storefront/latest/enums/OrderFulfillmentStatus
+  - FulfillmentOrderStatus - GraphQL Admin | https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentOrderStatus
+  - Order statuses | https://woocommerce.com/document/managing-orders/order-statuses/
+related:
+  - Why sales and warehouse systems need one product identifier | /discovery/why-sales-and-warehouse-systems-need-one-product-identifier/
+  - Finance and operations report different stock ageing for the same goods | /discovery/how-finance-and-operations-end-up-with-two-inventory-ageing-reports/
+  - New SKUs go on sale before every system has the product data | /discovery/launching-a-new-sku-before-every-system-knows-it-exists/
 summary: Nine lines shipped, three on backorder: the store, ERP, courier and CRM each say something different. How to design one status model so split shipments read the same everywhere.
 layout: plain
 ---

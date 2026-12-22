@@ -15,9 +15,13 @@ human_dividend: Presence and autonomy: when tool defaults match the stated hours
 trade_off: Someone must carry the urgent rota and be fairly compensated; delayed sending can slow decisions; customers may notice slower late replies; rigid defaults can frustrate people who prefer to integrate work and home.
 epistemic_state: HYPOTHESISED: reasoned from EU-OSHA guidance on detachment and recovery and from Slack and Google vendor documentation, not from measured after-hours messaging in South African businesses; the worked example is illustrative.
 sources:
-  - https://oshwiki.osha.europa.eu/en/themes/detachment-and-recovery-after-work-overview | https://oshwiki.osha.europa.eu/en/themes/detachment-and-recovery-after-work-overview
-  - https://slack.com/help/articles/214908388-Pause-notifications-with-Do-Not-Disturb | https://slack.com/help/articles/214908388-Pause-notifications-with-Do-Not-Disturb
-  - https://support.google.com/calendar/answer/7638168 | https://support.google.com/calendar/answer/7638168
+  - Detachment and recovery after work: An overview - OSHwiki - European Agency for Safety and Health at Work | https://oshwiki.osha.europa.eu/en/themes/detachment-and-recovery-after-work-overview
+  - Pause your Slack notifications | https://slack.com/help/articles/214908388-Pause-notifications-with-Do-Not-Disturb
+  - Set your working hours - Android phone & tablet - Google Calendar Help | https://support.google.com/calendar/answer/7638168
+related:
+  - When Being On-Call Means Never Quite Resting | /moments/when-being-on-call-means-never-quite-resting/
+  - Why Unreliable Systems Make People Feel Unreliable | /moments/why-unreliable-systems-make-people-feel-unreliable/
+  - Why Recovery Time Matters as Much as Working Time | /moments/why-recovery-time-matters-as-much-as-working-time/
 summary: A handbook promise of free evenings rarely survives chat tools that ping all night. How notification defaults, an urgent rota and delayed sending make it real.
 layout: plain
 ---

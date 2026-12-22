@@ -15,8 +15,12 @@ human_dividend: Predictability: clear, early information about what was exposed,
 trade_off: Data registers and access reviews take time; multi-factor sign-in adds friction; holding less data can mean re-requesting documents; plain notices require judgement before all facts are known; no preparation prevents every breach.
 epistemic_state: HYPOTHESISED: reasoned from POPIA, the Information Regulator's published guidance and NCSC advice to individuals, not from measured outcomes of breaches in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/protection-personal-information-act | https://www.gov.za/documents/protection-personal-information-act
-  - https://www.ncsc.gov.uk/guidance/data-breaches | https://www.ncsc.gov.uk/guidance/data-breaches
+  - Protection of Personal Information Act 4 of 2013 - South African Government | https://www.gov.za/documents/protection-personal-information-act
+  - Data breach guidance for individuals | https://www.ncsc.gov.uk/guidance/data-breaches
+related:
+  - Why Lone Workers Need Systems That Notice | /moments/why-lone-workers-need-systems-that-notice/
+  - Why Unreliable Systems Make People Feel Unreliable | /moments/why-unreliable-systems-make-people-feel-unreliable/
+  - Why Phishing Training Isn't Enough Without Better Systems | /moments/why-phishing-training-isnt-enough-without-better-systems/
 summary: After a leak, clients face scam calls and unclear letters while the business deals with systems. How knowing your data and plain notices return some control.
 layout: plain
 ---

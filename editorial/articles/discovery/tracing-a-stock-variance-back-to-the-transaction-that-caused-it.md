@@ -13,8 +13,12 @@ problem_domain: Inventory & Order Operations
 problem_owner: Operations or warehouse manager
 budget_owner: COO or CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-count-adjust-reclassify | https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-count-adjust-reclassify
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-trail-codes | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-trail-codes
+  - Count, adjust, and reclassify inventory - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-count-adjust-reclassify
+  - Set Up Codes for Audit Trails - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-trail-codes
+related:
+  - Warehouse adjustments do not reach ecommerce systems quickly | /discovery/why-stock-corrections-in-the-warehouse-take-hours-to-reach-the-online-shop/
+  - Why cycle-count adjustments need a recorded root cause | /discovery/why-cycle-count-adjustments-need-a-recorded-root-cause/
+  - Why sales teams cannot check live stock while the customer waits | /discovery/why-sales-teams-cannot-check-live-stock-while-the-customer-waits/
 summary: A count shows stock is missing, but adjustments without reasons and summarised warehouse postings break the trail. How to make every variance traceable to its cause.
 layout: plain
 ---

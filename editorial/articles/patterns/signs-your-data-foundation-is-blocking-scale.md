@@ -14,8 +14,12 @@ observable_condition: Growth decisions feel risky because basic questions about 
 primary_identification: A data foundation that blocks scale: core records lack shared identifiers, definitions and owners, so every new site, customer or product multiplies manual matching.
 commercial_value_dimensions: Scalability, margin, decision quality and automation readiness
 sources:
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
-  - https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+  - AI strategy - Guidance to set your organization's AI strategy - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+  - Set up duplicate detection rules to keep your data clean - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+related:
+  - The Pattern Behind Conflicting Customer Records | /patterns/the-pattern-behind-conflicting-customer-records/
+  - Why Clean Data Is a Revenue, Service and Risk Issue, Not an IT Issue | /patterns/why-clean-data-is-a-revenue-service-and-risk-issue-not-an-it-issue/
+  - The Cost of Free-Text Data in Structured Processes | /patterns/the-cost-of-free-text-fields-in-structured-business-processes/
 summary: When working out the cost of serving one customer takes a day, and only two people know how, growth adds overhead faster than revenue. These are the signs that core records, not staff or software, are the constraint.
 layout: plain
 ---

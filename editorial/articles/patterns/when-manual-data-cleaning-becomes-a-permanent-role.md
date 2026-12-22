@@ -14,8 +14,12 @@ observable_condition: One or more people spend their whole week correcting, merg
 primary_identification: Institutionalised downstream correction: quality is checked after data is created rather than at capture, so a permanent role absorbs the errors and hides their sources.
 commercial_value_dimensions: Labour cost, scalability, continuity, decision quality and automation readiness
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://learn.microsoft.com/en-us/power-query/data-profiling-tools | https://learn.microsoft.com/en-us/power-query/data-profiling-tools
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Using the data profiling tools - Power Query | https://learn.microsoft.com/en-us/power-query/data-profiling-tools
+related:
+  - The Operational Risk of Unknown Data Lineage | /patterns/the-operational-risk-of-unknown-data-lineage/
+  - When good processes keep failing because of the data fed into them | /patterns/when-good-processes-keep-failing-because-of-the-data-fed-into-them/
+  - Why Businesses Need Data Ownership Before More Dashboards | /patterns/why-businesses-need-data-ownership-before-more-dashboards/
 summary: What started as a one-off clean-up is now someone's whole job: fixing the same records every week. Why that role keeps growing, and how to move the fix to the point of capture.
 layout: plain
 ---

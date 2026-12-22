@@ -10,8 +10,12 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Reporting and Decision-Making
 sources:
-  - https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
-  - https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide | https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide
+  - How to set performance metrics for your service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+  - Implementing a data quality action plan | https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide
+related:
+  - Why Exception Reporting Is Often More Useful Than Another Dashboard | /insights/why-exception-reporting-is-often-more-useful-than-another-dashboard/
+  - How to Create Visibility Without Micromanaging People | /insights/how-to-create-visibility-without-micromanaging-people/
+  - How to decide what should be on an operations dashboard | /insights/how-to-decide-what-should-be-on-an-operations-dashboard/
 summary: Most management packs describe what happened but never say what to do about it. A method for linking each operational measure to a named decision, a threshold and an owner.
 layout: plain
 ---

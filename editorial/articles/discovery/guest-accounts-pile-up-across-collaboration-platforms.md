@@ -13,10 +13,14 @@ problem_domain: Identity & Access Lifecycle
 problem_owner: Head of IT or collaboration platform owner, with staff sponsors for each guest
 budget_owner: Chief information officer or chief operating officer
 sources:
-  - https://learn.microsoft.com/en-us/entra/identity/users/clean-up-stale-guest-accounts | https://learn.microsoft.com/en-us/entra/identity/users/clean-up-stale-guest-accounts
-  - https://learn.microsoft.com/en-us/entra/id-governance/manage-guest-access-with-access-reviews | https://learn.microsoft.com/en-us/entra/id-governance/manage-guest-access-with-access-reviews
-  - https://slack.com/help/articles/202518103-Multi-Channel-and-Single-Channel-Guests | https://slack.com/help/articles/202518103-Multi-Channel-and-Single-Channel-Guests
+  - Monitor and clean up stale guest accounts - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/users/clean-up-stale-guest-accounts
+  - Manage guest access with access reviews - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/manage-guest-access-with-access-reviews
+  - Understand guest roles in Slack | https://slack.com/help/articles/202518103-Multi-Channel-and-Single-Channel-Guests
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf
+related:
+  - Service accounts nobody owns: who answers for the logins your systems use? | /discovery/service-accounts-with-no-business-owner/
+  - Admin rights granted over chat: why privileged access needs a request trail | /discovery/privileged-access-granted-through-informal-chat-messages/
+  - Leavers keep their accounts when offboarding is a manual checklist | /discovery/leavers-keep-their-accounts-when-offboarding-is-a-manual-checklist/
 summary: Inviting an outsider takes seconds; removing them is nobody's job. How to count guests across collaboration tools, give each a sponsor and clear the stale ones.
 layout: plain
 ---

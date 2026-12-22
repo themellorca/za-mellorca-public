@@ -14,8 +14,12 @@ observable_condition: Files carry project, client, type, date, revision and stat
 primary_identification: Overloaded naming conventions: descriptive information that changes over a document's life is stored in typed file names instead of validated fields, so consistency depends on every person.
 commercial_value_dimensions: Fee-earner time, revision and liability risk, client confidence and scalability
 sources:
-  - https://datamanagement.hms.harvard.edu/plan-design/file-naming-conventions | https://datamanagement.hms.harvard.edu/plan-design/file-naming-conventions
-  - https://learn.microsoft.com/en-us/sharepoint/managed-metadata | https://learn.microsoft.com/en-us/sharepoint/managed-metadata
+  - File Naming Conventions | https://datamanagement.hms.harvard.edu/plan-design/file-naming-conventions
+  - Introduction to managed metadata - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/managed-metadata
+related:
+  - When Document Approval Happens Outside the Document System | /patterns/when-document-approval-happens-outside-the-document-system/
+  - Why can nobody find the document they know exists? | /patterns/why-can-nobody-find-the-document-they-know-exists/
+  - The Cost of Knowledge That Cannot Be Found at the Point of Work | /patterns/the-cost-of-knowledge-that-cannot-be-found-at-the-point-of-work/
 summary: A file naming rule that served eight people breaks down at forty. When names carry status, revision and approval, consistency fails. Move that information into managed fields.
 layout: plain
 ---

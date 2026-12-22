@@ -13,9 +13,13 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Procurement manager
 budget_owner: CFO or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+  - Purchase requisition overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+  - Procurement catalogs overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs
+  - Purchase requisition workflow - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+related:
+  - Purchase approvals go to the wrong people when suppliers multiply | /discovery/purchase-approvals-go-to-the-wrong-people-when-suppliers-multiply/
+  - Purchases split across cost centres stall because nobody knows who approves | /discovery/purchases-split-across-cost-centres-stall-in-approval/
+  - When procurement treats strategic sourcing and routine buying the same | /discovery/strategic-sourcing-and-routine-buying-run-through-the-same-process/
 summary: The catalogue gets quick, controlled approval; other buying arrives by message and is approved however the buyer guesses. How to give both one front door and category-based rules.
 layout: plain
 ---

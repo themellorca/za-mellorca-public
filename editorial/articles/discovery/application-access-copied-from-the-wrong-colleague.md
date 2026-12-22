@@ -13,9 +13,13 @@ problem_domain: Identity & Access Lifecycle
 problem_owner: Head of IT or identity lead, with line managers and application owners defining role baselines
 budget_owner: Chief operating officer or chief information officer
 sources:
-  - https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-organizational-roles | https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-organizational-roles
-  - https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview | https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview
-  - https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+  - Govern access with an organizational role model - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-organizational-roles
+  - What is entitlement management? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview
+  - Identity and access management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+related:
+  - Application access requests are approved differently by every department | /discovery/why-every-department-approves-application-access-differently/
+  - Admin rights granted over chat: why privileged access needs a request trail | /discovery/privileged-access-granted-through-informal-chat-messages/
+  - Service accounts nobody owns: who answers for the logins your systems use? | /discovery/service-accounts-with-no-business-owner/
 summary: Cloning a peer's access copies their accumulated extras and misses what the role really needs. Why role baselines beat colleague templates, and how to set them up.
 layout: plain
 ---

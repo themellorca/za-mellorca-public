@@ -13,8 +13,12 @@ commercial_domain: Digital Infrastructure
 primary_pain: Hosting and infrastructure contracts renew year after year without being compared with the business's current size, usage, risk and market alternatives
 primary_cost_mechanism: Escalated legacy prices above current market rates, recurring overage and call-out charges, payments for unused services, and uncovered business losses because support, recovery and service credit terms no longer match the business's dependence on its systems
 sources:
-  - https://aws.amazon.com/compute/sla/ | https://aws.amazon.com/compute/sla/
-  - https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations | https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations
+  - Amazon Compute Service Level Agreement | https://aws.amazon.com/compute/sla/
+  - What are Azure Reservations? - Microsoft Cost Management | https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations
+related:
+  - Unread Connectivity Contracts: Paying for Lines That No Longer Fit | /impact/connectivity-contracts-not-reviewed-performance-redundancy-price-cost/
+  - Automatic software renewals: The cost of paying for yesterday's requirements | /impact/automatic-software-renewals-without-value-review-cost/
+  - Buying Servers on a Supplier's Say-So: The Cost of Unmeasured Capacity | /impact/infrastructure-bought-on-vendor-recommendation-without-measuring-demand-unnecessary-capacity-cost/
 summary: A hosting agreement signed years ago keeps renewing with annual increases while the business outgrows it. The result is legacy pricing, overage charges and support or recovery terms that no longer match how the business operates.
 layout: plain
 ---

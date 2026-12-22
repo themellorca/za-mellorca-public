@@ -15,9 +15,13 @@ human_dividend: Predictability: when start, break and finish times are captured 
 trade_off: Digital logs can feel like surveillance; rural routes may lack signal; extension rules can delay deliveries; personal information needs care; a system shows hours, not how tired someone feels.
 epistemic_state: HYPOTHESISED: reasoned from the National Road Traffic Act framework, HSE fatigue guidance and Road Accident Fund road safety advice, not from measured driver hours or incident data in South African small fleets; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/national-road-traffic-act | https://www.gov.za/documents/national-road-traffic-act
-  - https://www.hse.gov.uk/humanfactors/topics/fatigue.htm | https://www.hse.gov.uk/humanfactors/topics/fatigue.htm
-  - https://www.arrivealive.mobi/driver-fatigue | https://www.arrivealive.mobi/driver-fatigue
+  - National Road Traffic Act 93 of 1996 - South African Government | https://www.gov.za/documents/national-road-traffic-act
+  - Fatigue - HSE | https://www.hse.gov.uk/humanfactors/topics/fatigue.htm
+  - Driver Fatigue And Road Safety | https://www.arrivealive.mobi/driver-fatigue
+related:
+  - The Small Business Owner Carrying Risk Alone | /moments/the-small-business-owner-carrying-risk-alone/
+  - When Emergency Contacts Are Out of Date | /moments/when-emergency-contacts-are-out-of-date/
+  - Why Recovery Time Matters as Much as Working Time | /moments/why-recovery-time-matters-as-much-as-working-time/
 summary: A paper logbook read a week later cannot warn anyone that a driver is exhausted today. How live, simple trip records help small fleets notice fatigue in time.
 layout: plain
 ---

@@ -15,8 +15,12 @@ human_dividend: Predictability and financial breathing room: when key risks are 
 trade_off: Sharing risk means sharing information and access, which brings trust and security questions; alerts can become noise; a risk list can give false comfort; delegation takes time and money; some worry remains part of ownership.
 epistemic_state: HYPOTHESISED: reasoned from WHO guidance on psychosocial risk, the POPIA framework and parliamentary statements on regulatory burden, not from measured owner wellbeing or incident data in South African small businesses; the worked example is illustrative.
 sources:
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://www.parliament.gov.za/press-releases/media-statement-small-business-development-committee-welcomes-progress-red-tape-reduction-framework | https://www.parliament.gov.za/press-releases/media-statement-small-business-development-committee-welcomes-progress-red-tape-reduction-framework
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Media Statement: Small Business Development Committee Welcomes Progress on Red Tape Reduction Framework - Parliament of South Africa | https://www.parliament.gov.za/press-releases/media-statement-small-business-development-committee-welcomes-progress-red-tape-reduction-framework
+related:
+  - The Mental Load of Remembering Every Deadline | /moments/the-mental-load-of-remembering-every-deadline/
+  - When a Single Point of Failure Is a Person's Health | /moments/when-a-single-point-of-failure-is-a-persons-health/
+  - When Vehicle Logs and Driver Hours Live on Paper | /moments/when-vehicle-logs-and-driver-hours-live-on-paper/
 summary: Cash, data, deadlines and backups often live only in the owner's head. How a written risk list, shared watching and simple alerts lighten a load carried alone.
 layout: plain
 ---

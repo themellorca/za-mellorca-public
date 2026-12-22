@@ -13,9 +13,13 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Head of procurement or operations manager, with accounts payable owning the exception queue
 budget_owner: Financial director or chief operating officer
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching
-  - https://www.sars.gov.za/businesses-and-employers/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+  - Purchase requisition overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+  - Accounts payable invoice matching overview - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+related:
+  - Emergency purchases that skip the order process and are never reconciled | /discovery/emergency-purchases-bypass-purchase-orders-and-stay-unreconciled/
+  - Supplier performance problems never reach the buyer placing the order | /discovery/supplier-performance-records-never-reach-the-buyer-at-order-time/
+  - Why procurement requests disappear into email and chat | /discovery/why-procurement-requests-disappear-into-email/
 summary: Matching flags the price or quantity difference, but nobody can find who asked for the purchase or approved the change. How to keep the request linked to the order and the invoice.
 layout: plain
 ---

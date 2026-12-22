@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Data Management
 sources:
-  - https://learn.microsoft.com/en-us/purview/data-governance-overview | https://learn.microsoft.com/en-us/purview/data-governance-overview
-  - https://martinfowler.com/articles/data-mesh-principles.html | https://martinfowler.com/articles/data-mesh-principles.html
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Learn about data governance with Microsoft Purview | https://learn.microsoft.com/en-us/purview/data-governance-overview
+  - Data Mesh Principles and Logical Architecture | https://martinfowler.com/articles/data-mesh-principles.html
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+related:
+  - How to Make Business Data Reusable Across Systems | /insights/how-to-make-business-data-reusable-across-systems/
+  - How to Design Data Ownership Across Teams | /insights/how-to-design-data-ownership-across-teams/
+  - When a Spreadsheet Should Become a Database | /insights/when-a-spreadsheet-should-become-a-database/
 summary: Data governance often brings to mind committees, policies nobody reads and forms that slow everyone down. For a smaller business, it can be a handful of owners, definitions and automated checks that make data more trustworthy without extra meetings.
 layout: plain
 ---

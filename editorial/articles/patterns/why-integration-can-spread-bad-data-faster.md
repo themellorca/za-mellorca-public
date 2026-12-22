@@ -14,9 +14,13 @@ observable_condition: After systems are connected, a single capture error appear
 primary_identification: Integration without quality gates: records travel between systems with no agreed minimum standard, no exception handling and no owner of the connection.
 commercial_value_dimensions: Reliability, customer experience, cash flow and risk
 sources:
-  - https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer | https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer
-  - https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
-  - https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+  - Anti-Corruption Layer Pattern - Azure Architecture Center | https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer
+  - Employ robust error handling - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
+  - Set up duplicate detection rules to keep your data clean - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+related:
+  - When nobody knows which system holds the correct data | /patterns/when-nobody-knows-which-system-holds-the-correct-data/
+  - The Pattern Behind Conflicting Customer Records | /patterns/the-pattern-behind-conflicting-customer-records/
+  - When Manual Data Cleaning Becomes a Permanent Role | /patterns/when-manual-data-cleaning-becomes-a-permanent-role/
 summary: Connecting systems removes retyping, but it also removes the human pause that caught mistakes. Without checks at the source, one error lands in every connected system within seconds.
 layout: plain
 ---

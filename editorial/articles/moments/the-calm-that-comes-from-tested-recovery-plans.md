@@ -15,9 +15,13 @@ human_dividend: Predictability: staff who have rehearsed know who leads, what th
 trade_off: Exercises take staff time and may expose costly gaps; tabletops do not prove backups restore; plans can become over-detailed; no rehearsal covers every scenario.
 epistemic_state: HYPOTHESISED: reasoned from NIST contingency planning guidance and NCSC and CISA exercise resources, not from measured outcomes of rehearsed versus unrehearsed recoveries in South African businesses; the worked example is illustrative.
 sources:
-  - https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final | https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
-  - https://www.ncsc.gov.uk/information/exercise-in-a-box | https://www.ncsc.gov.uk/information/exercise-in-a-box
-  - https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages | https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages
+  - SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems - CSRC | https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+  - Exercise in a Box | https://www.ncsc.gov.uk/information/exercise-in-a-box
+  - CISA Tabletop Exercise Packages - CISA | https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages
+related:
+  - Why Recovery Time Matters as Much as Working Time | /moments/why-recovery-time-matters-as-much-as-working-time/
+  - The Weekend Recovery That Gets Cut Short | /moments/the-weekend-recovery-that-gets-cut-short/
+  - Why Security Incidents Carry a Human Cost Too | /moments/the-human-cost-of-a-security-incident-beyond-the-servers/
 summary: An untested plan crumbles at the first surprise and leaves staff improvising. How tabletop exercises, role cards and an agreed restore order build steadier teams.
 layout: plain
 ---

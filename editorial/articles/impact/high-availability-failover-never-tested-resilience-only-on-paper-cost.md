@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: The business pays every month for standby servers or high availability hosting but has never switched over to prove the failover works
 primary_cost_mechanism: Recurring resilience premiums that deliver no protection, full outages during the failures they were bought to absorb, emergency after-hours recovery and data reconstruction, and contractual or reputational damage when a supposedly protected service stops
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_testing_resiliency_failure_injection_resiliency.html | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_testing_resiliency_failure_injection_resiliency.html
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery | https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery
+  - REL12-BP04 Test resiliency using chaos engineering - Reliability Pillar | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_testing_resiliency_failure_injection_resiliency.html
+  - Architecture strategies for disaster recovery - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery
+related:
+  - A Recovery Plan That Depends on One Person Is Not a Plan | /impact/recovery-plan-depends-on-one-employee-unavailable-person-financial-risk/
+  - Backups the attacker can reach: The cost of never testing recovery under attack | /impact/backups-not-tested-against-attackers-ransomware-destroys-recovery-options-cost/
+  - How long until we are back? The cost of not knowing your recovery time | /impact/not-knowing-recovery-time-after-major-outage-unplanned-downtime-cost/
 summary: A standby server and a resilience premium on the hosting invoice look like protection. Until someone switches over for real, nobody knows whether the failover works, and many first discover it does not during the outage it was meant to prevent.
 layout: plain
 ---

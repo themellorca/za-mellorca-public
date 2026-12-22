@@ -14,8 +14,12 @@ observable_condition: Data clean-ups are handed to IT or an IT provider, yet wro
 primary_identification: Data quality assigned to the wrong function: the business functions that create and rely on records are not accountable for their accuracy.
 commercial_value_dimensions: Revenue, service quality, cash flow and regulatory risk
 sources:
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
-  - https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+  - Set up duplicate detection rules to keep your data clean - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean
+related:
+  - The Cost of Free-Text Data in Structured Processes | /patterns/the-cost-of-free-text-fields-in-structured-business-processes/
+  - The Signs That Your Data Foundation Is Blocking Scale | /patterns/signs-your-data-foundation-is-blocking-scale/
+  - When Manual Data Cleaning Becomes a Permanent Role | /patterns/when-manual-data-cleaning-becomes-a-permanent-role/
 summary: Handing messy records to an IT provider for a clean-up rarely lasts, because errors are created by sales, service and finance in daily work. Accuracy belongs to the functions that feel the cost.
 layout: plain
 ---

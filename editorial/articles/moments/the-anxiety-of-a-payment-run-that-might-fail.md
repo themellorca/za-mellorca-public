@@ -15,9 +15,13 @@ human_dividend: Predictability and financial breathing room: when bank changes f
 trade_off: Automation needs setup and can repeat errors at scale; direct bank connections may cost more; call-backs slow urgent changes; some anxiety keeps people careful and should not be removed entirely.
 epistemic_state: HYPOTHESISED: reasoned from the SARB's description of the national payment system, the Basic Conditions of Employment Act framework and FBI IC3 fraud data, not from measured payment failure rates in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements | https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements
-  - https://www.ic3.gov/PSA/2024/PSA240911 | https://www.ic3.gov/PSA/2024/PSA240911
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
+  - Payments and Settlements | https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements
+  - Internet Crime Complaint Center (IC3) - Business Email Compromise: The $55 Billion Scam | https://www.ic3.gov/PSA/2024/PSA240911
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+related:
+  - When Unsafe Shortcuts Are Built Into the Workflow | /moments/when-unsafe-shortcuts-are-built-into-the-finance-workflow/
+  - Why Unreliable Systems Make People Feel Unreliable | /moments/why-unreliable-systems-make-people-feel-unreliable/
+  - When Being On-Call Means Never Quite Resting | /moments/when-being-on-call-means-never-quite-resting/
 summary: Manual files, informal bank changes and tight cut-offs make every payday tense. How controlled changes, built-in checks and confirmations calm the run.
 layout: plain
 ---

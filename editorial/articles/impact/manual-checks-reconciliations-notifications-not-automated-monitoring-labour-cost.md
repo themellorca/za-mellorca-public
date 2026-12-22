@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Staff spend hours each day manually checking bank receipts, stock levels, failed payments, expiring items and job completions that follow simple, writable rules
 primary_cost_mechanism: Salary hours spent looking at data that is usually fine, problems found up to a day late, checks skipped when the responsible person is away, and skilled attention diverted from exceptions that need judgement
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Run a cloud flow on a schedule in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+related:
+  - When Customers Find the Broken Integration Before You Do | /impact/integrations-breaking-silently-customers-report-failure-first-cost/
+  - Buying Software Before Asking How It Connects: The Cost of Integration Debt | /impact/new-software-added-without-integration-check-integration-debt-cost/
+  - Export, Fix, Import: The Hidden Cost of Spreadsheets Connecting Core Systems | /impact/spreadsheet-exports-imports-connecting-core-systems-manual-integration-cost/
 summary: Matching payments, watching stock levels, chasing failed debit orders and confirming that jobs ran are rule-based checks. Done by hand, they absorb skilled hours daily and find problems late.
 layout: plain
 ---

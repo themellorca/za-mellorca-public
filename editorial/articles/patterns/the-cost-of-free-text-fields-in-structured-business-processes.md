@@ -14,9 +14,13 @@ observable_condition: Key fields in structured forms, such as reasons, categorie
 primary_identification: Unstructured capture inside a structured process: comment boxes doing the work of controlled values, with no agreed list, type or owner for the field.
 commercial_value_dimensions: Decision quality, automation readiness, labour time and compliance risk
 sources:
-  - https://learn.microsoft.com/en-us/power-apps/maker/data-platform/custom-picklists | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/custom-picklists
-  - https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-fields | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-fields
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
+  - Create a choice column - Power Apps | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/custom-picklists
+  - Column data types in Microsoft Dataverse - Power Apps | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-fields
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+related:
+  - Why Clean Data Is a Revenue, Service and Risk Issue, Not an IT Issue | /patterns/why-clean-data-is-a-revenue-service-and-risk-issue-not-an-it-issue/
+  - The Signs That Your Data Foundation Is Blocking Scale | /patterns/signs-your-data-foundation-is-blocking-scale/
+  - When Legacy Records Quietly Limit New Technology | /patterns/when-legacy-records-quietly-limit-new-technology/
 summary: Typed comment boxes where a defined value belongs make records impossible to count, filter or automate. The cost lands on whoever analyses the data later.
 layout: plain
 ---

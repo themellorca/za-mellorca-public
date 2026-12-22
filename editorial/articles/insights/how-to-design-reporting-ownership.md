@@ -10,8 +10,12 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Reporting and Data
 sources:
-  - https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model | https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model
-  - https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide | https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide
+  - Data ownership model | https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model
+  - Implementing a data quality action plan | https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide
+related:
+  - How to Automate Reporting Without Hiding Errors | /insights/how-to-automate-reporting-without-hiding-errors/
+  - How to Design Data Ownership Across Teams | /insights/how-to-design-data-ownership-across-teams/
+  - How to Build Reporting From Systems People Actually Use | /insights/how-to-build-reporting-from-the-systems-your-people-already-use-every-day/
 summary: Reports go stale, drift apart and lose trust when nobody owns them. How to assign accountability for each measure, its definition, its source data and its upkeep.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: Senior or expensive technical staff spend a large part of their time on password resets, account unlocks and other repetitive support requests
 primary_cost_mechanism: High hourly cost applied to low-complexity work, delayed improvement projects, longer waits for staff with routine problems when the senior person is busy, and burnout or turnover of scarce technical people
 sources:
-  - https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks | https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks
-  - https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/030/010/010 | https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/030/010/010
+  - Self-service password reset deep dive - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks
+  - Technique 1.1: Capture Knowledge in the Moment | https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/030/010/010
+related:
+  - When Only One Technician Knows: The Cost of Undocumented IT Support | /impact/it-support-knowledge-one-technician-undocumented-continuity-risk-cost/
+  - Same Job, Different Setup: The Cost of Inconsistent Employee Technology | /impact/inconsistent-employee-technology-setups-same-role-productivity-support-cost/
+  - Old Printers, Endless Tickets: The Support Cost of Ageing Peripherals | /impact/old-printers-peripherals-disproportionate-support-time-maintenance-cost/
 summary: Your most expensive technical person spends the morning unlocking accounts, adding printers and answering the same how-do-I questions. The routine gets done, but the projects that would actually improve the business wait.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Data and Systems
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage | https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage
-  - https://aws.amazon.com/what-is/structured-data/ | https://aws.amazon.com/what-is/structured-data/
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Data lineage in classic Microsoft Purview Data Catalog | https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage
+  - What is Structured Data? - Structured Data Explained - AWS | https://aws.amazon.com/what-is/structured-data/
+related:
+  - Why Real-Time Data Is Not Always Necessary | /insights/why-real-time-data-is-not-always-necessary/
+  - How Databases Support Everyday Business Operations | /insights/how-databases-support-everyday-business-operations/
+  - When Real-Time Data Becomes Operationally Important | /insights/when-real-time-data-becomes-operationally-important/
 summary: A trusted data foundation is not a data warehouse or a dashboard. It is the set of records, rules, connections and habits that lets people and systems act on data without checking it first. What it consists of, how to recognise it and how to build towards it.
 layout: plain
 ---

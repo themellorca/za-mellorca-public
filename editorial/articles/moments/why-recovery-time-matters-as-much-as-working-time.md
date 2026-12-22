@@ -15,9 +15,13 @@ human_dividend: Presence and time: when evening reports are automated and late e
 trade_off: Some roles need after-hours response; queues and scheduled sending delay replies; automation needs setup; some people prefer evening clearing; recovery also depends on factors outside work.
 epistemic_state: HYPOTHESISED: reasoned from published recovery research, NIOSH guidance on long hours and the WHO description of burn-out, not from measured after-hours work in South African businesses; the worked example is illustrative.
 sources:
-  - https://stacks.cdc.gov/view/cdc/203151 | https://stacks.cdc.gov/view/cdc/203151
-  - https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod2/01.html | https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod2/01.html
-  - https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases | https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
+  - Recovery from Job Stress: The Stressor-Detachment Model as an Integrative Framework | https://stacks.cdc.gov/view/cdc/203151
+  - Module 2. How Shift Work and Long Work Hours Increase Health and Safety Risks - NIOSH - CDC | https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod2/01.html
+  - Burn-out an "occupational phenomenon": International Classification of Diseases | https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
+related:
+  - The Toll of Working in Permanent Catch-Up | /moments/the-toll-of-working-in-permanent-catch-up/
+  - The Weekend Recovery That Gets Cut Short | /moments/the-weekend-recovery-that-gets-cut-short/
+  - Why Security Incidents Carry a Human Cost Too | /moments/the-human-cost-of-a-security-incident-beyond-the-servers/
 summary: Businesses plan working hours but not the hours in between. How automating evening tasks and routing late escalations protects the recovery people need.
 layout: plain
 ---

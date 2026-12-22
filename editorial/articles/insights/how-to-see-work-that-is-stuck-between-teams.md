@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Workflow Design
 sources:
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - How to Route Work to the Right Person Automatically | /insights/how-to-route-work-to-the-right-person-automatically/
+  - How to Design a Service Delivery Workflow | /insights/how-to-design-a-service-delivery-workflow/
+  - What an Operationally Mature Workflow Looks Like | /insights/what-an-operationally-mature-workflow-looks-like/
 summary: Work rarely gets stuck inside a team; it gets stuck in the gap between teams, where nobody is watching. How to make in-between work visible with clear states, work item age, shared queues and a short daily look at what is waiting.
 layout: plain
 ---

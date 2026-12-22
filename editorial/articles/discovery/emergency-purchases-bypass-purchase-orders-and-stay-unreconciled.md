@@ -13,8 +13,12 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Financial controller or head of procurement
 budget_owner: CFO or COO
 sources:
-  - https://www.colorado.edu/controller/2025/03/03/understanding-after-fact-purchases-atfs | https://www.colorado.edu/controller/2025/03/03/understanding-after-fact-purchases-atfs
-  - https://www.sars.gov.za/businesses-and-employers/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+  - Understanding After-the-Fact Purchases | https://www.colorado.edu/controller/2025/03/03/understanding-after-fact-purchases-atfs
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+related:
+  - Supplier performance problems never reach the buyer placing the order | /discovery/supplier-performance-records-never-reach-the-buyer-at-order-time/
+  - Invoice exceptions cannot be traced back to the original request | /discovery/invoice-exceptions-that-cannot-be-traced-to-the-original-request/
+  - Purchases split across cost centres stall because nobody knows who approves | /discovery/purchases-split-across-cost-centres-stall-in-approval/
 summary: Breakdowns and urgent jobs justify skipping the usual steps, but without a route back the invoices sit in suspense. How to design an emergency purchasing path.
 layout: plain
 ---

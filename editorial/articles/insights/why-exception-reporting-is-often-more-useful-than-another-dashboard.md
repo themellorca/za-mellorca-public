@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Reporting and Decision-Making
 sources:
-  - https://learn.microsoft.com/en-us/power-bi/create-reports/service-set-data-alerts | https://learn.microsoft.com/en-us/power-bi/create-reports/service-set-data-alerts
-  - https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction | https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction
-  - https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/control-charts/supporting-topics/basics/using-control-charts-to-detect-variation-in-a-process/ | https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/control-charts/supporting-topics/basics/using-control-charts-to-detect-variation-in-a-process/
+  - Set data alerts in the Power BI service - Power BI | https://learn.microsoft.com/en-us/power-bi/create-reports/service-set-data-alerts
+  - What is Fabric Activator? - Microsoft Fabric | https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction
+  - Using control charts to detect common-cause variation and special-cause variation - Minitab | https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/control-charts/supporting-topics/basics/using-control-charts-to-detect-variation-in-a-process/
+related:
+  - How to Turn Operational Data Into Management Decisions | /insights/how-to-turn-operational-data-into-management-decisions/
+  - How to Create Visibility Without Micromanaging People | /insights/how-to-create-visibility-without-micromanaging-people/
+  - How to Design Leading Indicators Instead of Only Lagging Reports | /insights/how-to-design-leading-indicators-instead-of-only-lagging-reports/
 summary: Dashboards wait to be read; exception reports arrive when something needs a decision. When to use each, how to set thresholds that do not cry wolf, and how to route exceptions to an owner.
 layout: plain
 ---

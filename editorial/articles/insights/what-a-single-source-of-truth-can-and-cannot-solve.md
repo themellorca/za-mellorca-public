@@ -10,8 +10,12 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Data Management
 sources:
-  - https://learn.microsoft.com/en-us/purview/data-governance-master-data-management | https://learn.microsoft.com/en-us/purview/data-governance-master-data-management
-  - https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide | https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide
+  - Master Data Management in Microsoft Purview | https://learn.microsoft.com/en-us/purview/data-governance-master-data-management
+  - Implementing a data quality action plan | https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan/data-quality-action-plan-implementation-guide
+related:
+  - How to Make Business Data Reusable Across Systems | /insights/how-to-make-business-data-reusable-across-systems/
+  - How to Choose Where Business Data Should Live | /insights/how-to-choose-where-business-data-should-live/
+  - Why Data Governance Does Not Have to Become Bureaucracy | /insights/why-data-governance-does-not-have-to-become-bureaucracy/
 summary: An agreed authoritative record removes duplicate entry and conflicting figures, but it will not fix unclear definitions, poor processes or missing ownership. Here is where the line falls.
 layout: plain
 ---

@@ -10,8 +10,12 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Process Improvement
 sources:
-  - https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/ | https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/
-  - https://www.lean.org/lexicon-terms/muda/ | https://www.lean.org/lexicon-terms/muda/
+  - What are throughput yield (YTP) and rolled throughput yield (YRT)? - Minitab | https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/
+  - Muda, Mura, Muri - Get a Quick Introduction - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/muda/
+related:
+  - How to Measure Handoff Quality | /insights/how-to-measure-handoff-quality/
+  - How to Measure the Cost of Operational Friction | /insights/how-to-measure-the-cost-of-operational-friction/
+  - How to Measure Process Cycle Time | /insights/how-to-measure-process-cycle-time/
 summary: A practical method for counting work that has to be done twice: defining a rework event, first-pass yield per step, rolled yield across a process, and turning the numbers into hours and rand.
 layout: plain
 ---

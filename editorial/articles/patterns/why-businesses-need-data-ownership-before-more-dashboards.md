@@ -14,8 +14,12 @@ observable_condition: The business keeps adding dashboards, yet they disagree wi
 primary_identification: Reporting investment ahead of data ownership: no named business owner is accountable for each core data set, its definitions and its quality.
 commercial_value_dimensions: Decision quality, management time, return on reporting investment and accountability
 sources:
-  - https://learn.microsoft.com/en-us/purview/data-governance-overview | https://learn.microsoft.com/en-us/purview/data-governance-overview
-  - https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-endorse-content | https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-endorse-content
+  - Learn about data governance with Microsoft Purview | https://learn.microsoft.com/en-us/purview/data-governance-overview
+  - Endorse your content - Power BI | https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-endorse-content
+related:
+  - The Pattern Behind Conflicting Customer Records | /patterns/the-pattern-behind-conflicting-customer-records/
+  - When Manual Data Cleaning Becomes a Permanent Role | /patterns/when-manual-data-cleaning-becomes-a-permanent-role/
+  - Why Data Standards Become Commercial Infrastructure | /patterns/why-data-standards-become-commercial-infrastructure/
 summary: A growing set of dashboards that disagree with each other is rarely a reporting problem. Until someone is accountable for each core data set and its definitions, every new screen adds another opinion.
 layout: plain
 ---

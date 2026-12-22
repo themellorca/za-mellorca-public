@@ -10,10 +10,14 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Reporting and Decision-Making
 sources:
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
-  - https://popia.co.za/section-10-minimality/ | https://popia.co.za/section-10-minimality/
-  - https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/privacy-settings | https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/privacy-settings
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+  - Section 10 Minimality - POPIA | https://popia.co.za/section-10-minimality/
+  - Customize Viva Insights privacy settings | https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/privacy-settings
+related:
+  - Why Exception Reporting Is Often More Useful Than Another Dashboard | /insights/why-exception-reporting-is-often-more-useful-than-another-dashboard/
+  - How to Turn Operational Data Into Management Decisions | /insights/how-to-turn-operational-data-into-management-decisions/
+  - How to Design Leading Indicators Instead of Only Lagging Reports | /insights/how-to-design-leading-indicators-instead-of-only-lagging-reports/
 summary: Managers need to know how work is going; staff need room to do it. How to design visibility around the work rather than the worker, with team-level measures, agreed thresholds and minimal personal data.
 layout: plain
 ---

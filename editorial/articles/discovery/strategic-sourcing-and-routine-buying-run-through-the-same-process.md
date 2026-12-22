@@ -14,8 +14,12 @@ problem_owner: Procurement manager or financial manager
 budget_owner: CFO or COO
 sources:
   - https://archive.treasury.gov.za/espf/LinkedDocuments/S1%281.1.3%29%20SPF%20GPG%20-%20Prioritisation.pdf | https://archive.treasury.gov.za/espf/LinkedDocuments/S1%281.1.3%29%20SPF%20GPG%20-%20Prioritisation.pdf
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/tasks/set-up-procurement-category-hierarchy | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/tasks/set-up-procurement-category-hierarchy
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs
+  - Set up a procurement category hierarchy - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/tasks/set-up-procurement-category-hierarchy
+  - Procurement catalogs overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs
+related:
+  - Supplier performance problems never reach the buyer placing the order | /discovery/supplier-performance-records-never-reach-the-buyer-at-order-time/
+  - Catalogue purchases follow rules while everything else is bought ad hoc | /discovery/catalogue-and-free-text-purchases-follow-different-approval-rules/
+  - Suppliers start work before onboarding checks are finished | /discovery/suppliers-start-work-before-onboarding-checks-are-finished/
 summary: Buyers chase quotes for cleaning stock while critical single-source contracts renew unreviewed. How to classify spend, pick strategic categories and lighten routine buying.
 layout: plain
 ---

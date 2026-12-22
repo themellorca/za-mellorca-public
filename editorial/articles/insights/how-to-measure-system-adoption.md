@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Systems Implementation
 sources:
-  - https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-maturity-levels | https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-maturity-levels
-  - https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-data-culture | https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-data-culture
-  - https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+  - Microsoft Fabric adoption roadmap maturity levels - Power BI | https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-maturity-levels
+  - Microsoft Fabric adoption roadmap: Data culture - Power BI | https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-data-culture
+  - How to set performance metrics for your service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+related:
+  - What Belongs in an Implementation Plan | /insights/the-parts-of-a-sound-systems-implementation-plan/
+  - How to Migrate Systems in Stages | /insights/how-to-migrate-systems-in-stages/
+  - What to Test Before a New System Goes Live | /insights/what-to-test-before-a-new-system-goes-live/
 summary: Logins and licence counts say little about whether a new system is really used. Five layers of adoption measurement, the warning signs to watch for, and how to act on what you find.
 layout: plain
 ---

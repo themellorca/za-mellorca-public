@@ -15,9 +15,13 @@ human_dividend: Predictability: when close calls are captured quickly and visibl
 trade_off: More reports need reviewer time or the system loses credibility; anonymous reports are hard to follow up; phones may be restricted on site; some reports will be trivial; forms cannot create trust on their own.
 epistemic_state: HYPOTHESISED: reasoned from OSHA and HSE guidance on incident investigation and human failure and the purpose of South Africa's OHS Act, not from measured near-miss reporting rates in South African workplaces; the worked example is illustrative.
 sources:
-  - https://www.osha.gov/incident-investigation | https://www.osha.gov/incident-investigation
-  - https://www.hse.gov.uk/humanfactors/topics/humanfail.htm | https://www.hse.gov.uk/humanfactors/topics/humanfail.htm
-  - https://www.gov.za/documents/occupational-health-and-safety-act | https://www.gov.za/documents/occupational-health-and-safety-act
+  - Incident Investigation - Overview - Occupational Safety and Health Administration | https://www.osha.gov/incident-investigation
+  - Managing human failures: Overview - HSE | https://www.hse.gov.uk/humanfactors/topics/humanfail.htm
+  - Occupational Health and Safety Act 85 of 1993 - South African Government | https://www.gov.za/documents/occupational-health-and-safety-act
+related:
+  - When Being On-Call Means Never Quite Resting | /moments/when-being-on-call-means-never-quite-resting/
+  - The Health Clinic Where Scheduling Chaos Reaches Patients | /moments/the-health-clinic-where-scheduling-chaos-reaches-patients/
+  - The sleep lost over a system nobody else understands | /moments/the-sleep-lost-over-a-system-only-one-person-understands/
 summary: Close calls go unrecorded when forms are slow, locked away or blame-laden. How a one-minute capture route, a named reviewer and visible follow-up keep the lessons.
 layout: plain
 ---

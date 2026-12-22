@@ -15,9 +15,13 @@ human_dividend: Time and predictability: when requests sit in one queue, recurri
 trade_off: Setting up queues and automation takes time a behind team lacks; responsiveness may dip during change; response targets may disappoint customers; workload measures can feel like surveillance; adding people costs money.
 epistemic_state: HYPOTHESISED: reasoned from WHO guidance on burn-out and psychosocial risks and EU-OSHA recovery guidance, not from measured workload or backlog data in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases | https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://oshwiki.osha.europa.eu/en/themes/detachment-and-recovery-after-work-overview | https://oshwiki.osha.europa.eu/en/themes/detachment-and-recovery-after-work-overview
+  - Burn-out an "occupational phenomenon": International Classification of Diseases | https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Detachment and recovery after work: An overview - OSHwiki - European Agency for Safety and Health at Work | https://oshwiki.osha.europa.eu/en/themes/detachment-and-recovery-after-work-overview
+related:
+  - Why Recovery Time Matters as Much as Working Time | /moments/why-recovery-time-matters-as-much-as-working-time/
+  - When a Single Point of Failure Is a Person's Health | /moments/when-a-single-point-of-failure-is-a-persons-health/
+  - Why Clear Escalation Paths Protect People | /moments/why-clear-escalation-paths-protect-people/
 summary: When incoming work always outruns capacity, people run to stand still. How one queue, automated routine tasks and honest capacity planning ease the toll.
 layout: plain
 ---

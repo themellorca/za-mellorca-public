@@ -15,9 +15,13 @@ human_dividend: Predictability: when a trained backup, runbooks and shared emerg
 trade_off: Training backups takes scarce time; shared admin access raises security exposure if poorly managed; key people may fear losing value; runbooks age; long absences still disrupt.
 epistemic_state: HYPOTHESISED: reasoned from the Basic Conditions of Employment Act framework, WHO guidance on psychosocial risk and vendor emergency access guidance, not from measured health outcomes of key staff in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Manage emergency access admin accounts - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+related:
+  - The Mental Load of Remembering Every Deadline | /moments/the-mental-load-of-remembering-every-deadline/
+  - The Toll of Working in Permanent Catch-Up | /moments/the-toll-of-working-in-permanent-catch-up/
+  - The Small Business Owner Carrying Risk Alone | /moments/the-small-business-owner-carrying-risk-alone/
 summary: When only one person can run a key system, their surgery waits for year end. How backups, runbooks and shared access let indispensable people be unwell.
 layout: plain
 ---

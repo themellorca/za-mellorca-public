@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: Infrastructure and hosted services are not monitored, so the business learns about outages, slowdowns and capacity problems from staff and customers
 primary_cost_mechanism: Longer outages because detection waits for a complaint, preventable incidents from unseen capacity and expiry warnings, extra support hours spent reconstructing what happened, and customer service time spent handling the fallout
 sources:
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
-  - https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries.html | https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries.html
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Synthetic monitoring (canaries) - Amazon CloudWatch | https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries.html
+related:
+  - Undocumented Servers and Cloud Systems: The Cost of Slow Fixes and Risky Changes | /impact/undocumented-server-hosting-cloud-architecture-slow-troubleshooting-risky-change-cost/
+  - Connected but Undocumented: The Cost of Integrations Only One Person Understands | /impact/system-connections-undocumented-maintenance-outages-individual-dependency-cost/
+  - When Only One Technician Knows: The Cost of Undocumented IT Support | /impact/it-support-knowledge-one-technician-undocumented-continuity-risk-cost/
 summary: When servers, websites and hosted systems are not monitored, the first sign of trouble is a complaint. Outages run longer, warnings that could have prevented them go unseen, and support and service teams absorb the clean-up.
 layout: plain
 ---

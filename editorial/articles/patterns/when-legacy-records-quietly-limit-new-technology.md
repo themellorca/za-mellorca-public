@@ -14,9 +14,13 @@ observable_condition: A new system or feature cannot be fully used, or its migra
 primary_identification: Legacy records constraining new capability: years of records captured under looser rules were never cleaned, split or retired before new technology was adopted.
 commercial_value_dimensions: Return on technology investment, speed, customer experience and risk
 sources:
-  - https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer | https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer
-  - https://popia.co.za/section-14-retention-and-restriction-of-records/ | https://popia.co.za/section-14-retention-and-restriction-of-records/
-  - https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-fields | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-fields
+  - Anti-Corruption Layer Pattern - Azure Architecture Center | https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer
+  - Section 14 Retention and restriction of records - POPIA | https://popia.co.za/section-14-retention-and-restriction-of-records/
+  - Column data types in Microsoft Dataverse - Power Apps | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-fields
+related:
+  - The Cost of Free-Text Data in Structured Processes | /patterns/the-cost-of-free-text-fields-in-structured-business-processes/
+  - Why Staff Create Their Own Lists Because They Distrust the System | /patterns/why-staff-create-their-own-lists-because-they-distrust-the-system/
+  - The Pattern Behind Conflicting Customer Records | /patterns/the-pattern-behind-conflicting-customer-records/
 summary: Years of combined fields, notes typed into phone numbers, reused codes and inactive accounts mean a modern platform cannot deliver the features it was bought for, and migrations keep slipping.
 layout: plain
 ---

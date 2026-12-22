@@ -13,9 +13,13 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit manager or debtors lead
 budget_owner: Financial director or CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/ui-how-add-link-to-record | https://learn.microsoft.com/en-us/dynamics365/business-central/ui-how-add-link-to-record
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
-  - https://support.zendesk.com/hc/en-us/articles/4408827693594 | https://support.zendesk.com/hc/en-us/articles/4408827693594
+  - Manage Attachments, Links, and Notes on Cards and Documents - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/ui-how-add-link-to-record
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - Metrics and attributes for Zendesk Support | https://support.zendesk.com/hc/en-us/articles/4408827693594
+related:
+  - Why your debtors report is still stitched together from several exports | /discovery/receivables-reporting-assembled-from-multiple-exports/
+  - Payment reminders are still sent by hand from individual inboxes | /discovery/payment-reminders-sent-manually-from-individual-inboxes/
+  - Promise-to-pay dates written in notes instead of structured fields | /discovery/promise-to-pay-dates-written-in-notes-instead-of-structured-fields/
 summary: A dispute marked resolved comes back months later and nobody can show what was agreed. How a short closure record on the invoice keeps billing disputes closed.
 layout: plain
 ---

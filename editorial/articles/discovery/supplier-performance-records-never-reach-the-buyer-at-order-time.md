@@ -13,8 +13,12 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Procurement manager, with operations and quality managers
 budget_owner: COO or operations director
 sources:
-  - https://learn.microsoft.com/en-us/training/modules/configure-perform-procure-purchase-dyn365-supply-chain-mgmt/5-put-on-hold | https://learn.microsoft.com/en-us/training/modules/configure-perform-procure-purchase-dyn365-supply-chain-mgmt/5-put-on-hold
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/source-to-pay-manage-vendor-relationships-overview | https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/source-to-pay-manage-vendor-relationships-overview
+  - Evaluate a vendor and put a vendor on hold - Training | https://learn.microsoft.com/en-us/training/modules/configure-perform-procure-purchase-dyn365-supply-chain-mgmt/5-put-on-hold
+  - Manage supplier relationships overview - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/source-to-pay-manage-vendor-relationships-overview
+related:
+  - Emergency purchases that skip the order process and are never reconciled | /discovery/emergency-purchases-bypass-purchase-orders-and-stay-unreconciled/
+  - Invoice exceptions cannot be traced back to the original request | /discovery/invoice-exceptions-that-cannot-be-traced-to-the-original-request/
+  - When procurement treats strategic sourcing and routine buying the same | /discovery/strategic-sourcing-and-routine-buying-run-through-the-same-process/
 summary: Late deliveries and quality rejections sit in team spreadsheets while buyers choose on price. How to agree supplier measures, feed them from receiving and show them at ordering.
 layout: plain
 ---

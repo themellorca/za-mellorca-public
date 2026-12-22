@@ -15,8 +15,12 @@ human_dividend: Predictability: when employees can update their own contacts, ar
 trade_off: Self-service tools cost money and not everyone has a device; wider access to personal information needs limits; reminders can feel like nagging; some people prefer not to name anyone; records cannot remove the shock of an emergency.
 epistemic_state: HYPOTHESISED: reasoned from the Occupational Health and Safety Act framework, the POPIA conditions on minimality and information quality and HSE guidance on testing contact systems, not from measured record accuracy in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/occupational-health-and-safety-act | https://www.gov.za/documents/occupational-health-and-safety-act
-  - https://www.hse.gov.uk/lone-working/employer/training-supervision-monitoring.htm | https://www.hse.gov.uk/lone-working/employer/training-supervision-monitoring.htm
+  - Occupational Health and Safety Act 85 of 1993 - South African Government | https://www.gov.za/documents/occupational-health-and-safety-act
+  - Lone working: Protect those working alone - HSE | https://www.hse.gov.uk/lone-working/employer/training-supervision-monitoring.htm
+related:
+  - When Vehicle Logs and Driver Hours Live on Paper | /moments/when-vehicle-logs-and-driver-hours-live-on-paper/
+  - The Physical Toll of Doing a Machine's Repetitive Work | /moments/the-physical-toll-of-doing-repetitive-work-a-machine-could-do/
+  - The Pharmacist Double-Checking Because the Systems Disagree | /moments/the-pharmacist-double-checking-because-the-systems-disagree/
 summary: Old contact forms fail exactly when someone is hurt at work. How self-service updates, regular prompts and reachable records help families hear in time.
 layout: plain
 ---

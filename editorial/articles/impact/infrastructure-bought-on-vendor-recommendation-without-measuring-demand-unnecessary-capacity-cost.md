@@ -13,8 +13,12 @@ commercial_domain: Digital Infrastructure
 primary_pain: Servers, storage and hosting plans are bought according to supplier recommendations and rules of thumb, without measuring how much capacity the business actually uses
 primary_cost_mechanism: Capital tied up in idle equipment, support, licensing, backup and power costs that scale with oversized specifications, monthly cloud charges for larger sizes than needed, and lock-in that delays cheaper alternatives
 sources:
-  - https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html | https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html
-  - https://learn.microsoft.com/en-us/azure/advisor/advisor-cost-recommendations | https://learn.microsoft.com/en-us/azure/advisor/advisor-cost-recommendations
+  - What is AWS Compute Optimizer? - AWS Compute Optimizer | https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html
+  - Optimize virtual machine (VM) or virtual machine scale set (VMSS) spend by resizing or shutting down underutilized instances - Azure Advisor | https://learn.microsoft.com/en-us/azure/advisor/advisor-cost-recommendations
+related:
+  - Automatic software renewals: The cost of paying for yesterday's requirements | /impact/automatic-software-renewals-without-value-review-cost/
+  - Is Owning Your Servers Really Cheaper? The Cost of Never Comparing | /impact/on-premises-ownership-assumed-cheaper-no-cost-comparison-financial-risk/
+  - Infrastructure Only One Supplier Understands: The Cost of Dependency | /impact/infrastructure-only-one-supplier-understands-dependency-negotiating-power-cost/
 summary: Servers, storage and hosting plans are often sized from rules of thumb in a supplier's quote rather than from what the business actually uses. Years of capital, licences and support are then spent on capacity that sits idle.
 layout: plain
 ---

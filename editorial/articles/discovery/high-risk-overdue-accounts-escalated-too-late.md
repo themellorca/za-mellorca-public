@@ -13,9 +13,13 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit manager or credit control lead
 budget_owner: Financial director or CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - Set Up Reminder Terms and Levels - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
   - https://www.gov.za/sites/default/files/gcis_document/201505/act-68-1969.pdf | https://www.gov.za/sites/default/files/gcis_document/201505/act-68-1969.pdf
+related:
+  - Why credit notes take too long to reach the people chasing payment | /discovery/why-credit-notes-take-too-long-to-reach-the-people-chasing-payment/
+  - Payment reminders are still sent by hand from individual inboxes | /discovery/payment-reminders-sent-manually-from-individual-inboxes/
+  - Large invoices are chased the same way as routine ones, and arrive late | /discovery/large-invoices-chased-the-same-way-as-routine-ones/
 summary: Age-based reminder sequences treat a deteriorating customer like a slow payer. How to add behaviour-based risk signals, an escalation ladder and owners with time limits.
 layout: plain
 ---

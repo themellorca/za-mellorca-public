@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: Business-critical services run on infrastructure with no agreed, measured targets for availability or response time, so nobody can be held responsible when they fall short
 primary_cost_mechanism: Recurring lost orders and productivity from unresolved slowdowns and outages, reliability spending driven by the last incident rather than need, management time lost to supplier blame disputes, and weak negotiating positions at contract renewal
 sources:
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/metrics | https://learn.microsoft.com/en-us/azure/well-architected/reliability/metrics
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+  - Architecture strategies for defining reliability targets - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/metrics
+related:
+  - The Outage Nobody Rehearsed: The Cost of Improvising When Systems Go Down | /impact/never-practising-technology-outage-operations-confusion-prolonged-interruption-cost/
+  - Backups nobody has tested: The cost when recovery fails | /impact/backups-never-tested-restore-financial-cost/
+  - How long until we are back? The cost of not knowing your recovery time | /impact/not-knowing-recovery-time-after-major-outage-unplanned-downtime-cost/
 summary: If nobody has defined how available and how fast a business-critical system must be, slowdowns and outages cannot be challenged, reliability spending is guesswork, and supplier conversations become arguments about blame.
 layout: plain
 ---

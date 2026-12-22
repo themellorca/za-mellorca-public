@@ -15,8 +15,12 @@ human_dividend: Predictability: when payment changes always need a call-back and
 trade_off: Call-backs and dual approval slow payments; multi-factor sign-in adds steps and needs a lost-phone plan; filtering can block genuine mail; a blame-free culture can feel lax to some owners; no defence stops every attack.
 epistemic_state: HYPOTHESISED: reasoned from NCSC phishing guidance, FBI IC3 business email compromise data and the POPIA security safeguards framework, not from measured phishing outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.ncsc.gov.uk/guidance/phishing | https://www.ncsc.gov.uk/guidance/phishing
-  - https://www.ic3.gov/PSA/2024/PSA240911 | https://www.ic3.gov/PSA/2024/PSA240911
+  - Phishing attacks: defending your organisation | https://www.ncsc.gov.uk/guidance/phishing
+  - Internet Crime Complaint Center (IC3) - Business Email Compromise: The $55 Billion Scam | https://www.ic3.gov/PSA/2024/PSA240911
+related:
+  - The sleep lost over a system nobody else understands | /moments/the-sleep-lost-over-a-system-only-one-person-understands/
+  - The Mental Load of Remembering Every Deadline | /moments/the-mental-load-of-remembering-every-deadline/
+  - The Pharmacist Double-Checking Because the Systems Disagree | /moments/the-pharmacist-double-checking-because-the-systems-disagree/
 summary: Training asks staff to spot every scam, then blames them when one gets through. How call-backs, dual approval and easy reporting share the load.
 layout: plain
 ---

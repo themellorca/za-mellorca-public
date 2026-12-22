@@ -14,8 +14,12 @@ observable_condition: Unusual or historical questions about customers, suppliers
 primary_identification: Institutional memory concentrated in tenure: decisions, exceptions and lessons are recorded without reasons or not at all, so context accumulates in long-serving staff rather than in systems.
 commercial_value_dimensions: Operational continuity, risk of repeated mistakes, customer retention and growth capacity
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/task-mining-overview | https://learn.microsoft.com/en-us/power-automate/task-mining-overview
-  - https://www.lean.org/lexicon-terms/standardized-work/ | https://www.lean.org/lexicon-terms/standardized-work/
+  - Overview of task mining - Power Automate | https://learn.microsoft.com/en-us/power-automate/task-mining-overview
+  - Standardized Work - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/standardized-work/
+related:
+  - When Customer Information Lives Inside Email Threads | /patterns/when-customer-information-lives-inside-email-threads/
+  - Why Procedure Knowledge Disappears When Someone Leaves | /patterns/why-procedure-knowledge-disappears-when-someone-leaves/
+  - Why Shared Drives Become Digital Filing Cabinets Nobody Understands | /patterns/why-shared-drives-become-digital-filing-cabinets-nobody-understands/
 summary: Some businesses quietly rely on a few veterans for the reasons behind decisions, special arrangements and past lessons. Here is how to capture that context before it walks out.
 layout: plain
 ---

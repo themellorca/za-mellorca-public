@@ -15,9 +15,13 @@ human_dividend: Attention: fewer movements, switches and lost work let the clerk
 trade_off: Removing retyping needs supplier cooperation or new tools; longer timeouts may conflict with security; rotation needs cross-training; software changes add to, rather than replace, furniture, eye care and breaks.
 epistemic_state: HYPOTHESISED: reasoned from HSE display screen equipment guidance and South Africa's ergonomics regulations as described by government, not from measured injury or fatigue rates in South African finance teams; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/msd/dse/ | https://www.hse.gov.uk/msd/dse/
-  - https://www.hse.gov.uk/msd/dse/work-routine.htm | https://www.hse.gov.uk/msd/dse/work-routine.htm
-  - https://www.gov.za/news/media-statements/minister-thulas-nxesi-launches-ergonomics-regulations-designed-eliminate | https://www.gov.za/news/media-statements/minister-thulas-nxesi-launches-ergonomics-regulations-designed-eliminate
+  - Working safely with display screen equipment - HSE | https://www.hse.gov.uk/msd/dse/
+  - Working safely with display screen equipment - HSE | https://www.hse.gov.uk/msd/dse/work-routine.htm
+  - Minister Thulas Nxesi launches Ergonomics Regulations designed to eliminate occupational hazards - South African Government | https://www.gov.za/news/media-statements/minister-thulas-nxesi-launches-ergonomics-regulations-designed-eliminate
+related:
+  - When Vehicle Logs and Driver Hours Live on Paper | /moments/when-vehicle-logs-and-driver-hours-live-on-paper/
+  - Why Security Incidents Carry a Human Cost Too | /moments/the-human-cost-of-a-security-incident-beyond-the-servers/
+  - When Unsafe Shortcuts Are Built Into the Workflow | /moments/when-unsafe-shortcuts-are-built-into-the-finance-workflow/
 summary: New chairs help, but clicks, retyping, small text and timeouts shape a finance clerk's day. Why workstation reviews should look at screens and workflow too.
 layout: plain
 ---

@@ -15,8 +15,12 @@ human_dividend: Predictability: when key systems have measured reliability targe
 trade_off: Monitoring needs setup and an owner; pausing features to fix reliability can frustrate growth plans; over-strict targets lead to over-engineering; alerts can become noise; some manual checks stay sensible.
 epistemic_state: HYPOTHESISED: reasoned from published reliability engineering practice and WHO guidance on psychosocial risks, not from measured system failure rates or staff wellbeing data in South African businesses; the worked example is illustrative.
 sources:
-  - https://sre.google/sre-book/embracing-risk/ | https://sre.google/sre-book/embracing-risk/
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Google SRE - Embracing risk and reliability engineering book | https://sre.google/sre-book/embracing-risk/
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - Why Security Incidents Carry a Human Cost Too | /moments/the-human-cost-of-a-security-incident-beyond-the-servers/
+  - When Being On-Call Means Never Quite Resting | /moments/when-being-on-call-means-never-quite-resting/
+  - The Anxiety of a Payment Run That Might Fail | /moments/the-anxiety-of-a-payment-run-that-might-fail/
 summary: When stock syncs fail and orders vanish, staff break promises they never made. How measured reliability targets give front-line people their confidence back.
 layout: plain
 ---

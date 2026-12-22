@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Process Improvement
 sources:
-  - https://www.lean.org/lexicon-terms/muda/ | https://www.lean.org/lexicon-terms/muda/
-  - https://hbr.org/2004/11/time-driven-activity-based-costing | https://hbr.org/2004/11/time-driven-activity-based-costing
-  - https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction | https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction
+  - Muda, Mura, Muri - Get a Quick Introduction - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/muda/
+  - Time-Driven Activity-Based Costing | https://hbr.org/2004/11/time-driven-activity-based-costing
+  - Measuring cost per transaction | https://www.gov.uk/service-manual/measuring-success/measuring-cost-per-transaction
+related:
+  - How to Measure Rework | /insights/how-to-measure-rework/
+  - How to Measure Handoff Quality | /insights/how-to-measure-handoff-quality/
+  - How to Prioritise Operational Improvements Month by Month | /insights/how-to-prioritise-operational-improvements-month-by-month/
 summary: Searching, chasing, re-keying and waiting rarely appear in the accounts. A step-by-step costing method using time sampling, unit times and cost per completed transaction, with an example.
 layout: plain
 ---

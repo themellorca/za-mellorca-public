@@ -14,9 +14,13 @@ observable_condition: The same sensitive information is restricted in its home s
 primary_identification: Inconsistent access across systems: permissions are designed per application rather than per role and data type, with no cross-system view or review.
 commercial_value_dimensions: Risk, compliance, staff trust and operational control
 sources:
-  - https://csrc.nist.gov/glossary/term/least_privilege | https://csrc.nist.gov/glossary/term/least_privilege
-  - https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - least privilege - Glossary - CSRC | https://csrc.nist.gov/glossary/term/least_privilege
+  - What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - When nobody knows which system holds the correct data | /patterns/when-nobody-knows-which-system-holds-the-correct-data/
+  - The Pattern Behind Conflicting Customer Records | /patterns/the-pattern-behind-conflicting-customer-records/
+  - Why Integration Can Spread Bad Data Faster | /patterns/why-integration-can-spread-bad-data-faster/
 summary: Salaries are locked down in payroll but sit in an open shared folder; customer balances are restricted in accounting while anyone can export the contact list elsewhere. Gaps between systems undo the controls within them.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Process Improvement
 sources:
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
-  - https://www.lean.org/lexicon-terms/visual-management/ | https://www.lean.org/lexicon-terms/visual-management/
-  - https://www.lean.org/lexicon-terms/andon/ | https://www.lean.org/lexicon-terms/andon/
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Visual Management - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/visual-management/
+  - Andon - What Is It? - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/andon/
+related:
+  - How to Measure Rework | /insights/how-to-measure-rework/
+  - Why Hiring More People Does Not Fix Broken Operations | /insights/why-hiring-more-people-does-not-fix-broken-operations-diagnose-before-you-add-headcount/
+  - How to Redesign a Process Without Stopping the Business | /insights/how-to-redesign-a-process-without-stopping-the-business/
 summary: Hidden queues in inboxes, CRMs and approval lists reach customers as missed promises. Track oldest-item age, arrivals versus completions, rework and load per person, with agreed thresholds.
 layout: plain
 ---

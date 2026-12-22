@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Processes are automated end to end so that consequential decisions which still need human context are made by rules that cannot see it
 primary_cost_mechanism: Lost customers and margin from wrong holds, rejections and cancellations, reversal and repair labour, errors repeated at scale until noticed, and dispute and regulatory exposure for decisions about individuals
 sources:
-  - https://airc.nist.gov/airmf-resources/playbook/map/ | https://airc.nist.gov/airmf-resources/playbook/map/
-  - https://popia.co.za/section-71-automated-decision-making/ | https://popia.co.za/section-71-automated-decision-making/
+  - Map - AIRC | https://airc.nist.gov/airmf-resources/playbook/map/
+  - Section 71 Automated decision making - POPIA | https://popia.co.za/section-71-automated-decision-making/
+related:
+  - Automated Messages That Ignore the Exceptions: The Cost of Tone-Deaf Automation | /impact/automated-customer-communication-without-exception-handling-bad-experience-revenue-cost/
+  - Export, Fix, Import: The Hidden Cost of Spreadsheets Connecting Core Systems | /impact/spreadsheet-exports-imports-connecting-core-systems-manual-integration-cost/
+  - Two Hours of Checking Every Morning: The Cost of Manual Monitoring Work | /impact/manual-checks-reconciliations-notifications-not-automated-monitoring-labour-cost/
 summary: Automated holds, rejections and cancellations save time on ordinary cases. When the human review step is removed entirely, the cases that needed context are decided by a rule that cannot see it.
 layout: plain
 ---

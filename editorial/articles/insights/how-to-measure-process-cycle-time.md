@@ -10,9 +10,13 @@ published_date: 2026-12-22
 updated_date: 2026-12-22
 eyebrow: Process Improvement
 sources:
-  - https://www.lean.org/lexicon-terms/cycle-time/ | https://www.lean.org/lexicon-terms/cycle-time/
-  - https://learn.microsoft.com/en-us/azure/devops/report/dashboards/cycle-time-and-lead-time | https://learn.microsoft.com/en-us/azure/devops/report/dashboards/cycle-time-and-lead-time
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
+  - Cycle Time - How to Calculate It - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/cycle-time/
+  - Configure lead time and cycle time widgets - Azure DevOps | https://learn.microsoft.com/en-us/azure/devops/report/dashboards/cycle-time-and-lead-time
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+related:
+  - How to Measure Handoff Quality | /insights/how-to-measure-handoff-quality/
+  - How to Measure Rework | /insights/how-to-measure-rework/
+  - How to Find Steps That Exist Only Because the System Is Bad | /insights/how-to-find-steps-that-exist-only-because-the-system-is-bad/
 summary: Cycle time tells you how long work really takes from start to finish, but only if start and finish are defined clearly and the numbers are read properly. How to define, calculate and interpret cycle time for business processes, and what to do with the results.
 layout: plain
 ---

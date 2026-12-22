@@ -13,9 +13,13 @@ problem_domain: Identity & Access Lifecycle
 problem_owner: Head of IT or IT security lead
 budget_owner: Chief information officer, or managing or financial director in smaller businesses
 sources:
-  - https://www.ncsc.gov.uk/collection/secure-system-administration/use-privileged-access-management | https://www.ncsc.gov.uk/collection/secure-system-administration/use-privileged-access-management
-  - https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure | https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure
+  - Use privileged access management | https://www.ncsc.gov.uk/collection/secure-system-administration/use-privileged-access-management
+  - What is Privileged Identity Management? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf
+related:
+  - Temporary elevated access that quietly becomes permanent | /discovery/temporary-elevated-access-that-quietly-becomes-permanent/
+  - Application access requests are approved differently by every department | /discovery/why-every-department-approves-application-access-differently/
+  - Service accounts nobody owns: who answers for the logins your systems use? | /discovery/service-accounts-with-no-business-owner/
 summary: A quick message gets someone admin rights on the server, and nobody removes them. How to give urgent privileged access a fast, time-limited route with approval and a record.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: Nobody has a current description of how the business's servers, hosting and cloud services are built and connected, so faults are diagnosed by trial and error and changes break things unexpectedly
 primary_cost_mechanism: Extra support hours and staff downtime during every incident, outages caused by changes to undocumented dependencies, postponed improvements that keep costly infrastructure in place, and repeated discovery fees whenever a provider or technician changes
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html
-  - https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record | https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record
+  - OPS07-BP03 Use runbooks to perform procedures - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html
+  - Maintain an architecture decision record (ADR) - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record
+related:
+  - Change One System, Break Three Others: The Cost of Undocumented Dependencies | /impact/changing-one-application-breaks-other-processes-undocumented-dependency-cost/
+  - When Only Your IT Supplier Knows How Things Work: The Cost of Lock-In | /impact/technology-knowledge-held-only-by-outside-provider-supplier-lock-in-cost/
+  - Finding Out About Outages From Customers: The Cost of Reactive IT Operations | /impact/infrastructure-not-monitored-users-report-outages-reactive-operations-downtime-cost/
 summary: When nobody has written down how servers, hosting and cloud services fit together, every fault starts with detective work and every change is a gamble. The cost shows up as longer outages, reversed changes and improvements nobody dares to make.
 layout: plain
 ---

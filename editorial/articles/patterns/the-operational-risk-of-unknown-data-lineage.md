@@ -14,8 +14,12 @@ observable_condition: When a key management figure looks wrong, it takes days to
 primary_identification: Unknown data lineage: the path from source systems through exports and transformations to reports is undocumented and unowned.
 commercial_value_dimensions: Decision quality, risk, management time and resilience
 sources:
-  - https://csrc.nist.gov/glossary/term/provenance | https://csrc.nist.gov/glossary/term/provenance
-  - https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-data-lineage | https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-data-lineage
+  - provenance - Glossary - CSRC | https://csrc.nist.gov/glossary/term/provenance
+  - Data lineage - Power BI | https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-data-lineage
+related:
+  - When Manual Data Cleaning Becomes a Permanent Role | /patterns/when-manual-data-cleaning-becomes-a-permanent-role/
+  - When poor data quality becomes an automation failure | /patterns/when-poor-data-quality-becomes-an-automation-failure/
+  - When nobody knows which system holds the correct data | /patterns/when-nobody-knows-which-system-holds-the-correct-data/
 summary: When nobody can say where a management figure comes from or what happened to it on the way, every surprising number becomes a week-long investigation and every upstream change a hidden risk.
 layout: plain
 ---
