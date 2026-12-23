@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: The business pays for separate workflow, approval and integration platforms whose functions are already available in systems it licenses
 primary_cost_mechanism: Duplicate subscription fees, often priced in US dollars, extra consultant and staff time supporting several platforms, wider security and data protection exposure, and slower troubleshooting of processes split across tools
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/deep-dive-on-specific-license | https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/deep-dive-on-specific-license
-  - https://learn.microsoft.com/en-us/microsoftteams/approval-admin | https://learn.microsoft.com/en-us/microsoftteams/approval-admin
+  - Deep dive on specific licenses - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/deep-dive-on-specific-license
+  - Manage the Approvals app in Microsoft Teams - Microsoft Teams | https://learn.microsoft.com/en-us/microsoftteams/approval-admin
+related:
+  - No Register of What Is Automated: The Hidden Cost of Automation Sprawl | /impact/no-central-register-of-business-automations-automation-sprawl-risk-cost/
+  - Paying to Fix the Same Automation Again: The Cost of Fragile Integrations | /impact/fragile-automations-unstable-interfaces-developer-maintenance-technical-shortcut-cost/
+  - When Business Rules Change but Automations Do Not: The Cost of Outdated Logic | /impact/automations-not-updated-when-business-rules-change-outdated-logic-cost/
 summary: Standalone workflow, approval and integration subscriptions often repeat features already included in a business's productivity suite, accounting or CRM licences, adding fees, support effort and security exposure.
 layout: plain
 ---

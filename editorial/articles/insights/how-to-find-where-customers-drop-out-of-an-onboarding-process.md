@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate | https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate
-  - https://support.google.com/analytics/answer/9327974 | https://support.google.com/analytics/answer/9327974
-  - https://www.gov.uk/service-manual/measuring-success/measuring-user-satisfaction | https://www.gov.uk/service-manual/measuring-success/measuring-user-satisfaction
+  - Measuring completion rate | https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate
+  - [GA4] Funnel exploration - Analytics Help | https://support.google.com/analytics/answer/9327974
+  - Measuring user satisfaction | https://www.gov.uk/service-manual/measuring-success/measuring-user-satisfaction
+related:
+  - How to Track Onboarding Progress Without Chasing People | /insights/how-to-track-onboarding-progress-without-chasing-people/
+  - What to Measure in Customer Onboarding | /insights/what-to-measure-in-customer-onboarding/
+  - How to Capture Customer Requirements Once and Reuse Them | /insights/how-to-capture-customer-requirements-once-and-reuse-them/
 summary: A step-by-step method for locating the exact points where new customers stall or give up during setup, using stage data, funnel analysis, stalled-case reviews and short conversations with the people who left.
 layout: plain
 ---

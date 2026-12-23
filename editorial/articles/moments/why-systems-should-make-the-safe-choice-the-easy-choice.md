@@ -15,9 +15,13 @@ human_dividend: Predictability: when banking changes always follow one form, a c
 trade_off: Call-backs and holding periods slow payments and irritate some suppliers; separation of duties needs two available people; over-engineered controls create new friction that people route around.
 epistemic_state: HYPOTHESISED: reasoned from HSE human factors guidance on errors and violations, the NCSC secure by default principles and FBI IC3 business email compromise data, not from measured control failures in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/humanfactors/topics/humanfail.htm | https://www.hse.gov.uk/humanfactors/topics/humanfail.htm
-  - https://www.ncsc.gov.uk/information/secure-default | https://www.ncsc.gov.uk/information/secure-default
-  - https://www.ic3.gov/PSA/2024/PSA240911 | https://www.ic3.gov/PSA/2024/PSA240911
+  - Managing human failures: Overview - HSE | https://www.hse.gov.uk/humanfactors/topics/humanfail.htm
+  - Secure by Default | https://www.ncsc.gov.uk/information/secure-default
+  - Internet Crime Complaint Center (IC3) - Business Email Compromise: The $55 Billion Scam | https://www.ic3.gov/PSA/2024/PSA240911
+related:
+  - Why Clear Escalation Paths Protect People | /moments/why-clear-escalation-paths-protect-people/
+  - Why Lone Workers Need Systems That Notice | /moments/why-lone-workers-need-systems-that-notice/
+  - Why Predictable Pay Matters to Wellbeing | /moments/why-predictable-pay-matters-to-wellbeing/
 summary: Rules on paper lose to shortcuts on busy days. Designing finance controls as the default route protects people from carrying risk alone and makes work calmer.
 layout: plain
 ---

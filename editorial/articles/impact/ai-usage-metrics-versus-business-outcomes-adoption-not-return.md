@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: AI investments are judged by adoption figures such as active users and prompts submitted, so the business cannot tell whether any process became faster, cheaper or more accurate
 primary_cost_mechanism: Licences renewed or expanded on activity data alone, AI use cases with no business effect kept running, valuable use cases left under-resourced, and management time spent celebrating adoption instead of improving results
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-copilot-usage | https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-copilot-usage
-  - https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10 | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+  - Microsoft Copilot Chat Usage Report - Microsoft 365 admin | https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-copilot-usage
+  - Artificial Intelligence Risk Management Framework (AI RMF 1.0) | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+related:
+  - No List of Technology Suppliers: The Cost of Scattered Spend and Forgotten Obligations | /impact/no-current-list-technology-suppliers-contracts-fragmented-spend-unmanaged-obligations-cost/
+  - Finding Out About Outages From Customers: The Cost of Reactive IT Operations | /impact/infrastructure-not-monitored-users-report-outages-reactive-operations-downtime-cost/
+  - Thousands of Two-Minute Tasks: The Hidden Cost of Small Manual Work | /impact/high-volume-two-minute-tasks-cumulative-cost-small-manual-work/
 summary: Active users and prompt counts show that people open an AI tool. They say nothing about whether quotes go out faster, errors fall or margins improve, and renewal decisions made on usage alone can waste a year of licence spend.
 layout: plain
 ---

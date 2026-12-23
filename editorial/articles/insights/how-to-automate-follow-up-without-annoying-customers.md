@@ -10,8 +10,12 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://support.google.com/a/answer/81126 | https://support.google.com/a/answer/81126
-  - https://datatracker.ietf.org/doc/html/rfc8058 | https://datatracker.ietf.org/doc/html/rfc8058
+  - Email sender guidelines - Gmail Help | https://support.google.com/a/answer/81126
+  - RFC 8058: Signaling One-Click Functionality for List Email Headers | https://datatracker.ietf.org/doc/html/rfc8058
+related:
+  - How to Automate Customer Onboarding Without Making It Impersonal | /insights/how-to-automate-client-onboarding-and-keep-the-human-touch/
+  - Why customers keep being asked for the same information | /insights/why-customers-are-asked-to-repeat-their-details/
+  - How to Capture Customer Requirements Once and Reuse Them | /insights/how-to-capture-customer-requirements-once-and-reuse-them/
 summary: Automated follow-up becomes irritating when it ignores what the customer has already done. How to base follow-up on signals, keep it relevant, and spot annoyance before customers leave.
 layout: plain
 ---

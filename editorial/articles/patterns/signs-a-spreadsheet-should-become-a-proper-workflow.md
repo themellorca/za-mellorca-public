@@ -14,9 +14,13 @@ observable_condition: A shared spreadsheet is updated in turn by several roles, 
 primary_identification: A workflow disguised as a spreadsheet: work is handed between roles in a tool with no concept of steps, owners, notifications or order, so people fill the gaps with chasing.
 commercial_value_dimensions: Speed of handoffs, staff capacity, cash flow and customer experience
 sources:
-  - https://support.microsoft.com/en-us/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104 | https://support.microsoft.com/en-us/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104
-  - https://support.microsoft.com/en-us/sharepoint/lists/track-information-for-your-business | https://support.microsoft.com/en-us/sharepoint/lists/track-information-for-your-business
-  - https://learn.microsoft.com/en-us/power-automate/sequential-modern-approvals | https://learn.microsoft.com/en-us/power-automate/sequential-modern-approvals
+  - Collaborate on Excel workbooks at the same time with co-authoring - Microsoft Support | https://support.microsoft.com/en-us/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104
+  - Track information for your business - Microsoft Support | https://support.microsoft.com/en-us/sharepoint/lists/track-information-for-your-business
+  - Manage sequential approvals with Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/sequential-modern-approvals
+related:
+  - When the Real Problem Is the Process Behind the Spreadsheet | /patterns/when-the-real-problem-is-the-process-behind-the-spreadsheet/
+  - Why Spreadsheet-Based Approvals Create Invisible Bottlenecks | /patterns/why-spreadsheet-based-approvals-create-invisible-bottlenecks/
+  - When Shared Spreadsheets Become Informal Databases | /patterns/when-shared-spreadsheets-become-informal-databases/
 summary: Five roles update each row in turn, nobody is told when it is their move, and most messages in the office ask whether a step has been done yet. The spreadsheet is carrying a process it cannot run.
 layout: plain
 ---

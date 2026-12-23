@@ -14,8 +14,12 @@ observable_condition: A shared spreadsheet used to handle claims or requests is 
 primary_identification: An undefined process expressed through a spreadsheet: the work has no agreed entry point, owner, decision rules, required information or time standard, so the file records each person's improvisation.
 commercial_value_dimensions: Customer experience, cost, accuracy and protection of future system investment
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
-  - https://eusprig.org/research-info/horror-stories/ | https://eusprig.org/research-info/horror-stories/
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Horror Stories - European Spreadsheet Risk Interest Group | https://eusprig.org/research-info/horror-stories/
+related:
+  - The Signs That a Spreadsheet Should Become a Proper Workflow | /patterns/signs-a-spreadsheet-should-become-a-proper-workflow/
+  - Why Spreadsheet-Based Approvals Create Invisible Bottlenecks | /patterns/why-spreadsheet-based-approvals-create-invisible-bottlenecks/
+  - When Spreadsheet Access Becomes a Governance Problem | /patterns/when-spreadsheet-access-becomes-a-governance-problem/
 summary: Claims arrive by email, phone and driver, and whoever hears first adds a row. The file is blamed for slow outcomes, but nobody agrees who decides, what evidence is needed or when a claim is done.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: The business has no single list of its automations, the processes they support, the systems and data they touch or who owns them
 primary_cost_mechanism: Delayed and riskier system replacements, support time spent tracing which automation caused a problem, failures from orphaned automations, duplicate tool spend, and data protection exposure from unknown flows of personal information
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory | https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory
-  - https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org | https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org
+  - Power Platform inventory - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory
+  - Manage orphaned flows when owner leaves organization - Power Automate | https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org
+related:
+  - Paying for Automation Platforms That Duplicate Tools You Already Own | /impact/automation-platforms-duplicating-existing-system-features-subscription-support-cost/
+  - Automation That Starts Too Late: The Cost of Manual Data Feeding | /impact/employees-moving-data-manually-before-automation-incomplete-automation-design-cost/
+  - When Business Rules Change but Automations Do Not: The Cost of Outdated Logic | /impact/automations-not-updated-when-business-rules-change-outdated-logic-cost/
 summary: Automations spread across workflow tools, accounting software, CRM rules and scheduled scripts. Without one list of what runs where, system changes stall, failures are hard to trace and personal data moves unseen.
 layout: plain
 ---

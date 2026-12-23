@@ -15,9 +15,13 @@ human_dividend: Predictability: with a named communicator, fixed update times, p
 trade_off: A communicator takes a person from other work; fixed updates can feel empty; public status messages make outages visible; pre-approved credits cost money; preparation does not remove customers' anger.
 epistemic_state: HYPOTHESISED: reasoned from Google's SRE incident management practice, the HSE Management Standard on support and the Consumer Protection Act framework, not from measured outage or staff wellbeing data in South African businesses; the worked example is illustrative.
 sources:
-  - https://sre.google/sre-book/managing-incidents/ | https://sre.google/sre-book/managing-incidents/
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
+  - Google SRE - Incident Management: Key to Restore Operations | https://sre.google/sre-book/managing-incidents/
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+related:
+  - Why Unreliable Systems Make People Feel Unreliable | /moments/why-unreliable-systems-make-people-feel-unreliable/
+  - Why Phishing Training Isn't Enough Without Better Systems | /moments/why-phishing-training-isnt-enough-without-better-systems/
+  - Why Lone Workers Need Systems That Notice | /moments/why-lone-workers-need-systems-that-notice/
 summary: Front-line staff absorb the anger when systems fail, often with no facts to share. How a named communicator, set updates and prepared wording protect them.
 layout: plain
 ---

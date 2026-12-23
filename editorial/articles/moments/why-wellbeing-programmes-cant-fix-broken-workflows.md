@@ -15,9 +15,13 @@ human_dividend: Time: when the specific workflows that spill into the evening ar
 trade_off: Workflow repair is slower and less visible than a wellbeing event, may need investment and several attempts; not all strain is operational, and individual support remains valuable.
 epistemic_state: HYPOTHESISED: reasoned from WHO guidance on mental health at work, the HSE Management Standard on demands and the Basic Conditions of Employment Act framework, not from measured outcomes of wellbeing programmes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+related:
+  - Why Recovery Time Matters as Much as Working Time | /moments/why-recovery-time-matters-as-much-as-working-time/
+  - When Unsafe Shortcuts Are Built Into the Workflow | /moments/when-unsafe-shortcuts-are-built-into-the-finance-workflow/
+  - When Emergency Contacts Are Out of Date | /moments/when-emergency-contacts-are-out-of-date/
 summary: Gym vouchers and resilience talks help people cope, but re-typed orders and nightly manual reports keep creating evening work. Repairing the workflow returns time that support alone cannot.
 layout: plain
 ---

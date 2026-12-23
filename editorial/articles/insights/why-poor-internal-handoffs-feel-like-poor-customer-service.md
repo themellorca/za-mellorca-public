@@ -10,8 +10,12 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
-  - https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels | https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels
+  - 2. Solve a whole problem for users | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
+  - 3. Provide a joined up experience across all channels | https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels
+related:
+  - Why Service Teams Need Better Context Before Work Starts | /insights/why-service-teams-need-better-context-before-work-starts/
+  - How to Capture Customer Requirements Once and Reuse Them | /insights/how-to-capture-customer-requirements-once-and-reuse-them/
+  - How to Reduce Time-to-Value Through Better Systems | /insights/how-to-reduce-time-to-value-through-better-systems/
 summary: Customers never see your org chart, only the gaps in it. How breaks between internal teams turn into repeated questions, broken promises and silence, and what to fix first.
 layout: plain
 ---

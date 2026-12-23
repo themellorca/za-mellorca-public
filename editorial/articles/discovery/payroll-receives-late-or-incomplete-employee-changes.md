@@ -13,8 +13,12 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR operations or payroll manager
 budget_owner: Financial director or managing director
 sources:
-  - https://www.sars.gov.za/types-of-tax/pay-as-you-earn/ | https://www.sars.gov.za/types-of-tax/pay-as-you-earn/
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
+  - Pay As You Earn - South African Revenue Service | https://www.sars.gov.za/types-of-tax/pay-as-you-earn/
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+related:
+  - Employee onboarding leaves HR chasing every other department | /discovery/employee-onboarding-leaves-hr-chasing-multiple-departments/
+  - Training assignments that don't change when employees change roles | /discovery/training-assignments-not-updated-when-employees-change-roles/
+  - When a manager change in HR never reaches approvals, reviews and org charts | /discovery/when-a-manager-change-in-hr-never-reaches-approvals-reviews-and-org-charts/
 summary: Promotions, terminations and new starters reach payroll after cut-off or with missing details, so pay is wrong and corrections follow. How to design one complete, timely change route.
 layout: plain
 ---

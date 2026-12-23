@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
-  - https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service | https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service
-  - https://trailhead.salesforce.com/content/learn/modules/sales_admin_optimize_salesforce_for_selling/sales_admin_optimize_for_selling_unit_1 | https://trailhead.salesforce.com/content/learn/modules/sales_admin_optimize_salesforce_for_selling/sales_admin_optimize_for_selling_unit_1
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+  - Consumer Protection Act, 2008 (Act No. 68 of 2008) - 54. Consumer's rights to demand quality service - Acts Online | https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service
+  - Optimize Sales Processes with Path in Salesforce | https://trailhead.salesforce.com/content/learn/modules/sales_admin_optimize_salesforce_for_selling/sales_admin_optimize_for_selling_unit_1
+related:
+  - How to Find Where Customers Drop Out of an Onboarding Process | /insights/how-to-find-where-customers-drop-out-of-an-onboarding-process/
+  - What a Well-Engineered Customer Onboarding System Looks Like | /insights/what-a-well-engineered-customer-onboarding-system-looks-like/
+  - How to Automate Customer Onboarding Without Making It Impersonal | /insights/how-to-automate-client-onboarding-and-keep-the-human-touch/
 summary: Promises made during selling often vanish once the deal closes. How to record commitments as structured items, give each one an owner and check them at delivery.
 layout: plain
 ---

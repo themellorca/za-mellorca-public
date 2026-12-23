@@ -14,9 +14,13 @@ observable_condition: After a visible spreadsheet error, the business moves to r
 primary_identification: Premature replacement: errors caused by undefined rules, unvalidated inputs and manual feeds are attributed to the tool, so a replacement would carry the same causes forward.
 commercial_value_dimensions: Cost, accuracy, speed and project risk
 sources:
-  - https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249 | https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249
-  - https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c | https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c
-  - https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query | https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query
+  - Apply data validation to cells - Microsoft Support | https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249
+  - Overview of Excel tables - Microsoft Support | https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c
+  - What Is Power Query? - Power Query | https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query
+related:
+  - Why teams build spreadsheets after the business buys enterprise software | /patterns/why-teams-build-spreadsheets-after-the-business-buys-enterprise-software/
+  - The Cost of Rebuilding the Same Spreadsheet Every Month | /patterns/the-cost-of-rebuilding-the-same-spreadsheet-every-month/
+  - Why Spreadsheet-Based Approvals Create Invisible Bottlenecks | /patterns/why-spreadsheet-based-approvals-create-invisible-bottlenecks/
 summary: After two costly quoting errors the owner wants an ERP to replace the workbook. But the errors came from unclear rules, unchecked inputs and pasted prices, and those would follow the business into any system.
 layout: plain
 ---

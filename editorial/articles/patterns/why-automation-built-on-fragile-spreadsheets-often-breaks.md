@@ -14,8 +14,12 @@ observable_condition: An automation that reads or writes a shared workbook fails
 primary_identification: Automation on an unstable foundation: a freely edited shared workbook is used as the data store for an automated process, with unprotected structure, no unique keys and people editing during runs.
 commercial_value_dimensions: Accuracy, customer experience, operational risk, return on automation and scalability
 sources:
-  - https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/ | https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/
-  - https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c | https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c
+  - Excel Online (Business) - Connectors | https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/
+  - Overview of Excel tables - Microsoft Support | https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c
+related:
+  - When Growth Turns a Useful Spreadsheet Into Technical Debt | /patterns/when-growth-turns-a-useful-spreadsheet-into-technical-debt/
+  - The Operational Risk of Manual Version Control | /patterns/the-operational-risk-of-manual-version-control/
+  - When Shared Spreadsheets Become Informal Databases | /patterns/when-shared-spreadsheets-become-informal-databases/
 summary: A flow reads new orders from a shared workbook and works well, until someone renames a column or edits a row mid-run. Then orders are missed or duplicated, and staff start checking everything by hand.
 layout: plain
 ---

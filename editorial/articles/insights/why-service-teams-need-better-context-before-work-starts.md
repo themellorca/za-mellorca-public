@@ -10,8 +10,12 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408834799770-Creating-conditional-ticket-fields | https://support.zendesk.com/hc/en-us/articles/4408834799770-Creating-conditional-ticket-fields
-  - https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service | https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service
+  - Creating conditional ticket fields | https://support.zendesk.com/hc/en-us/articles/4408834799770-Creating-conditional-ticket-fields
+  - Consumer Protection Act, 2008 (Act No. 68 of 2008) - 54. Consumer's rights to demand quality service - Acts Online | https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service
+related:
+  - Why Poor Internal Handoffs Feel Like Poor Customer Service | /insights/why-poor-internal-handoffs-feel-like-poor-customer-service/
+  - How to Design Better New-Customer Intake | /insights/how-to-design-a-new-customer-intake-that-collects-once-and-starts-right/
+  - How to Capture Customer Requirements Once and Reuse Them | /insights/how-to-capture-customer-requirements-once-and-reuse-them/
 summary: Technicians and service staff lose hours to wasted visits and repeated calls when jobs arrive without the facts they need. What context matters, and how to make sure it travels with every job.
 layout: plain
 ---

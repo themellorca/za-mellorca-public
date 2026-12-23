@@ -14,8 +14,12 @@ observable_condition: A business has dozens of spreadsheets in active use and ca
 primary_identification: Unclassified spreadsheet risk: there are no criteria for judging a spreadsheet's role by consequence, reliance, connection, exposure, dependency and persistence, so critical files get the same informal treatment as scratch pads.
 commercial_value_dimensions: Operational risk, accuracy, continuity and efficient use of management attention
 sources:
-  - https://arxiv.org/abs/0805.4236 | https://arxiv.org/abs/0805.4236
-  - https://eusprig.org/research-info/horror-stories/ | https://eusprig.org/research-info/horror-stories/
+  - Risk Assessment For Spreadsheet Developments: Choosing Which Models to Audit | https://arxiv.org/abs/0805.4236
+  - Horror Stories - European Spreadsheet Risk Interest Group | https://eusprig.org/research-info/horror-stories/
+related:
+  - Why People Email Files That Should Be Shared Records | /patterns/why-people-email-files-that-should-be-shared-records/
+  - When Spreadsheet Access Becomes a Governance Problem | /patterns/when-spreadsheet-access-becomes-a-governance-problem/
+  - When Shared Spreadsheets Become Informal Databases | /patterns/when-shared-spreadsheets-become-informal-databases/
 summary: Sixty workbooks sit in the shared drive. Some are scratch pads, some quietly drive invoices and payroll, and they all look alike. A short triage on consequence and reliance shows which ones need attention.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: AI tools are deployed while the customer, job, stock and finance data they need remain in separate systems the AI cannot reach, so answers are incomplete and staff must gather data by hand
 primary_cost_mechanism: AI licences that deliver partial value, staff hours spent exporting and pasting data into AI tools, wrong decisions from answers based on incomplete information, and integration work that has to be done later anyway, often under pressure and at higher cost
 sources:
-  - https://learn.microsoft.com/en-us/microsoftsearch/connectors-overview | https://learn.microsoft.com/en-us/microsoftsearch/connectors-overview
-  - https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10 | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+  - Copilot connectors overview - Microsoft 365 Copilot connectors | https://learn.microsoft.com/en-us/microsoftsearch/connectors-overview
+  - Artificial Intelligence Risk Management Framework (AI RMF 1.0) | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+related:
+  - Thousands of Two-Minute Tasks: The Hidden Cost of Small Manual Work | /impact/high-volume-two-minute-tasks-cumulative-cost-small-manual-work/
+  - Same Job, Different Setup: The Cost of Inconsistent Employee Technology | /impact/inconsistent-employee-technology-setups-same-role-productivity-support-cost/
+  - Finding Out About Outages From Customers: The Cost of Reactive IT Operations | /impact/infrastructure-not-monitored-users-report-outages-reactive-operations-downtime-cost/
 summary: An assistant that can see email and documents but not the job system, stock records or accounts gives partial answers. Staff end up feeding it data by hand, and the promised savings disappear into copy-and-paste.
 layout: plain
 ---

@@ -61,6 +61,7 @@ test('a sign-up is stored and passed to the mailer, with the owner alert only wh
   assert.equal(MAILER.calls.length, 1);
   assert.equal(MAILER.calls[0].body.notifyOwner, false);
   assert.match(MAILER.calls[0].body.unsubToken, /^[0-9a-f-]{36}$/);
+  assert.match(MAILER.calls[0].body.consent, /^2026-12-23: Signed up for The Mellorca Briefing/);
   await subscribe({ request: signup(), env: { DB, MAILER, NOTIFY_SIGNUPS: '1' } });
   assert.equal(MAILER.calls[1].body.notifyOwner, true);
 });

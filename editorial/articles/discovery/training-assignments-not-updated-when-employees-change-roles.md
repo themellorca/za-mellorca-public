@@ -14,7 +14,11 @@ problem_owner: HR operations manager or training coordinator
 budget_owner: HR director or operations director
 sources:
   - https://www.gov.za/sites/default/files/gcis_document/201409/act85of1993.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/act85of1993.pdf
-  - https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+  - What are lifecycle workflows? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+related:
+  - Why payroll keeps receiving late or incomplete employee changes | /discovery/payroll-receives-late-or-incomplete-employee-changes/
+  - When a manager change in HR never reaches approvals, reviews and org charts | /discovery/when-a-manager-change-in-hr-never-reaches-approvals-reviews-and-org-charts/
+  - Why remote starters' equipment requests sit outside the onboarding process | /discovery/remote-starter-equipment-requests-disconnected-from-hr-onboarding/
 summary: A promoted or transferred employee keeps the training plan of their old job, and nobody notices until an incident or audit. How to make a role change update required training automatically.
 layout: plain
 ---

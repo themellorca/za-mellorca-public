@@ -14,8 +14,12 @@ observable_condition: A role created to relieve pressure appears successful, but
 primary_identification: Compensating roles: positions that absorb workflow defects (inaccurate records, failed handoffs, missing status) with human attention instead of the defects being repaired.
 commercial_value_dimensions: Operating leverage, margin, capacity and resilience
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-visualize | https://learn.microsoft.com/en-us/power-automate/process-mining-visualize
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Visualize and gain insights from processes - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-visualize
+related:
+  - When Operational Complexity Grows Faster Than Revenue | /patterns/when-operational-complexity-grows-faster-than-revenue/
+  - Why Managers Spend More Time Coordinating as Teams Expand | /patterns/why-managers-spend-more-time-coordinating-as-teams-expand/
+  - The Pattern Behind Headcount Growing Faster Than Output | /patterns/why-headcount-grows-faster-than-output/
 summary: A new coordinator makes the complaints stop, so nobody revisits the process. Yet her day is spent re-checking, chasing and correcting, and the old faults return whenever she is on leave.
 layout: plain
 ---

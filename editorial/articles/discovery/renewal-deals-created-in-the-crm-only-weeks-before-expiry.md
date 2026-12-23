@@ -13,8 +13,12 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations or revenue operations lead
 budget_owner: Sales director, chief revenue officer or CFO
 sources:
-  - https://knowledge.hubspot.com/workflows/create-records-with-workflows | https://knowledge.hubspot.com/workflows/create-records-with-workflows
-  - https://knowledge.hubspot.com/workflows/use-date-delays | https://knowledge.hubspot.com/workflows/use-date-delays
+  - Create records with workflows | https://knowledge.hubspot.com/workflows/create-records-with-workflows
+  - Use delays in workflows | https://knowledge.hubspot.com/workflows/use-date-delays
+related:
+  - Salespeople update the CRM only before forecast meetings | /discovery/why-crm-updates-happen-only-before-forecast-meetings/
+  - CRM required fields create admin without improving decisions | /discovery/why-crm-required-fields-add-admin-without-better-sales-decisions/
+  - Why sales handoffs to implementation differ from one deal to the next | /discovery/why-sales-handoffs-to-implementation-differ-from-one-deal-to-the-next/
 summary: When renewal deals depend on someone noticing an end date, they appear weeks before expiry. How to create them automatically when the original contract is won.
 layout: plain
 ---

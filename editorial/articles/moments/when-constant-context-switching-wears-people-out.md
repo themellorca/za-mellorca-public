@@ -16,8 +16,12 @@ trade_off: Fewer channels feel slower to requesters; focus blocks reduce availab
 epistemic_state: HYPOTHESISED: reasoned from Microsoft Work Trend Index survey and usage data, the HSE Management Standard on demands and Google Calendar documentation, not from measured switching costs in South African businesses; the worked example is illustrative.
 sources:
   - https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work | https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
-  - https://support.google.com/calendar/answer/11190973 | https://support.google.com/calendar/answer/11190973
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Use focus time in Google Calendar - Computer - Google Calendar Help | https://support.google.com/calendar/answer/11190973
+related:
+  - Why Unreliable Systems Make People Feel Unreliable | /moments/why-unreliable-systems-make-people-feel-unreliable/
+  - Why Recovery Time Matters as Much as Working Time | /moments/why-recovery-time-matters-as-much-as-working-time/
+  - The Physical Toll of Doing a Machine's Repetitive Work | /moments/the-physical-toll-of-doing-repetitive-work-a-machine-could-do/
 summary: Requests from four channels and meetings in every gap leave staff restarting work all day. A single front door, an urgency rule and protected hours give attention back.
 layout: plain
 ---

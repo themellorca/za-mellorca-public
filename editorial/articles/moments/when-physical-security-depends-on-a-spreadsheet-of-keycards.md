@@ -15,9 +15,13 @@ human_dividend: Predictability: with a second trained administrator, cards tied 
 trade_off: More administrators means more powerful access to control; integration may need vendor support; quarterly reviews take time; tighter card control can frustrate staff used to borrowing cards.
 epistemic_state: HYPOTHESISED: reasoned from NCSC identity and access management guidance, the Occupational Health and Safety Act framework and POPIA section 19, not from measured access control failures in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
-  - https://www.gov.za/documents/occupational-health-and-safety-act | https://www.gov.za/documents/occupational-health-and-safety-act
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Identity and access management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+  - Occupational Health and Safety Act 85 of 1993 - South African Government | https://www.gov.za/documents/occupational-health-and-safety-act
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - The sleep lost over a system nobody else understands | /moments/the-sleep-lost-over-a-system-only-one-person-understands/
+  - Why Security Incidents Carry a Human Cost Too | /moments/the-human-cost-of-a-security-incident-beyond-the-servers/
+  - When the Founder's Health Is the Business Continuity Risk | /moments/when-the-founders-health-is-the-business-continuity-risk/
 summary: A lost stockroom card that nobody can cancel, a leaver's card still active: when building access lives with one administrator, every absence becomes a security gap.
 layout: plain
 ---

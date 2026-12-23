@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://popia.co.za/section-10-minimality/ | https://popia.co.za/section-10-minimality/
-  - https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels | https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels
-  - https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate | https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate
+  - Section 10 Minimality - POPIA | https://popia.co.za/section-10-minimality/
+  - 3. Provide a joined up experience across all channels | https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels
+  - Measuring completion rate | https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate
+related:
+  - How to Track Onboarding Progress Without Chasing People | /insights/how-to-track-onboarding-progress-without-chasing-people/
+  - How to Reduce Time-to-Value Through Better Systems | /insights/how-to-reduce-time-to-value-through-better-systems/
+  - How to Build an Onboarding Handoff Checklist Into the System | /insights/how-to-build-an-onboarding-handoff-checklist-into-the-system/
 summary: A reference picture of onboarding done properly: one record per customer, defined stages with owners, triggers instead of reminders, designed exceptions, proportionate data collection, joined-up channels and measures built in.
 layout: plain
 ---

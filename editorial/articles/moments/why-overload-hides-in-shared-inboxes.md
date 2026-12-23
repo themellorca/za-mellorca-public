@@ -15,9 +15,13 @@ human_dividend: Attention: when each message has a visible owner and first respo
 trade_off: Ownership labels and status add admin to each message; visible counts can feel like monitoring and can mislead about effort; rotas can feel rigid for people who prefer customer email.
 epistemic_state: HYPOTHESISED: reasoned from Microsoft and Google documentation on shared and collaborative inboxes and the HSE Management Standard on demands, not from measured workload data in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes | https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes
-  - https://support.google.com/a/answer/167430 | https://support.google.com/a/answer/167430
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
+  - About shared mailboxes in Microsoft 365 - Microsoft 365 admin | https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes
+  - Use a group as a Collaborative Inbox - Google Workspace Learning Center | https://support.google.com/a/answer/167430
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+related:
+  - The Relief of Handing a Problem to a System You Trust | /moments/the-relief-of-handing-a-problem-to-a-system-you-trust/
+  - The Small Business Owner Carrying Risk Alone | /moments/the-small-business-owner-carrying-risk-alone/
+  - The Mental Load of Remembering Every Deadline | /moments/the-mental-load-of-remembering-every-deadline/
 summary: A team address shows every message but not who is carrying them. How ownership, visible status and a simple rota make inbox workload fair and discussable.
 layout: plain
 ---

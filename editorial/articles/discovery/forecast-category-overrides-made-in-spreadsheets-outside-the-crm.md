@@ -13,9 +13,13 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations or revenue operations lead
 budget_owner: Sales director or chief revenue officer
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/sales/capture-forecast-category-opportunity | https://learn.microsoft.com/en-us/dynamics365/sales/capture-forecast-category-opportunity
-  - https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool | https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool
-  - https://knowledge.hubspot.com/forecast/use-the-forecast-tool | https://knowledge.hubspot.com/forecast/use-the-forecast-tool
+  - Capture forecast category for opportunity | https://learn.microsoft.com/en-us/dynamics365/sales/capture-forecast-category-opportunity
+  - Set up the forecast tool | https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool
+  - Use the forecast tool | https://knowledge.hubspot.com/forecast/use-the-forecast-tool
+related:
+  - Sales pipeline stages mean different things to different teams | /discovery/sales-pipeline-stages-mean-different-things-to-different-teams/
+  - Partner-sourced deals tracked in a side spreadsheet instead of the CRM | /discovery/partner-sourced-deals-tracked-in-a-side-spreadsheet-not-the-crm/
+  - Opportunities remain open long after buyers go quiet | /discovery/why-dead-deals-stay-open-in-the-crm-and-distort-the-sales-forecast/
 summary: Managers apply judgement to commit and best-case calls in an exported workbook, so the CRM never learns. How to move overrides onto the deal with a reason.
 layout: plain
 ---

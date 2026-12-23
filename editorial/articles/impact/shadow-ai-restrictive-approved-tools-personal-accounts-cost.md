@@ -13,9 +13,13 @@ commercial_domain: Technology Operations
 primary_pain: Employees use personal or free AI accounts for work because the business offers no approved AI tool, or the approved one is too restricted or slow to obtain, so AI use moves out of sight
 primary_cost_mechanism: Business data processed under consumer terms the company never agreed to, privacy and confidentiality exposure that may require breach handling, duplicated personal subscriptions and expense claims, lost knowledge in personal accounts when staff leave, and no ability to measure or improve AI use
 sources:
-  - https://learn.microsoft.com/en-us/security/security-for-ai/discover | https://learn.microsoft.com/en-us/security/security-for-ai/discover
-  - https://help.openai.com/en/articles/7730893-data-controls-faq | https://help.openai.com/en/articles/7730893-data-controls-faq
+  - How do I discover AI apps and the sensitive data these use in my organization? | https://learn.microsoft.com/en-us/security/security-for-ai/discover
+  - Data controls in ChatGPT - OpenAI Help Center | https://help.openai.com/en/articles/7730893-data-controls-faq
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - AI on Disconnected Systems: The Cost of Skipping Integration First | /impact/ai-before-system-integration-fragmented-operations-cost/
+  - Local Administrator Rights Nobody Reviewed: The Cost of Unmanaged Devices | /impact/local-administrator-rights-unneeded-unmanaged-device-changes-support-security-cost/
+  - Days Before a New Laptop Is Ready: The Cost of Slow Device Provisioning | /impact/new-computers-slow-provisioning-zero-touch-onboarding-it-labour-cost/
 summary: When the official AI option is missing, slow to approve or locked down, people do not stop using AI. They switch to free personal accounts, and the business loses visibility of where its customer and pricing data goes.
 layout: plain
 ---

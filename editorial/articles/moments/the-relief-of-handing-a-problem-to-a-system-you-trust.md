@@ -15,9 +15,13 @@ human_dividend: Predictability and attention: when every report is acknowledged,
 trade_off: A single intake adds a step; acknowledgement and status updates take effort; ticketing tools cost money; clear ownership can feel rigid in small teams; trust takes weeks of reliable performance to build.
 epistemic_state: HYPOTHESISED: reasoned from Google's published incident management practice, Nielsen Norman Group usability research on system status and the HSE Management Standard on control, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://sre.google/sre-book/managing-incidents/ | https://sre.google/sre-book/managing-incidents/
-  - https://www.nngroup.com/articles/visibility-system-status/ | https://www.nngroup.com/articles/visibility-system-status/
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Google SRE - Incident Management: Key to Restore Operations | https://sre.google/sre-book/managing-incidents/
+  - Visibility of System Status | https://www.nngroup.com/articles/visibility-system-status/
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - When a Single Point of Failure Is a Person's Health | /moments/when-a-single-point-of-failure-is-a-persons-health/
+  - Why Overload Hides in Shared Inboxes | /moments/why-overload-hides-in-shared-inboxes/
+  - The sleep lost over a system nobody else understands | /moments/the-sleep-lost-over-a-system-only-one-person-understands/
 summary: When exceptions arrive through many doors with no acknowledgement or owner, the person who noticed keeps carrying them. One intake, clear ownership and visible status let people let go.
 layout: plain
 ---

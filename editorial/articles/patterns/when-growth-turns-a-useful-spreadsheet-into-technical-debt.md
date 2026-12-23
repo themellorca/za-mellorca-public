@@ -14,8 +14,12 @@ observable_condition: A spreadsheet built for a small operation has been copied 
 primary_identification: Spreadsheet technical debt: a design built for one site or small volume has been scaled by copying and linking, so each increase in size multiplies copies, links and undocumented variations.
 commercial_value_dimensions: Scalability, accuracy, operational risk and continuity
 sources:
-  - https://learn.microsoft.com/en-us/office/vba/excel/concepts/excel-performance/excel-tips-for-optimizing-performance-obstructions | https://learn.microsoft.com/en-us/office/vba/excel/concepts/excel-performance/excel-tips-for-optimizing-performance-obstructions
-  - https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3 | https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3
+  - Excel performance - Tips for optimizing performance obstructions | https://learn.microsoft.com/en-us/office/vba/excel/concepts/excel-performance/excel-tips-for-optimizing-performance-obstructions
+  - Excel specifications and limits - Microsoft Support | https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3
+related:
+  - Why Teams Keep Creating Trackers for Things the System Should Track | /patterns/why-teams-keep-creating-trackers-the-system-should-handle/
+  - Why Automation Built on Fragile Spreadsheets Often Breaks | /patterns/why-automation-built-on-fragile-spreadsheets-often-breaks/
+  - The Cost of Rebuilding the Same Spreadsheet Every Month | /patterns/the-cost-of-rebuilding-the-same-spreadsheet-every-month/
 summary: A workbook built for two stores is copied for each new branch and linked into a summary. Now it is slow, the copies differ, and every month a day goes on checking totals that should simply add up.
 layout: plain
 ---

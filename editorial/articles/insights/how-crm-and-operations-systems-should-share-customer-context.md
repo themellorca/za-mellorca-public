@@ -10,8 +10,12 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Systems Integration
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/dual-write/dual-write-overview | https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/dual-write/dual-write-overview
-  - https://popia.co.za/section-10-minimality/ | https://popia.co.za/section-10-minimality/
+  - Dual-write overview - Finance & Operations - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/dual-write/dual-write-overview
+  - Section 10 Minimality - POPIA | https://popia.co.za/section-10-minimality/
+related:
+  - How integration errors turn into customer problems | /insights/from-rejected-message-to-unhappy-customer-how-integration-errors-reach-customers/
+  - How Often Should You Review Your Integrations? | /insights/how-often-should-you-review-your-integrations/
+  - What to check before rebuilding a broken integration | /insights/six-checks-before-you-rebuild-a-broken-integration/
 summary: Sales knows the customer, operations knows the work, and neither sees the other. A practical design for which customer facts should flow between the two, in which direction and how often.
 layout: plain
 ---

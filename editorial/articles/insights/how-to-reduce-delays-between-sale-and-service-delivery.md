@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Process Improvement
 sources:
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
-  - https://www.gov.uk/service-manual/design/map-a-users-whole-problem | https://www.gov.uk/service-manual/design/map-a-users-whole-problem
-  - https://www.lean.org/lexicon-terms/continuous-flow/ | https://www.lean.org/lexicon-terms/continuous-flow/
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Map and understand a user's whole problem | https://www.gov.uk/service-manual/design/map-a-users-whole-problem
+  - Continuous Flow - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/continuous-flow/
+related:
+  - How to Measure Handoff Quality | /insights/how-to-measure-handoff-quality/
+  - How to Measure Rework | /insights/how-to-measure-rework/
+  - How to Measure the Cost of Operational Friction | /insights/how-to-measure-the-cost-of-operational-friction/
 summary: The days between a customer's yes and their first delivered service are mostly waiting: for deposits, paperwork, weekly planning and stock. How to measure that gap and shorten it.
 layout: plain
 ---

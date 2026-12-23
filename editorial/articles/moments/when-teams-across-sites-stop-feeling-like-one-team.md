@@ -15,9 +15,13 @@ human_dividend: Presence: colleagues at different sites who know each other and 
 trade_off: Travel costs money and creates backlogs; regular calls can become resented meetings; shared systems take effort and reduce local flexibility; some site differences are healthy.
 epistemic_state: HYPOTHESISED: reasoned from WHO and HSE workplace guidance, not from measured relationships in South African multi-site businesses; the worked example is illustrative.
 sources:
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://www.hse.gov.uk/stress/standards/relationships.htm | https://www.hse.gov.uk/stress/standards/relationships.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Management Standards - Relationships - HSE | https://www.hse.gov.uk/stress/standards/relationships.htm
+related:
+  - When Remote Work Means Missing the Quiet Conversations | /moments/when-remote-work-means-missing-the-quiet-conversations/
+  - The Manager Too Busy With Reports to Talk to People | /moments/the-manager-too-busy-with-reports-to-talk-to-the-people-they-manage/
+  - When Customer History Lets Staff Be Human Again | /moments/when-customer-history-lets-staff-be-human-again/
 summary: Head office, branch and warehouse each have good people, yet between them contact shrinks to tickets and escalations. How shared information, named counterparts and deliberate contact rebuild one team.
 layout: plain
 ---

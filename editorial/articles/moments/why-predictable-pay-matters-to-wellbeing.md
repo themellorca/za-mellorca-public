@@ -15,9 +15,13 @@ human_dividend: Financial breathing room and predictability: a fixed pay date, c
 trade_off: Cut-offs push some hours into later top-ups; time capture costs money and can feel like surveillance; detailed payslips may raise more questions at first; predictable pay does not address low pay.
 epistemic_state: HYPOTHESISED: reasoned from the Basic Conditions of Employment Act's payment provisions, the CFPB definition of financial well-being and WHO guidance on psychosocial risks at work, not from measured pay variability or wellbeing data in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
-  - https://www.consumerfinance.gov/data-research/research-reports/financial-well-being-scale/ | https://www.consumerfinance.gov/data-research/research-reports/financial-well-being-scale/
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+  - Measuring financial well-being: A guide to using the CFPB Financial Well-Being Scale - Consumer Financial Protection Bureau | https://www.consumerfinance.gov/data-research/research-reports/financial-well-being-scale/
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - The Anxiety of a Payment Run That Might Fail | /moments/the-anxiety-of-a-payment-run-that-might-fail/
+  - Why Systems Should Make the Safe Choice the Easy Choice | /moments/why-systems-should-make-the-safe-choice-the-easy-choice/
+  - Why Recovery Time Matters as Much as Working Time | /moments/why-recovery-time-matters-as-much-as-working-time/
 summary: Overtime paid late, allowances that come and go and shifting pay days make budgeting guesswork. How cut-offs, written pay rules and clear payslips steady pay.
 layout: plain
 ---

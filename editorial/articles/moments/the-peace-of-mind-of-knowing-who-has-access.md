@@ -15,9 +15,13 @@ human_dividend: Predictability and confidence: with a current user list, individ
 trade_off: Per-user licences cost more; reviews take time and removals can break hidden dependencies; tighter permissions can slow work and feel like distrust if unexplained; automated review tools may need higher licence tiers.
 epistemic_state: HYPOTHESISED: reasoned from Microsoft Entra access review documentation, the NIST definition of least privilege and NCSC identity and access management guidance, not from measured access drift in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
-  - https://csrc.nist.gov/glossary/term/least_privilege | https://csrc.nist.gov/glossary/term/least_privilege
-  - https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+  - What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
+  - least privilege - Glossary - CSRC | https://csrc.nist.gov/glossary/term/least_privilege
+  - Identity and access management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+related:
+  - The Small Business Owner Carrying Risk Alone | /moments/the-small-business-owner-carrying-risk-alone/
+  - The Mental Load of Remembering Every Deadline | /moments/the-mental-load-of-remembering-every-deadline/
+  - When a Single Point of Failure Is a Person's Health | /moments/when-a-single-point-of-failure-is-a-persons-health/
 summary: Former bookkeepers with live logins, shared banking passwords and owners using admin rights daily breed quiet unease. A current user list and regular reviews replace guesswork with confidence.
 layout: plain
 ---

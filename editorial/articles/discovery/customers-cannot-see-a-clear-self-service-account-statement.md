@@ -13,9 +13,13 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Debtors or credit control manager
 budget_owner: Financial director or CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
-  - https://learn.microsoft.com/en-ca/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/include-only-open-entries-customer-statements | https://learn.microsoft.com/en-ca/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/include-only-open-entries-customer-statements
-  - https://docs.stripe.com/customer-management | https://docs.stripe.com/customer-management
+  - Collect outstanding balances - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-collect-outstanding-balances
+  - Include only open entries on customer statements | https://learn.microsoft.com/en-ca/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/include-only-open-entries-customer-statements
+  - Provide a customer portal to your customers | https://docs.stripe.com/customer-management
+related:
+  - Sales promises payment extensions that finance cannot see | /discovery/how-informal-payment-extensions-from-sales-undermine-collections/
+  - Customer payment plans kept in a spreadsheet beside the ledger | /discovery/customer-payment-plans-kept-in-a-spreadsheet-beside-the-ledger/
+  - Collections activity is not visible to account managers | /discovery/why-account-managers-cannot-see-what-collections-has-already-said-to-the-customer/
 summary: Customers who must email for a statement leave your invoices out of their payment run. How an open items view they can open themselves speeds up payment.
 layout: plain
 ---

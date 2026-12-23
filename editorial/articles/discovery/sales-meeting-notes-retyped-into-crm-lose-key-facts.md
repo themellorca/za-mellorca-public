@@ -13,9 +13,13 @@ problem_domain: Sales Operations & CRM
 problem_owner: Sales operations lead or CRM administrator
 budget_owner: Sales director or chief revenue officer
 sources:
-  - https://knowledge.hubspot.com/records/manually-log-activities-on-records | https://knowledge.hubspot.com/records/manually-log-activities-on-records
-  - https://learn.microsoft.com/en-us/microsoft-sales-copilot/view-meeting-summary-recap | https://learn.microsoft.com/en-us/microsoft-sales-copilot/view-meeting-summary-recap
-  - https://learn.microsoft.com/en-us/microsoft-sales-copilot/save-ai-notes-crm | https://learn.microsoft.com/en-us/microsoft-sales-copilot/save-ai-notes-crm
+  - Create or log activities on a record | https://knowledge.hubspot.com/records/manually-log-activities-on-records
+  - View sales insights in Microsoft Teams meeting recap | https://learn.microsoft.com/en-us/microsoft-sales-copilot/view-meeting-summary-recap
+  - Configure how meeting notes are saved to CRM | https://learn.microsoft.com/en-us/microsoft-sales-copilot/save-ai-notes-crm
+related:
+  - Nobody keeps customer contact roles current after the deal | /discovery/nobody-keeps-customer-contact-roles-current-after-the-deal/
+  - Salespeople update the CRM only before forecast meetings | /discovery/why-crm-updates-happen-only-before-forecast-meetings/
+  - Why sales handoffs to implementation differ from one deal to the next | /discovery/why-sales-handoffs-to-implementation-differ-from-one-deal-to-the-next/
 summary: When reps rebuild meetings from memory at night, decision makers, budgets and dates go missing. How to define a minimum meeting record and capture it faster.
 layout: plain
 ---

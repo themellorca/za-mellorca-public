@@ -14,9 +14,13 @@ observable_condition: Important workbooks are versioned by saving dated or numbe
 primary_identification: Manual version control: history depends on people remembering to save copies rather than on storage that records attributed versions automatically, so the record is incomplete and recovery means rework.
 commercial_value_dimensions: Dispute and audit risk, continuity after mistakes, data accuracy and senior staff time
 sources:
-  - https://support.microsoft.com/en-us/office/restore-a-previous-version-of-a-file-stored-in-onedrive-159cad6d-d76e-4981-88ef-de6e96c93893 | https://support.microsoft.com/en-us/office/restore-a-previous-version-of-a-file-stored-in-onedrive-159cad6d-d76e-4981-88ef-de6e96c93893
-  - https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37 | https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37
-  - https://learn.microsoft.com/en-us/sharepoint/document-library-version-history-limits | https://learn.microsoft.com/en-us/sharepoint/document-library-version-history-limits
+  - Restore a previous version of a file stored in OneDrive - Microsoft Support | https://support.microsoft.com/en-us/office/restore-a-previous-version-of-a-file-stored-in-onedrive-159cad6d-d76e-4981-88ef-de6e96c93893
+  - Enable and configure versioning for a list or library - Microsoft Support | https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37
+  - Version history limits for document library and OneDrive overview - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/document-library-version-history-limits
+related:
+  - The hidden risk of one file controlling an operation | /patterns/the-hidden-risk-of-one-file-controlling-an-operation/
+  - Why Automation Built on Fragile Spreadsheets Often Breaks | /patterns/why-automation-built-on-fragile-spreadsheets-often-breaks/
+  - Why is your most important process running in Excel? | /patterns/why-your-most-important-process-is-running-in-excel/
 summary: Saving dated copies of a workbook feels careful, until a customer disputes a price or someone overwrites a tab. Then nobody can prove what the file said, or get back to a good state without days of rework.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR operations manager, with line managers
 budget_owner: HR director or managing director
 sources:
-  - https://help.factorialhr.com/how-to-set-employees-probationary-period | https://help.factorialhr.com/how-to-set-employees-probationary-period
-  - https://acts.co.za/news/blog/2025/10/code-good-practice-dismissal-2025 | https://acts.co.za/news/blog/2025/10/code-good-practice-dismissal-2025
+  - Factorial — How to set employees’ probationary period? | https://help.factorialhr.com/how-to-set-employees-probationary-period
+  - New Code of Good Practice on Dismissal Effective September 2025 | https://acts.co.za/news/blog/2025/10/code-good-practice-dismissal-2025
+related:
+  - Employee onboarding leaves HR chasing every other department | /discovery/employee-onboarding-leaves-hr-chasing-multiple-departments/
+  - Why employee documents collected by email attachment get lost and exposed | /discovery/employee-documents-collected-as-email-attachments-scatter-personal-information/
+  - Training assignments that don't change when employees change roles | /discovery/training-assignments-not-updated-when-employees-change-roles/
 summary: A list of probation end dates cannot remind the current manager, record the outcome or keep pace with hybrid teams. How to attach reminders, review forms and escalation to the employee record.
 layout: plain
 ---

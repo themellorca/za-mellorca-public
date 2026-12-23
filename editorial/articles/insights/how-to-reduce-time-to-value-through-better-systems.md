@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
-  - https://popia.co.za/section-10-minimality/ | https://popia.co.za/section-10-minimality/
-  - https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Section 10 Minimality - POPIA | https://popia.co.za/section-10-minimality/
+  - 2. Solve a whole problem for users | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
+related:
+  - What a Well-Engineered Customer Onboarding System Looks Like | /insights/what-a-well-engineered-customer-onboarding-system-looks-like/
+  - How to Capture Customer Requirements Once and Reuse Them | /insights/how-to-capture-customer-requirements-once-and-reuse-them/
+  - How to Track Onboarding Progress Without Chasing People | /insights/how-to-track-onboarding-progress-without-chasing-people/
 summary: Time-to-value is the gap between a customer paying and a customer benefiting. Most of it is waiting built into systems. How to define it, see where it goes, and shorten it with better data, triggers and sequencing.
 layout: plain
 ---

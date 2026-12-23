@@ -15,9 +15,13 @@ human_dividend: Presence: when alerts go only to people who can act and have agr
 trade_off: Managers may feel they lose oversight; a fair rota needs people and pay; downgrading alerts risks missing a rare emergency; contractors may charge more for night response.
 epistemic_state: HYPOTHESISED: reasoned from PagerDuty escalation documentation, Google SRE on-call practice and HSE fatigue guidance, not from measured alert routing or sleep data in South African businesses; the worked example is illustrative.
 sources:
-  - https://docs.pagerduty.com/incident-management/schedules/escalation-policies | https://docs.pagerduty.com/incident-management/schedules/escalation-policies
-  - https://sre.google/sre-book/being-on-call/ | https://sre.google/sre-book/being-on-call/
-  - https://www.hse.gov.uk/humanfactors/topics/fatigue.htm | https://www.hse.gov.uk/humanfactors/topics/fatigue.htm
+  - Escalation Policy Basics - PagerDuty Docs | https://docs.pagerduty.com/incident-management/schedules/escalation-policies
+  - Google SRE - On Call Engineer Best Practices for IT Services | https://sre.google/sre-book/being-on-call/
+  - Fatigue - HSE | https://www.hse.gov.uk/humanfactors/topics/fatigue.htm
+related:
+  - When a Single Point of Failure Is a Person's Health | /moments/when-a-single-point-of-failure-is-a-persons-health/
+  - The Relief of Handing a Problem to a System You Trust | /moments/the-relief-of-handing-a-problem-to-a-system-you-trust/
+  - Why Clear Escalation Paths Protect People | /moments/why-clear-escalation-paths-protect-people/
 summary: Overnight alarms often still go to whoever installed the system years ago. How an alert map, matched routing and a backup let the right person respond.
 layout: plain
 ---

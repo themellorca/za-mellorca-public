@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support operations lead, with operational fault owners
 budget_owner: COO or operations director
 sources:
-  - https://confluence.atlassian.com/servicemanagementserver102/managing-problems-with-your-it-service-desk-1473875266.html | https://confluence.atlassian.com/servicemanagementserver102/managing-problems-with-your-it-service-desk-1473875266.html
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-settings-parent-child-cases | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-settings-parent-child-cases
+  - Managing problems with your IT service desk - Jira Service Management Data Center 10.2 - Atlassian Documentation | https://confluence.atlassian.com/servicemanagementserver102/managing-problems-with-your-it-service-desk-1473875266.html
+  - Define settings for parent and child cases | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-settings-parent-child-cases
+related:
+  - Help articles cannot fix account problems when they cannot see the account | /discovery/help-articles-cannot-fix-account-problems-without-live-account-data/
+  - Customers have to repeat their problem after every handoff | /discovery/customers-repeat-the-same-problem-after-every-handoff/
+  - Customer sentiment is detected but never changes how tickets are routed | /discovery/customer-sentiment-is-detected-but-never-changes-routing/
 summary: Fast resolution figures can hide a warehouse, billing or product-data fault that keeps generating complaints. How to flag causes, open problem records and give them an owner.
 layout: plain
 ---

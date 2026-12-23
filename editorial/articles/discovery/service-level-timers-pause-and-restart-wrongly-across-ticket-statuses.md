@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Service delivery manager or support operations lead
 budget_owner: COO or managing director
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408829459866-Defining-SLA-policies | https://support.zendesk.com/hc/en-us/articles/4408829459866-Defining-SLA-policies
-  - https://confluence.atlassian.com/servicemanagementserver102/setting-up-slas-1473873888.html | https://confluence.atlassian.com/servicemanagementserver102/setting-up-slas-1473873888.html
+  - Defining SLA policies | https://support.zendesk.com/hc/en-us/articles/4408829459866-Defining-SLA-policies
+  - Setting up SLAs - Jira Service Management Data Center 10.2 - Atlassian Documentation | https://confluence.atlassian.com/servicemanagementserver102/setting-up-slas-1473873888.html
+related:
+  - Customer updates are written by hand for every open case | /discovery/customer-case-updates-written-by-hand-for-every-open-case/
+  - Support tickets arrive without customer or product context | /discovery/support-tickets-arrive-without-customer-or-product-context-at-intake/
+  - Escalations that depend on agents knowing who to message | /discovery/support-escalations-depend-on-agents-knowing-who-to-message/
 summary: Timers tied to the wrong statuses count waiting time against you or stop for good. How to write clock rules, map statuses to them and test every path.
 layout: plain
 ---

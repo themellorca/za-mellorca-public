@@ -15,9 +15,13 @@ human_dividend: Presence and attention: with routine reminders automated and ope
 trade_off: Automated messages can feel impersonal; shared lists need discipline; self-service booking does not suit everyone; protecting greeting time may leave a phone unanswered briefly; wrong reminders create extra work.
 epistemic_state: HYPOTHESISED: reasoned from HSE guidance on job demands, the WHO fact sheet on mental health at work and Microsoft Bookings documentation, not from observed front-desk workloads in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
-  - https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview | https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Microsoft Bookings | https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - When Customer History Lets Staff Be Human Again | /moments/when-customer-history-lets-staff-be-human-again/
+  - Why Client Relationships Erode When Follow-Ups Slip | /moments/why-client-relationships-erode-when-follow-ups-slip/
+  - The family dinner that competes with a group chat | /moments/the-family-dinner-that-competes-with-a-group-chat/
 summary: Reception staff often greet customers while juggling callbacks, reminders and rebookings. How shared follow-up lists and routine automation free them to give real attention.
 layout: plain
 ---

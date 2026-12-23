@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate | https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate
-  - https://www.gov.uk/service-manual/measuring-success/data-you-must-publish | https://www.gov.uk/service-manual/measuring-success/data-you-must-publish
-  - https://www.gov.uk/service-manual/measuring-success/measuring-user-satisfaction | https://www.gov.uk/service-manual/measuring-success/measuring-user-satisfaction
+  - Measuring completion rate | https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate
+  - Data you must publish | https://www.gov.uk/service-manual/measuring-success/data-you-must-publish
+  - Measuring user satisfaction | https://www.gov.uk/service-manual/measuring-success/measuring-user-satisfaction
+related:
+  - How to Track Onboarding Progress Without Chasing People | /insights/how-to-track-onboarding-progress-without-chasing-people/
+  - How to Find Where Customers Drop Out of an Onboarding Process | /insights/how-to-find-where-customers-drop-out-of-an-onboarding-process/
+  - Why customers keep being asked for the same information | /insights/why-customers-are-asked-to-repeat-their-details/
 summary: Onboarding is where new customers decide whether the sale was a good idea. Here are the handful of measures that show whether yours works: completion, elapsed time, effort, rework, cost and early satisfaction.
 layout: plain
 ---

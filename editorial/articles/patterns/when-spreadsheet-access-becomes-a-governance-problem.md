@@ -14,10 +14,14 @@ observable_condition: A spreadsheet holding personal and financial data has been
 primary_identification: Access governance by accident: access to sensitive workbooks is granted one share at a time with no owner, no review and no link to roles, while sheet protection is mistaken for security.
 commercial_value_dimensions: Privacy and compliance risk, data accuracy, continuity and controlled growth
 sources:
-  - https://support.microsoft.com/en-us/excel/protection-and-security-in-excel | https://support.microsoft.com/en-us/excel/protection-and-security-in-excel
-  - https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07 | https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07
-  - https://learn.microsoft.com/en-us/sharepoint/understanding-permission-levels | https://learn.microsoft.com/en-us/sharepoint/understanding-permission-levels
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Protection and security in Excel - Microsoft Support | https://support.microsoft.com/en-us/excel/protection-and-security-in-excel
+  - Share files and folders in Microsoft OneDrive - Microsoft Support | https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07
+  - Understanding permission levels in SharePoint - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/understanding-permission-levels
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - When Shared Spreadsheets Become Informal Databases | /patterns/when-shared-spreadsheets-become-informal-databases/
+  - When the Real Problem Is the Process Behind the Spreadsheet | /patterns/when-the-real-problem-is-the-process-behind-the-spreadsheet/
+  - When Data Is Structured for Reporting Instead of Operations | /patterns/when-data-is-structured-for-reporting-instead-of-operations/
 summary: A workbook full of personal and financial data has been shared by link, copied and forwarded for years. Nobody can say who can open it today, and sheet passwords give false comfort.
 layout: plain
 ---

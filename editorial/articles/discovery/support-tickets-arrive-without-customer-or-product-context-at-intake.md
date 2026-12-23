@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support operations lead
 budget_owner: COO or customer experience director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/record-identification-rule | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/record-identification-rule
-  - https://support.zendesk.com/hc/en-us/articles/4408834799770-Creating-conditional-ticket-fields | https://support.zendesk.com/hc/en-us/articles/4408834799770-Creating-conditional-ticket-fields
+  - Identify customers automatically | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/record-identification-rule
+  - Creating conditional ticket fields | https://support.zendesk.com/hc/en-us/articles/4408834799770-Creating-conditional-ticket-fields
+related:
+  - Support cannot tell which product changes are creating new tickets | /discovery/support-cannot-tell-which-product-changes-create-new-ticket-demand/
+  - When one customer problem becomes three support cases across email, chat and phone | /discovery/email-chat-and-phone-contacts-that-become-duplicate-support-cases/
+  - Customer updates are written by hand for every open case | /discovery/customer-case-updates-written-by-hand-for-every-open-case/
 summary: When a new channel opens without intake questions or customer matching, agents start every ticket by asking who the customer is. How to set a minimum ticket standard.
 layout: plain
 ---

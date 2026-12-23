@@ -13,9 +13,13 @@ commercial_domain: Automation and Integration
 primary_pain: Automations built on screen scraping, beta features, undocumented endpoints or unversioned file formats break whenever the connected system changes
 primary_cost_mechanism: Recurring developer repair fees, process downtime between failure and fix, staff double-checking output they no longer trust, and higher risk with every change to undocumented, fragile automations
 sources:
-  - https://learn.microsoft.com/en-us/graph/versioning-and-support | https://learn.microsoft.com/en-us/graph/versioning-and-support
-  - https://docs.stripe.com/api/versioning | https://docs.stripe.com/api/versioning
-  - https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction | https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction
+  - Versioning, support, and breaking change policies for Microsoft Graph - Microsoft Graph | https://learn.microsoft.com/en-us/graph/versioning-and-support
+  - Versioning - Stripe API Reference | https://docs.stripe.com/api/versioning
+  - Introduction to desktop flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction
+related:
+  - The Integration That Is Always Being Fixed: Paying for Poorly Designed Connections | /impact/custom-integrations-constantly-need-repair-poorly-designed-connections-cost/
+  - Buying Software Before Asking How It Connects: The Cost of Integration Debt | /impact/new-software-added-without-integration-check-integration-debt-cost/
+  - Paying for Automation Platforms That Duplicate Tools You Already Own | /impact/automation-platforms-duplicating-existing-system-features-subscription-support-cost/
 summary: Automations built on screen scraping, beta features or unversioned connections break whenever the other side changes. Each repair invoice is small, but together they often exceed what a stable integration would have cost.
 layout: plain
 ---

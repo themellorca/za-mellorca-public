@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: High-volume repetitive tasks stay manual because each one takes only a minute or two, so nobody adds up the total time they consume across the team and the year
 primary_cost_mechanism: Salaried hours absorbed by thousands of small actions, slower customer response while staff work through queues of minor tasks, errors from repetitive copying, and capacity that has to be bought through extra hiring instead of released from existing staff
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/getting-started | https://learn.microsoft.com/en-us/power-automate/getting-started
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Explore the Power Automate home page - Power Automate | https://learn.microsoft.com/en-us/power-automate/getting-started
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - Small Glitches, Big Bill: The Cumulative Cost of Daily Tech Friction | /impact/daily-technology-friction-minor-annoyances-cumulative-productivity-cost/
+  - AI on Disconnected Systems: The Cost of Skipping Integration First | /impact/ai-before-system-integration-fragmented-operations-cost/
+  - Old Printers, Endless Tickets: The Support Cost of Ageing Peripherals | /impact/old-printers-peripherals-disproportionate-support-time-maintenance-cost/
 summary: No single copy-paste, status email or file rename looks worth automating. Repeated thousands of times a year across a team, these small tasks quietly consume salaried hours, delay customers and invite errors.
 layout: plain
 ---

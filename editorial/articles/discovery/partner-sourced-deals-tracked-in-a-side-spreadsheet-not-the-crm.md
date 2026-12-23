@@ -13,8 +13,12 @@ problem_domain: Sales Operations & CRM
 problem_owner: Channel or partner manager, with the sales operations lead
 budget_owner: Sales director or chief revenue officer
 sources:
-  - https://docs.oracle.com/cd/E18727_01/doc.121/e13588/T317305T317314.htm | https://docs.oracle.com/cd/E18727_01/doc.121/e13588/T317305T317314.htm
-  - https://learn.microsoft.com/en-us/partner-center/referrals/co-sell-overview | https://learn.microsoft.com/en-us/partner-center/referrals/co-sell-overview
+  - Oracle Partner Management Vendor User Guide | https://docs.oracle.com/cd/E18727_01/doc.121/e13588/T317305T317314.htm
+  - Co-sell with Microsoft sales teams and partners overview - Partner Center | https://learn.microsoft.com/en-us/partner-center/referrals/co-sell-overview
+related:
+  - Salespeople update the CRM only before forecast meetings | /discovery/why-crm-updates-happen-only-before-forecast-meetings/
+  - Forecast categories adjusted in a spreadsheet instead of the CRM | /discovery/forecast-category-overrides-made-in-spreadsheets-outside-the-crm/
+  - Sales activity metrics that reward volume instead of deal progress | /discovery/sales-activity-metrics-that-reward-volume-instead-of-deal-progress/
 summary: Reseller and referral deals that live in a channel manager's file cause conflicts, fee disputes and blind forecasts. How to register and tag them in the CRM.
 layout: plain
 ---

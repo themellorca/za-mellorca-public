@@ -13,8 +13,12 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR operations manager, with the IT lead or IT provider
 budget_owner: COO or HR director
 sources:
-  - https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
-  - https://learn.microsoft.com/en-us/autopilot/overview | https://learn.microsoft.com/en-us/autopilot/overview
+  - What are lifecycle workflows? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+  - Overview of Windows Autopilot | https://learn.microsoft.com/en-us/autopilot/overview
+related:
+  - When a manager change in HR never reaches approvals, reviews and org charts | /discovery/when-a-manager-change-in-hr-never-reaches-approvals-reviews-and-org-charts/
+  - Employee onboarding leaves HR chasing every other department | /discovery/employee-onboarding-leaves-hr-chasing-multiple-departments/
+  - Training assignments that don't change when employees change roles | /discovery/training-assignments-not-updated-when-employees-change-roles/
 summary: HR ticks off onboarding while the laptop for a home-based starter is still being requested by email. How to make the hire trigger a role-based equipment request with a due date.
 layout: plain
 ---

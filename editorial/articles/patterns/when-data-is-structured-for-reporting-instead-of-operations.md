@@ -14,8 +14,12 @@ observable_condition: Operational data is kept in a colour-coded grid shaped lik
 primary_identification: Report-shaped data: data is stored in the layout of its final report, with time as columns, meaning in formatting and totals mixed with records, so it cannot be filtered, counted or connected without being rebuilt.
 commercial_value_dimensions: Speed of daily decisions, analyst capacity, accuracy and scalability
 sources:
-  - https://www.jstatsoft.org/article/view/v059i10 | https://www.jstatsoft.org/article/view/v059i10
-  - https://learn.microsoft.com/en-us/power-query/unpivot-column | https://learn.microsoft.com/en-us/power-query/unpivot-column
+  - Tidy Data - Journal of Statistical Software | https://www.jstatsoft.org/article/view/v059i10
+  - Unpivot columns - Power Query | https://learn.microsoft.com/en-us/power-query/unpivot-column
+related:
+  - The Cost of Rebuilding the Same Spreadsheet Every Month | /patterns/the-cost-of-rebuilding-the-same-spreadsheet-every-month/
+  - When Spreadsheet Access Becomes a Governance Problem | /patterns/when-spreadsheet-access-becomes-a-governance-problem/
+  - When One Employee Understands the Workbook Nobody Else Can Touch | /patterns/when-one-employee-understands-the-workbook-nobody-else-can-touch/
 summary: The fleet workbook is a colour-coded grid that looks perfect in the monthly pack. Dispatchers still scroll and read colours to find a free truck, and analysts retype it to answer anything new.
 layout: plain
 ---

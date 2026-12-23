@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Reporting and Dashboards
 sources:
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
-  - https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+  - How to set performance metrics for your service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+related:
+  - How to Build an Operational Dashboard for Automated Work | /insights/how-to-build-an-operational-dashboard-for-automated-work/
+  - How to Stop Building Reports by Hand Every Week | /insights/how-to-stop-building-reports-by-hand-every-week/
+  - Why more dashboards do not automatically create better decisions | /insights/why-more-dashboards-do-not-automatically-create-better-decisions/
 summary: Watching everything stops working once a business has several sites, teams and systems. The traits that let a larger operation see trouble early without drowning managers in data.
 layout: plain
 ---

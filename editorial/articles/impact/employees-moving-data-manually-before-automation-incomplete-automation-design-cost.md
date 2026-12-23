@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Employees must retype, copy, clean or upload data by hand before an automated process can start, so the automation depends on manual preparation work
 primary_cost_mechanism: Administrative salaries spent feeding data to automations, errors introduced at the first step that flow through every automated stage, delays while data waits for the next manual upload, and reliance on unofficial spreadsheets known by few people
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
-  - https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction | https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Introduction to desktop flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction
+related:
+  - Two Hours of Checking Every Morning: The Cost of Manual Monitoring Work | /impact/manual-checks-reconciliations-notifications-not-automated-monitoring-labour-cost/
+  - No Register of What Is Automated: The Hidden Cost of Automation Sprawl | /impact/no-central-register-of-business-automations-automation-sprawl-risk-cost/
+  - Buying Software Before Asking How It Connects: The Cost of Integration Debt | /impact/new-software-added-without-integration-check-integration-debt-cost/
 summary: Orders retyped from PDFs, exports cleaned in Excel, reports saved to folders so a scheduled job can find them. When people must feed data to an automation, the business pays twice and errors start at step one.
 layout: plain
 ---

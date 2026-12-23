@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Automated processes run without a named manager accountable for their results, so nobody checks whether outputs remain correct or approves changes to their rules
 primary_cost_mechanism: Margin and money lost through errors that run unnoticed, management time spent establishing responsibility during incidents, rework from unapproved changes, and licence and support cost of automations nobody is entitled to retire
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/create-team-flows | https://learn.microsoft.com/en-us/power-automate/create-team-flows
-  - https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org | https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org
+  - Share a cloud flow - Power Automate | https://learn.microsoft.com/en-us/power-automate/create-team-flows
+  - Manage orphaned flows when owner leaves organization - Power Automate | https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org
+related:
+  - Shadow Automations: The Hidden Risk of Workflows Built Outside Oversight | /impact/personal-automations-outside-business-oversight-shadow-automation-continuity-risk/
+  - Paying to Fix the Same Automation Again: The Cost of Fragile Integrations | /impact/fragile-automations-unstable-interfaces-developer-maintenance-technical-shortcut-cost/
+  - When Business Rules Change but Automations Do Not: The Cost of Outdated Logic | /impact/automations-not-updated-when-business-rules-change-outdated-logic-cost/
 summary: When an automated process produces a wrong price, payment or message, the builder, the IT provider and the team that uses it often each assume someone else is answerable. That gap lets errors run for weeks.
 layout: plain
 ---

@@ -10,8 +10,12 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://popia.co.za/section-10-minimality/ | https://popia.co.za/section-10-minimality/
-  - https://design-system.service.gov.uk/patterns/question-pages/ | https://design-system.service.gov.uk/patterns/question-pages/
+  - Section 10 Minimality - POPIA | https://popia.co.za/section-10-minimality/
+  - Question pages – GOV.UK Design System | https://design-system.service.gov.uk/patterns/question-pages/
+related:
+  - How to Automate Customer Onboarding Without Making It Impersonal | /insights/how-to-automate-client-onboarding-and-keep-the-human-touch/
+  - How to Automate Follow-Up Without Annoying Customers | /insights/how-to-automate-follow-up-without-annoying-customers/
+  - How to Reduce Time-to-Value Through Better Systems | /insights/how-to-reduce-time-to-value-through-better-systems/
 summary: Customers lose patience when every team asks the same questions. How to define requirements as reusable data, store them where every team can read them, and keep them current.
 layout: plain
 ---

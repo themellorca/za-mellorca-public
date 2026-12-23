@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service or support team lead
 budget_owner: COO or customer experience director
 sources:
-  - https://support.atlassian.com/jira-service-management-cloud/docs/what-are-escalation-policies/ | https://support.atlassian.com/jira-service-management-cloud/docs/what-are-escalation-policies/
-  - https://support.zendesk.com/hc/en-us/articles/4408844206746-Using-side-conversations-in-tickets-Collaboration-add-on- | https://support.zendesk.com/hc/en-us/articles/4408844206746-Using-side-conversations-in-tickets-Collaboration-add-on-
+  - What are escalation policies? - Jira Service Management Cloud - Atlassian Support | https://support.atlassian.com/jira-service-management-cloud/docs/what-are-escalation-policies/
+  - About side conversations | https://support.zendesk.com/hc/en-us/articles/4408844206746-Using-side-conversations-in-tickets-Collaboration-add-on-
+related:
+  - Support agents keep troubleshooting notes outside the knowledge base | /discovery/support-agents-keep-troubleshooting-notes-outside-the-knowledge-base/
+  - Customers have to repeat their problem after every handoff | /discovery/customers-repeat-the-same-problem-after-every-handoff/
+  - Service-level timers that do not pause or restart correctly across ticket statuses | /discovery/service-level-timers-pause-and-restart-wrongly-across-ticket-statuses/
 summary: When the route to a specialist lives in senior agents' heads and private chats, cases stall and customers go around support. How to map escalations to team queues with time limits.
 layout: plain
 ---

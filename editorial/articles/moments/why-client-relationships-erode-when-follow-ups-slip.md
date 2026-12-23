@@ -15,9 +15,13 @@ human_dividend: Predictability: clients know promised dates are kept and that an
 trade_off: Logging takes time and can feel like admin; systems cost money and give false confidence if neglected; some clients want one personal contact; writing promises down can make people cautious.
 epistemic_state: HYPOTHESISED: reasoned from vendor documentation on activity tracking, the Consumer Protection Act framework and HSE support guidance, not from measured client retention in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/sales/manage-activities | https://learn.microsoft.com/en-us/dynamics365/sales/manage-activities
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
+  - Track and manage activities | https://learn.microsoft.com/en-us/dynamics365/sales/manage-activities
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+related:
+  - The Front Desk That Has Time to Look Up | /moments/the-front-desk-that-has-time-to-look-up/
+  - When Teams Across Sites Stop Feeling Like One Team | /moments/when-teams-across-sites-stop-feeling-like-one-team/
+  - When Customer History Lets Staff Be Human Again | /moments/when-customer-history-lets-staff-be-human-again/
 summary: Long-standing clients rarely leave after one mistake. They drift after months of late quotes, missed calls and repeated explanations. How shared promises restore steady follow-through.
 layout: plain
 ---

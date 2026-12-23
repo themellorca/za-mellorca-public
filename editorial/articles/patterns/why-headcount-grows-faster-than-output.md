@@ -14,8 +14,12 @@ observable_condition: The team has grown faster than the number of orders, jobs 
 primary_identification: Capacity absorbed by internal work: effort per unit of output is not falling because coordination, correction and administration grow with volume and are relieved by hiring rather than redesign.
 commercial_value_dimensions: Margin, operating leverage, scalability and management capacity
 sources:
-  - https://www.bls.gov/productivity/ | https://www.bls.gov/productivity/
-  - https://www.lean.org/lexicon-terms/muda/ | https://www.lean.org/lexicon-terms/muda/
+  - Productivity Home Page : U.S. Bureau of Labor Statistics | https://www.bls.gov/productivity/
+  - Muda, Mura, Muri - Get a Quick Introduction - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/muda/
+related:
+  - When Operational Complexity Grows Faster Than Revenue | /patterns/when-operational-complexity-grows-faster-than-revenue/
+  - Why does revenue growth always require more admin staff? | /patterns/why-revenue-growth-requires-more-admin-staff/
+  - Why Managers Spend More Time Coordinating as Teams Expand | /patterns/why-managers-spend-more-time-coordinating-as-teams-expand/
 summary: Every hire made sense at the time, yet each person now delivers less than before. Why internal work quietly absorbs new capacity, and how to measure and reverse it.
 layout: plain
 ---

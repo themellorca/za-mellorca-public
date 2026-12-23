@@ -15,9 +15,13 @@ human_dividend: Time and presence: with shared records, an explicit list of what
 trade_off: Shared records need discipline and can feel exposing; reducing targets or hiring temporary help costs money; spreading cover adds handoffs; some colleagues value cover as a learning opportunity.
 epistemic_state: HYPOTHESISED: reasoned from the Basic Conditions of Employment Act's sick leave provisions and HSE guidance on sickness absence and work demands, not from measured cover workload data in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
-  - https://www.hse.gov.uk/sicknessabsence/ | https://www.hse.gov.uk/sicknessabsence/
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+  - Managing sick leave and return to work - HSE | https://www.hse.gov.uk/sicknessabsence/
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+related:
+  - The Mental Load of Remembering Every Deadline | /moments/the-mental-load-of-remembering-every-deadline/
+  - When Emergency Contacts Are Out of Date | /moments/when-emergency-contacts-are-out-of-date/
+  - The sleep lost over a system nobody else understands | /moments/the-sleep-lost-over-a-system-only-one-person-understands/
 summary: When someone is off sick, their work often lands on one colleague without any change to that person's own load. How shared records and planned cover help.
 layout: plain
 ---

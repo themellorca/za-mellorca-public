@@ -13,9 +13,13 @@ commercial_domain: Technology Operations
 primary_pain: AI tools are used to generate more documents, messages and analysis, while the step that actually limits delivery, such as approvals, scheduling or data capture, stays exactly as slow as before
 primary_cost_mechanism: Licence fees and staff time spent producing and reviewing extra AI-generated material, managers' attention consumed by longer outputs, unchanged lead times and revenue capacity, and AI budgets justified by activity rather than by throughput gains
 sources:
-  - https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity | https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
-  - https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10 | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+  - AI-Generated “Workslop” Is Destroying Productivity | https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Artificial Intelligence Risk Management Framework (AI RMF 1.0) | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+related:
+  - Undocumented Servers and Cloud Systems: The Cost of Slow Fixes and Risky Changes | /impact/undocumented-server-hosting-cloud-architecture-slow-troubleshooting-risky-change-cost/
+  - Connected but Undocumented: The Cost of Integrations Only One Person Understands | /impact/system-connections-undocumented-maintenance-outages-individual-dependency-cost/
+  - When Only Your IT Supplier Knows How Things Work: The Cost of Lock-In | /impact/technology-knowledge-held-only-by-outside-provider-supplier-lock-in-cost/
 summary: Longer reports, more emails and more drafts can look like progress. If the step that actually limits delivery has not moved, AI has added reading and review work without improving throughput or margin.
 layout: plain
 ---

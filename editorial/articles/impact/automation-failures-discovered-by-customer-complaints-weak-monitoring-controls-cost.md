@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Automations fail without alerting anyone responsible, so customers or partners discover the failure days later through missing statements, confirmations or payments
 primary_cost_mechanism: Delayed collections and revenue while the failure runs undetected, staff time to re-run, reconcile and apologise, and damage to customer trust when the customer notices before the business does
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/understand-flow-failure-notifications | https://learn.microsoft.com/en-us/power-automate/understand-flow-failure-notifications
-  - https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
+  - Understand flow failure notifications in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/understand-flow-failure-notifications
+  - Employ robust error handling - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling
+related:
+  - When Customers Find the Broken Integration Before You Do | /impact/integrations-breaking-silently-customers-report-failure-first-cost/
+  - Two Hours of Checking Every Morning: The Cost of Manual Monitoring Work | /impact/manual-checks-reconciliations-notifications-not-automated-monitoring-labour-cost/
+  - Buying Software Before Asking How It Connects: The Cost of Integration Debt | /impact/new-software-added-without-integration-check-integration-debt-cost/
 summary: Statements not sent, orders not confirmed, payments not posted. When an automation breaks and nobody is alerted, a customer complaint becomes the warning system and every day of delay adds to the cost.
 layout: plain
 ---

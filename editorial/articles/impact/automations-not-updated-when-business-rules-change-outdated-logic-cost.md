@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Business, commercial and regulatory rules change while the automations that apply them keep running outdated logic
 primary_cost_mechanism: Incorrect commission, pricing and payment outcomes applied at scale, correction and reconciliation effort, adviser fees and possible penalties where tax or payroll is affected, and damaged trust with staff and customers
 sources:
-  - https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/ | https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/
-  - https://learn.microsoft.com/en-us/power-apps/maker/data-platform/environmentvariables | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/environmentvariables
+  - Rates of Tax for Individuals - South African Revenue Service | https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/
+  - Use environment variables in Power Platform solutions - Power Apps | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/environmentvariables
+related:
+  - When Customers Find the Broken Integration Before You Do | /impact/integrations-breaking-silently-customers-report-failure-first-cost/
+  - No Register of What Is Automated: The Hidden Cost of Automation Sprawl | /impact/no-central-register-of-business-automations-automation-sprawl-risk-cost/
+  - Automations Tied to Employee Logins: What Breaks When People Move On | /impact/automations-running-on-employee-accounts-not-service-identities-staff-change-failure-cost/
 summary: Commission scales, discounts, approval limits and tax thresholds change, but the automations that apply them keep running last year's logic until a costly error exposes the gap.
 layout: plain
 ---

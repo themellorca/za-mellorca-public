@@ -14,9 +14,13 @@ observable_condition: One employee maintains a pricing or planning workbook that
 primary_identification: Single-custodian logic: business rules are encoded in undocumented, unlabelled and untested formulas, so understanding and changing them depends on one person's memory.
 commercial_value_dimensions: Speed of change, pricing accuracy, continuity and scalability
 sources:
-  - https://support.microsoft.com/en-us/office/display-the-relationships-between-formulas-and-cells-a59bef2b-3701-46bf-8ff1-d3518771d507 | https://support.microsoft.com/en-us/office/display-the-relationships-between-formulas-and-cells-a59bef2b-3701-46bf-8ff1-d3518771d507
-  - https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c | https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c
-  - https://eusprig.org/research-info/horror-stories/ | https://eusprig.org/research-info/horror-stories/
+  - Display the relationships between formulas and cells - Microsoft Support | https://support.microsoft.com/en-us/office/display-the-relationships-between-formulas-and-cells-a59bef2b-3701-46bf-8ff1-d3518771d507
+  - Overview of Excel tables - Microsoft Support | https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c
+  - Horror Stories - European Spreadsheet Risk Interest Group | https://eusprig.org/research-info/horror-stories/
+related:
+  - Why Teams Keep Creating Trackers for Things the System Should Track | /patterns/why-teams-keep-creating-trackers-the-system-should-handle/
+  - The hidden risk of one file controlling an operation | /patterns/the-hidden-risk-of-one-file-controlling-an-operation/
+  - The Cost of Rebuilding the Same Spreadsheet Every Month | /patterns/the-cost-of-rebuilding-the-same-spreadsheet-every-month/
 summary: Pricing or planning logic lives in a workbook only its author can safely change. Every update waits for them, nobody checks their work, and a junior hire still sends inputs to the senior colleague.
 layout: plain
 ---

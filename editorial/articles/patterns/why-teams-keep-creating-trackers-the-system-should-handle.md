@@ -14,8 +14,12 @@ observable_condition: Teams copy job, order and invoice details from the main sy
 primary_identification: Duplicate tracking for work-in-progress visibility: the system records transactions but has no statuses, follow-up fields or queue views for work in progress, so each team rebuilds them by hand.
 commercial_value_dimensions: Capacity, data accuracy, continuity, cash flow and scalability
 sources:
-  - https://support.microsoft.com/en-us/office/create-change-or-delete-a-view-of-a-list-or-library-27ae65b8-bc5b-4949-b29b-4ee87144a9c9 | https://support.microsoft.com/en-us/office/create-change-or-delete-a-view-of-a-list-or-library-27ae65b8-bc5b-4949-b29b-4ee87144a9c9
-  - https://support.microsoft.com/en-us/sharepoint/lists/track-information-for-your-business | https://support.microsoft.com/en-us/sharepoint/lists/track-information-for-your-business
+  - Create, change, or delete a view of a list or library - Microsoft Support | https://support.microsoft.com/en-us/office/create-change-or-delete-a-view-of-a-list-or-library-27ae65b8-bc5b-4949-b29b-4ee87144a9c9
+  - Track information for your business - Microsoft Support | https://support.microsoft.com/en-us/sharepoint/lists/track-information-for-your-business
+related:
+  - The hidden risk of one file controlling an operation | /patterns/the-hidden-risk-of-one-file-controlling-an-operation/
+  - Why teams build spreadsheets after the business buys enterprise software | /patterns/why-teams-build-spreadsheets-after-the-business-buys-enterprise-software/
+  - Why People Email Files That Should Be Shared Records | /patterns/why-people-email-files-that-should-be-shared-records/
 summary: The system holds every job, order and invoice, yet each team keeps its own list of what is waiting. The trackers copy system data and add the one thing missing: a view of stuck work.
 layout: plain
 ---

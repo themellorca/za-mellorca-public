@@ -14,8 +14,12 @@ observable_condition: Requests are added as rows in a shared spreadsheet and app
 primary_identification: Spreadsheet-recorded approvals: the sheet holds the decision but provides no notification, queue, timestamps or approver control, so delay cannot be seen or managed.
 commercial_value_dimensions: Speed, cost control, manager capacity, accountability and accuracy
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
-  - https://support.microsoft.com/en-us/office/require-approval-of-items-in-a-list-or-library-cd0761c4-8c3f-4ea2-9435-13c28aa23d08 | https://support.microsoft.com/en-us/office/require-approval-of-items-in-a-list-or-library-cd0761c4-8c3f-4ea2-9435-13c28aa23d08
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Require approval of items in a list or library - Microsoft Support | https://support.microsoft.com/en-us/office/require-approval-of-items-in-a-list-or-library-cd0761c4-8c3f-4ea2-9435-13c28aa23d08
+related:
+  - The Signs That a Spreadsheet Should Become a Proper Workflow | /patterns/signs-a-spreadsheet-should-become-a-proper-workflow/
+  - When Shared Spreadsheets Become Informal Databases | /patterns/when-shared-spreadsheets-become-informal-databases/
+  - When the Real Problem Is the Process Behind the Spreadsheet | /patterns/when-the-real-problem-is-the-process-behind-the-spreadsheet/
 summary: Requests are added as rows and approved by typing initials in a column. Nobody is notified, nobody can see how long anything has waited, and WhatsApp messages decide which requests move first.
 layout: plain
 ---

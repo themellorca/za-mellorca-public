@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Automation is run as a technical exploration by IT, so projects are chosen for ease or interest rather than for their effect on revenue, margin, cash or capacity
 primary_cost_mechanism: Budget and staff time spent on automations with little business effect, delayed savings from untouched bottlenecks in orders, billing and collections, ongoing maintenance of low-value automations, and lost management confidence in funding automation
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/guidance/automation-kit/overview/automation-coe-strategy | https://learn.microsoft.com/en-us/power-automate/guidance/automation-kit/overview/automation-coe-strategy
-  - https://learn.microsoft.com/en-us/power-platform/guidance/adoption/business-value | https://learn.microsoft.com/en-us/power-platform/guidance/adoption/business-value
+  - Automation Center of Excellence strategy with the Automation Kit - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/automation-kit/overview/automation-coe-strategy
+  - Measure and communicate the business value of Power Platform solutions - Power Platform | https://learn.microsoft.com/en-us/power-platform/guidance/adoption/business-value
+related:
+  - Buying Software Before Asking How It Connects: The Cost of Integration Debt | /impact/new-software-added-without-integration-check-integration-debt-cost/
+  - When Customers Find the Broken Integration Before You Do | /impact/integrations-breaking-silently-customers-report-failure-first-cost/
+  - Automation That Starts Too Late: The Cost of Manual Data Feeding | /impact/employees-moving-data-manually-before-automation-incomplete-automation-design-cost/
 summary: When automation is left to IT to explore, effort flows to what is easy or interesting to build. The bottlenecks that limit revenue, margin and cash stay manual, and the programme struggles to show any return.
 layout: plain
 ---

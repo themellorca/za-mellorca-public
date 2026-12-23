@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Support team lead or customer service manager
 budget_owner: COO or operations director
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408835103898-Working-with-problem-and-incident-tickets | https://support.zendesk.com/hc/en-us/articles/4408835103898-Working-with-problem-and-incident-tickets
-  - https://support.atlassian.com/statuspage/docs/create-an-incident/ | https://support.atlassian.com/statuspage/docs/create-an-incident/
+  - Working with problem and incident tickets | https://support.zendesk.com/hc/en-us/articles/4408835103898-Working-with-problem-and-incident-tickets
+  - Create an incident - Statuspage - Atlassian Support | https://support.atlassian.com/statuspage/docs/create-an-incident/
+related:
+  - Customer sentiment is detected but never changes how tickets are routed | /discovery/customer-sentiment-is-detected-but-never-changes-routing/
+  - When support cases bounce between regional teams and nobody owns them | /discovery/support-cases-bounce-between-regional-teams-with-no-clear-owner/
+  - Support cannot tell which product changes are creating new tickets | /discovery/support-cannot-tell-which-product-changes-create-new-ticket-demand/
 summary: When a shared fault hits many customers, a one-ticket-per-contact help desk answers each separately. How to declare an incident, link tickets and tell customers once.
 layout: plain
 ---

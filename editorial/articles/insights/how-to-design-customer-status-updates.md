@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://design-system.service.gov.uk/patterns/confirmation-pages/ | https://design-system.service.gov.uk/patterns/confirmation-pages/
-  - https://www.nngroup.com/articles/visibility-system-status/ | https://www.nngroup.com/articles/visibility-system-status/
-  - https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service | https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service
+  - Confirmation pages – GOV.UK Design System | https://design-system.service.gov.uk/patterns/confirmation-pages/
+  - Visibility of System Status | https://www.nngroup.com/articles/visibility-system-status/
+  - Consumer Protection Act, 2008 (Act No. 68 of 2008) - 54. Consumer's rights to demand quality service - Acts Online | https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service
+related:
+  - How to Design Better New-Customer Intake | /insights/how-to-design-a-new-customer-intake-that-collects-once-and-starts-right/
+  - How to Track Onboarding Progress Without Chasing People | /insights/how-to-track-onboarding-progress-without-chasing-people/
+  - When Customer Onboarding Needs Redesign Rather Than More Staff | /insights/when-customer-onboarding-needs-redesign-rather-than-more-staff/
 summary: Good status updates answer the customer's real questions before they ask. How to choose the moments that matter, what each update should say, and how to handle delays honestly.
 layout: plain
 ---

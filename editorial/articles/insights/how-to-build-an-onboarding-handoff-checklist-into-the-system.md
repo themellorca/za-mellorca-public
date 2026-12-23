@@ -10,9 +10,13 @@ published_date: 2026-12-23
 updated_date: 2026-12-23
 eyebrow: Customer Operations
 sources:
-  - https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources | https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources
+  - Tool and Resources | https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources
   - https://help.salesforce.com/apex/HTViewHelpDoc?id=path_overview.htm | https://help.salesforce.com/apex/HTViewHelpDoc?id=path_overview.htm
-  - https://trailhead.salesforce.com/content/learn/modules/sales_admin_optimize_salesforce_for_selling/sales_admin_optimize_for_selling_unit_1 | https://trailhead.salesforce.com/content/learn/modules/sales_admin_optimize_salesforce_for_selling/sales_admin_optimize_for_selling_unit_1
+  - Optimize Sales Processes with Path in Salesforce | https://trailhead.salesforce.com/content/learn/modules/sales_admin_optimize_salesforce_for_selling/sales_admin_optimize_for_selling_unit_1
+related:
+  - How to Automate Customer Onboarding Without Making It Impersonal | /insights/how-to-automate-client-onboarding-and-keep-the-human-touch/
+  - How to Find Where Customers Drop Out of an Onboarding Process | /insights/how-to-find-where-customers-drop-out-of-an-onboarding-process/
+  - What a Well-Engineered Customer Onboarding System Looks Like | /insights/what-a-well-engineered-customer-onboarding-system-looks-like/
 summary: A handoff checklist kept in a document is easily skipped. How to turn it into stage gates, required items and named confirmations inside the systems where onboarding work happens.
 layout: plain
 ---

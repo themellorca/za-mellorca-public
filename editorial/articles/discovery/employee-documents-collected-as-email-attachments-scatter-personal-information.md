@@ -15,6 +15,10 @@ budget_owner: HR director or COO
 sources:
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf
   - https://www.gov.za/sites/default/files/gcis_document/201409/a75-97.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/a75-97.pdf
+related:
+  - Probation and review dates in a spreadsheet: why decisions get missed | /discovery/probation-end-dates-in-hr-spreadsheets-leave-no-recorded-decision/
+  - Why payroll keeps receiving late or incomplete employee changes | /discovery/payroll-receives-late-or-incomplete-employee-changes/
+  - Training assignments that don't change when employees change roles | /discovery/training-assignments-not-updated-when-employees-change-roles/
 summary: Identity copies, bank letters and certificates land in HR inboxes and then live in many places at once. How to move collection into one controlled employee record.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Automation and Integration
 primary_pain: Each process exception is automated as its own workflow or branch, so one business process ends up with many near-identical automations that are hard to test and change
 primary_cost_mechanism: Consultant build hours for rarely used variants, maintenance effort multiplied by the number of variants for every system or rule change, customer-facing errors from untested branches, and staff time spent re-checking output they no longer trust
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
-  - https://learn.microsoft.com/en-us/power-platform/guidance/adoption/business-value | https://learn.microsoft.com/en-us/power-platform/guidance/adoption/business-value
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Measure and communicate the business value of Power Platform solutions - Power Platform | https://learn.microsoft.com/en-us/power-platform/guidance/adoption/business-value
+related:
+  - Export, Fix, Import: The Hidden Cost of Spreadsheets Connecting Core Systems | /impact/spreadsheet-exports-imports-connecting-core-systems-manual-integration-cost/
+  - Buying Software Before Asking How It Connects: The Cost of Integration Debt | /impact/new-software-added-without-integration-check-integration-debt-cost/
+  - When Automation Replaces Judgement It Still Needs: The Cost of Wrong Decisions | /impact/automation-removing-human-judgement-where-still-required-incorrect-automated-decisions-cost/
 summary: Building a new workflow or branch for every special case feels quick at the time. Years later the business is maintaining a dozen versions of one process, and every rule change has to be made in each of them.
 layout: plain
 ---

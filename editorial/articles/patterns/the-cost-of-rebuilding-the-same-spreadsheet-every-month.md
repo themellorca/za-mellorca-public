@@ -14,8 +14,12 @@ observable_condition: Each month a staff member copies last month's workbook, pa
 primary_identification: Manual report reconstruction: data getting, cleaning and combining steps are performed by hand each cycle instead of being defined once and refreshed.
 commercial_value_dimensions: Finance and management capacity, reporting speed, accuracy and continuity
 sources:
-  - https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a | https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a
-  - https://support.microsoft.com/en-us/office/refresh-an-external-data-connection-in-excel-1524175f-777a-48fc-8fc7-c8514b984440 | https://support.microsoft.com/en-us/office/refresh-an-external-data-connection-in-excel-1524175f-777a-48fc-8fc7-c8514b984440
+  - About Power Query in Excel - Microsoft Support | https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a
+  - Refresh an external data connection in Excel - Microsoft Support | https://support.microsoft.com/en-us/office/refresh-an-external-data-connection-in-excel-1524175f-777a-48fc-8fc7-c8514b984440
+related:
+  - When Growth Turns a Useful Spreadsheet Into Technical Debt | /patterns/when-growth-turns-a-useful-spreadsheet-into-technical-debt/
+  - When Data Is Structured for Reporting Instead of Operations | /patterns/when-data-is-structured-for-reporting-instead-of-operations/
+  - When One Employee Understands the Workbook Nobody Else Can Touch | /patterns/when-one-employee-understands-the-workbook-nobody-else-can-touch/
 summary: Copying last month's workbook, pasting fresh exports and repairing broken formulas is a hidden monthly process. Here is why it never gets faster and how to replace it with a refresh.
 layout: plain
 ---

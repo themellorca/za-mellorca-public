@@ -13,9 +13,13 @@ commercial_domain: AI Governance
 primary_pain: AI agents run in production without anyone reviewing their actions, so behaviour that drifts outside expectations goes unseen
 primary_cost_mechanism: Unintended commitments made in the business's name, errors repeated at volume until an outsider notices, damaged customer and supplier trust, unobserved usage cost growth, and slow, expensive investigations without logs
 sources:
-  - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
-  - https://airc.nist.gov/airmf-resources/playbook/manage/ | https://airc.nist.gov/airmf-resources/playbook/manage/
-  - https://learn.microsoft.com/microsoft-copilot-studio/analytics-improve-agent-health | https://learn.microsoft.com/microsoft-copilot-studio/analytics-improve-agent-health
+  - LLM06:2025 Excessive Agency | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+  - Manage - AIRC | https://airc.nist.gov/airmf-resources/playbook/manage/
+  - Monitor autonomous agents - Microsoft Copilot Studio | https://learn.microsoft.com/microsoft-copilot-studio/analytics-improve-agent-health
+related:
+  - When Nobody Owns the Outcome: Automating Decisions with AI Too Early | /impact/automating-decisions-with-ai-before-defining-accountability-outcome-ownership-cost/
+  - Buying AI because competitors are: The cost of spending without a business case | /impact/buying-ai-without-defined-business-problem-cost/
+  - No Rules for AI Tools: The Cost of Uncontrolled Data Entry | /impact/no-rules-for-company-information-entered-into-ai-tools-compliance-cost/
 summary: An AI agent that behaved well in its pilot can drift once real inputs, model updates and system changes arrive. Without logs, sampling and alerts, its mistakes repeat for weeks before a customer or supplier points them out.
 layout: plain
 ---

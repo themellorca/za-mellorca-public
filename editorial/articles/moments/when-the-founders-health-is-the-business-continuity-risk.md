@@ -15,9 +15,13 @@ human_dividend: Optionality and predictability: with second administrators, an u
 trade_off: Sharing access and signing authority adds misuse and error risk that controls only partly offset; dual approval adds steps; some founders find letting go uncomfortable and planning for illness unpleasant.
 epistemic_state: HYPOTHESISED: reasoned from Ready.gov continuity planning guidance, Microsoft's emergency access account recommendations and WHO/ILO findings on long working hours, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.ready.gov/business/emergency-plans/continuity-planning | https://www.ready.gov/business/emergency-plans/continuity-planning
-  - https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
-  - https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo | https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo
+  - Business Continuity Planning | https://www.ready.gov/business/emergency-plans/continuity-planning
+  - Manage emergency access admin accounts - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+  - Long working hours increasing deaths from heart disease and stroke: WHO, ILO | https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo
+related:
+  - The Weekend Recovery That Gets Cut Short | /moments/the-weekend-recovery-that-gets-cut-short/
+  - Why Phishing Training Isn't Enough Without Better Systems | /moments/why-phishing-training-isnt-enough-without-better-systems/
+  - The Mental Load of Remembering Every Deadline | /moments/the-mental-load-of-remembering-every-deadline/
 summary: When one person holds every login, bank mandate and approval, illness stalls the business and recovery gets cut short. How to spread authority safely.
 layout: plain
 ---
