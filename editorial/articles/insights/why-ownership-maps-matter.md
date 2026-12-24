@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Process Documentation
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_resource_owners.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_resource_owners.html
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_proc_owners.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_proc_owners.html
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_responsibilities_ownership.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_responsibilities_ownership.html
+  - OPS02-BP01 Resources have identified owners - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_resource_owners.html
+  - OPS02-BP02 Processes and procedures have identified owners - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_proc_owners.html
+  - OPS02-BP04 Mechanisms exist to manage responsibilities and ownership - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_responsibilities_ownership.html
+related:
+  - How to Document Integrations So Someone Else Can Maintain Them | /insights/how-to-document-integrations-so-someone-else-can-maintain-them/
+  - When a Checklist Is Better Than an SOP | /insights/when-a-checklist-is-better-than-an-sop-for-routine-business-tasks/
+  - What a System Runbook Should Contain | /insights/what-a-system-runbook-should-contain/
 summary: An ownership map is one page that shows who is responsible for each system, process, data set and supplier relationship. Why it saves time in incidents, changes and staff departures, and how to build one in an afternoon.
 layout: plain
 ---

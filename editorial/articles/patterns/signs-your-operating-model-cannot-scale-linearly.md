@@ -14,8 +14,12 @@ observable_condition: Teams work to fixed staff-to-volume ratios, time per trans
 primary_identification: Linear operating model: most per-item work is manual handling done by people, so effort, headcount, training and coordination rise in direct proportion to volume.
 commercial_value_dimensions: Operating leverage, margin, growth speed and quality risk
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - Why a manual process gets harder to run every time volume grows | /patterns/why-a-manual-process-gets-harder-to-run-every-time-volume-grows/
+  - Why Digital Operations Determine How Far Headcount Can Stretch | /patterns/why-digital-operations-determine-how-far-headcount-can-stretch/
+  - When Founder-Led Operations Stop Scaling | /patterns/when-founder-led-operations-stop-scaling/
 summary: Fixed staffing ratios, the same minutes per transaction at any volume and growth plans that start with hiring all point to an operating model that only scales by adding people.
 layout: plain
 ---

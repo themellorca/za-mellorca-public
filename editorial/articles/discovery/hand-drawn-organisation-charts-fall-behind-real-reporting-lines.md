@@ -13,9 +13,13 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR manager or people operations lead
 budget_owner: HR director, COO or managing director
 sources:
-  - https://support.microsoft.com/en-us/people-skills/org-explorer | https://support.microsoft.com/en-us/people-skills/org-explorer
-  - https://learn.microsoft.com/en-us/viva/orgdata-attributes | https://learn.microsoft.com/en-us/viva/orgdata-attributes
-  - https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision
+  - Org Explorer - Microsoft Support | https://support.microsoft.com/en-us/people-skills/org-explorer
+  - Microsoft 365 Organizational Data Service - Attribute reference - Microsoft 365 Apps | https://learn.microsoft.com/en-us/viva/orgdata-attributes
+  - Plan cloud HR application to Microsoft Entra user provisioning - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision
+related:
+  - Employee onboarding leaves HR chasing every other department | /discovery/employee-onboarding-leaves-hr-chasing-multiple-departments/
+  - Why payroll keeps receiving late or incomplete employee changes | /discovery/payroll-receives-late-or-incomplete-employee-changes/
+  - Why benefit changes get typed into HR, payroll and the provider separately | /discovery/benefit-changes-keyed-separately-into-hr-payroll-and-provider-portals/
 summary: Org charts kept as slides are redrawn after the fact, hiding acting heads, vacancies and dotted lines. How to generate the chart from a maintained reporting-line field before a new HR system goes live.
 layout: plain
 ---

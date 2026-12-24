@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Process Improvement
 sources:
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_neg_team_agreements.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_neg_team_agreements.html
-  - https://teamtopologies.com/key-concepts | https://teamtopologies.com/key-concepts
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+  - OPS02-BP06 Responsibilities between teams are predefined or negotiated - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_neg_team_agreements.html
+  - Key concepts and practices for applying a Team Topologies approach to team-of-teams org design — Team Topologies - Organizing for fast flow | https://teamtopologies.com/key-concepts
+related:
+  - What a Business Looks Like After Avoidable Manual Work Is Removed | /insights/what-a-business-looks-like-after-avoidable-manual-work-is-removed/
+  - How to Find Steps That Exist Only Because the System Is Bad | /insights/how-to-find-steps-that-exist-only-because-the-system-is-bad/
+  - How to Reduce Spreadsheet-Based Reconciliation | /insights/how-to-reduce-spreadsheet-based-reconciliation/
 summary: When sales, operations, finance and support work reliably together, certain things are true every week. Seven observable signs, how to test your business against them and where to start if several are missing.
 layout: plain
 ---

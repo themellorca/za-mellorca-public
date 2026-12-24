@@ -13,9 +13,13 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR operations manager
 budget_owner: HR director or COO
 sources:
-  - https://learn.microsoft.com/en-us/exchange/collaboration-exo/shared-mailboxes | https://learn.microsoft.com/en-us/exchange/collaboration-exo/shared-mailboxes
-  - https://support.atlassian.com/jira-service-management-cloud/docs/what-are-slas-and-how-do-i-view-them-in-my-service-project/ | https://support.atlassian.com/jira-service-management-cloud/docs/what-are-slas-and-how-do-i-view-them-in-my-service-project/
+  - Shared mailboxes in Exchange Online | https://learn.microsoft.com/en-us/exchange/collaboration-exo/shared-mailboxes
+  - About service level agreements (SLAs) - Jira Service Management Cloud - Atlassian Support | https://support.atlassian.com/jira-service-management-cloud/docs/what-are-slas-and-how-do-i-view-them-in-my-service-project/
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf
+related:
+  - Why contractor records live outside HR and what it costs at payroll time | /discovery/contractor-records-kept-outside-hr-and-payroll-workforce-register/
+  - Why employee documents collected by email attachment get lost and exposed | /discovery/employee-documents-collected-as-email-attachments-scatter-personal-information/
+  - Employee onboarding leaves HR chasing every other department | /discovery/employee-onboarding-leaves-hr-chasing-multiple-departments/
 summary: One HR address receives letters, pay queries and grievances, and nobody can say who owns each one or how long it has waited. How to give every employee query an owner, a status and a target.
 layout: plain
 ---

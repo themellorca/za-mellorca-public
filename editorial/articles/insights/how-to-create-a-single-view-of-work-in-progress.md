@@ -10,8 +10,12 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Workflow Design
 sources:
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
-  - https://www.gov.uk/service-manual/agile-delivery/agile-tools-techniques | https://www.gov.uk/service-manual/agile-delivery/agile-tools-techniques
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+  - Agile tools and techniques | https://www.gov.uk/service-manual/agile-delivery/agile-tools-techniques
+related:
+  - How to See Work That Is Stuck Between Teams | /insights/how-to-see-work-that-is-stuck-between-teams/
+  - How to Design a Service Delivery Workflow | /insights/how-to-design-a-service-delivery-workflow/
+  - How to Design a Workflow Around Outcomes Instead of Departments | /insights/how-to-design-a-workflow-around-outcomes-instead-of-departments/
 summary: Open jobs scattered across inboxes, spreadsheets and apps hide delays until customers complain. How to define work items, states and ages so one shared view shows what is under way.
 layout: plain
 ---

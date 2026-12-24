@@ -15,9 +15,13 @@ human_dividend: Predictability: agreed definitions and one labelled report mean 
 trade_off: Agreeing definitions can cause its own conflict; some people lose control of their reports; tools and clean-up cost money; one version can hide legitimate differences; shared figures do not fix poor incentives.
 epistemic_state: HYPOTHESISED: reasoned from HSE guidance on relationships at work, UK government data guidance and Power BI endorsement documentation, not from measured conflict levels in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/relationships.htm | https://www.hse.gov.uk/stress/standards/relationships.htm
-  - https://www.gov.uk/guidance/make-better-use-of-data | https://www.gov.uk/guidance/make-better-use-of-data
-  - https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-endorsement-overview | https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-endorsement-overview
+  - Management Standards - Relationships - HSE | https://www.hse.gov.uk/stress/standards/relationships.htm
+  - Make better use of data | https://www.gov.uk/guidance/make-better-use-of-data
+  - Promote and Certify Power BI Content with Endorsement - Power BI | https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-endorsement-overview
+related:
+  - The Colleague Who Is Always the Bearer of Bad Data | /moments/the-colleague-who-is-always-the-bearer-of-bad-data/
+  - Why Asynchronous Work Needs Shared Context to Stay Human | /moments/why-asynchronous-work-needs-shared-context-to-stay-human/
+  - Why Meetings Without Preparation Crowd Out Real Discussion | /moments/why-meetings-without-preparation-crowd-out-real-discussion/
 summary: When sales and finance bring different figures to the same meeting, arguments turn personal. How agreed definitions and one trusted report take the heat out of disagreements.
 layout: plain
 ---

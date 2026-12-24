@@ -15,9 +15,13 @@ human_dividend: Presence: when progress measures are agreed and shared weekly wi
 trade_off: Measures can be gamed or distort behaviour; public comparisons can embarrass slower teams; some people prefer quiet thanks; scheduled reporting takes setup and may need licences; not every worthwhile win is measurable.
 epistemic_state: HYPOTHESISED: reasoned from HSE guidance on feedback and support and Microsoft documentation on scheduled reports and alerts, not from measured effects of recognition in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-subscribe | https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-subscribe
-  - https://learn.microsoft.com/en-us/power-bi/create-reports/service-set-data-alerts | https://learn.microsoft.com/en-us/power-bi/create-reports/service-set-data-alerts
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Email Subscriptions for Reports and Dashboards in the Power BI Service - Power BI | https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-subscribe
+  - Set data alerts in the Power BI service - Power BI | https://learn.microsoft.com/en-us/power-bi/create-reports/service-set-data-alerts
+related:
+  - The team that only talks when something breaks | /moments/the-team-that-only-talks-when-something-breaks/
+  - The Mentor Without Time to Mentor | /moments/the-mentor-without-time-to-mentor/
+  - The Owner Who Finally Has Time for the Team | /moments/the-owner-who-finally-has-time-for-the-team/
 summary: When reports arrive weeks late and track only what went wrong, good news slips past unnoticed. How timely, visible progress gives a team something real to mark together.
 layout: plain
 ---

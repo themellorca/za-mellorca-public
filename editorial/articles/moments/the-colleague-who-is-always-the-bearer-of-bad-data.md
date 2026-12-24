@@ -15,9 +15,13 @@ human_dividend: Presence: when figures reach everyone directly from the source, 
 trade_off: Automated reports can also be wrong and need someone who understands them; the compiler may feel a loss of role; wider visibility can surface tensions; tools cannot fix a meeting culture that aims frustration at whoever is nearest.
 epistemic_state: HYPOTHESISED: reasoned from long-standing observations about blaming messengers, psychological safety research summaries and workplace health guidance, not from measured effects in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Shooting_the_messenger | https://en.wikipedia.org/wiki/Shooting_the_messenger
-  - https://www.hse.gov.uk/stress/standards/relationships.htm | https://www.hse.gov.uk/stress/standards/relationships.htm
-  - https://en.wikipedia.org/wiki/Psychological_safety | https://en.wikipedia.org/wiki/Psychological_safety
+  - Shooting the messenger - Wikipedia | https://en.wikipedia.org/wiki/Shooting_the_messenger
+  - Management Standards - Relationships - HSE | https://www.hse.gov.uk/stress/standards/relationships.htm
+  - Psychological safety - Wikipedia | https://en.wikipedia.org/wiki/Psychological_safety
+related:
+  - Why Shared Truth Reduces Workplace Conflict | /moments/why-shared-truth-reduces-workplace-conflict/
+  - When Teams Across Sites Stop Feeling Like One Team | /moments/when-teams-across-sites-stop-feeling-like-one-team/
+  - The Manager Too Busy With Reports to Talk to People | /moments/the-manager-too-busy-with-reports-to-talk-to-the-people-they-manage/
 summary: Every team has someone whose job puts them in front of the uncomfortable numbers. When reporting depends on one messenger, the mood of the room lands on them. How shared, automatic reporting takes the sting out of bad news.
 layout: plain
 ---

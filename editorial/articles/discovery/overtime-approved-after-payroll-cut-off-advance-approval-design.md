@@ -14,7 +14,11 @@ problem_owner: Payroll or HR manager, working with operations managers who appro
 budget_owner: Financial director or operations director
 sources:
   - https://www.gov.za/sites/default/files/gcis_document/201412/38312rg103351010.pdf | https://www.gov.za/sites/default/files/gcis_document/201412/38312rg103351010.pdf
-  - https://www.simplepay.co.za/help/payroll-processing/entering-employee-hours | https://www.simplepay.co.za/help/payroll-processing/entering-employee-hours
+  - Entering Employee Hours - Payroll Help | https://www.simplepay.co.za/help/payroll-processing/entering-employee-hours
+related:
+  - Why payroll keeps receiving late or incomplete employee changes | /discovery/payroll-receives-late-or-incomplete-employee-changes/
+  - Why remote starters' equipment requests sit outside the onboarding process | /discovery/remote-starter-equipment-requests-disconnected-from-hr-onboarding/
+  - Why benefit changes get typed into HR, payroll and the provider separately | /discovery/benefit-changes-keyed-separately-into-hr-payroll-and-provider-portals/
 summary: When managers sign off overtime after the work is done, hours miss cut-off, payslips need corrections and weekly limits go unchecked. How to move approval to the start of the process.
 layout: plain
 ---

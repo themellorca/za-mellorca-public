@@ -15,8 +15,12 @@ human_dividend: Presence: with a shared fallback sheet and delegated ordering li
 trade_off: Backup suppliers may cost more or need occasional orders; delegated decisions will differ from the owner's; fallback sheets go stale without review; some owners prefer to be called.
 epistemic_state: HYPOTHESISED: reasoned from business continuity practice and the purpose of South African employment law, not from measured disruption rates in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Business_continuity_planning | https://en.wikipedia.org/wiki/Business_continuity_planning
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
+  - Business continuity planning - Wikipedia | https://en.wikipedia.org/wiki/Business_continuity_planning
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+related:
+  - The Business Dinner Interrupted by an Urgent Fix | /moments/the-business-dinner-interrupted-by-an-urgent-fix/
+  - The team that only talks when something breaks | /moments/the-team-that-only-talks-when-something-breaks/
+  - The Owner Who Finally Has Time for the Team | /moments/the-owner-who-finally-has-time-for-the-team/
 summary: A supplier cannot deliver, and the only person who knows the alternatives is the owner at a family lunch. Why supplier emergencies land on weekends, and how a little preparation keeps them from reaching the table.
 layout: plain
 ---

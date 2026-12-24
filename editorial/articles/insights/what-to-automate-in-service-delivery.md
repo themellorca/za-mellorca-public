@@ -10,8 +10,12 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Automation
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
-  - https://learn.microsoft.com/en-us/power-automate/approvals-howto | https://learn.microsoft.com/en-us/power-automate/approvals-howto
+  - Recommendations for implementing automation - Power Platform | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+  - How to - Top scenarios with approval flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/approvals-howto
+related:
+  - Which manual tasks should you automate first? | /insights/how-to-rank-manual-tasks-before-you-automate-any-of-them/
+  - What Not to Automate in Service Delivery | /insights/what-not-to-automate-in-service-delivery/
+  - What should be automated inside a CRM? | /insights/crm-tasks-worth-automating-first/
 summary: A stage-by-stage guide to the service delivery tasks that suit automation, from intake and scheduling to completion paperwork and invoicing, with a simple test for each candidate.
 layout: plain
 ---

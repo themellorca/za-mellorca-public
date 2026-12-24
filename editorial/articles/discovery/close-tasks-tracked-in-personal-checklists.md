@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial controller or finance manager
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/year-how-complete-period-end-processes | https://learn.microsoft.com/en-us/dynamics365/business-central/year-how-complete-period-end-processes
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/year-close-years-periods | https://learn.microsoft.com/en-us/dynamics365/business-central/year-close-years-periods
+  - Overview of Tasks to Close Accounting Periods - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/year-how-complete-period-end-processes
+  - Close Years and Periods - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/year-close-years-periods
+related:
+  - Finance waits for operational teams to email the final numbers | /discovery/finance-waits-for-operations-to-email-the-final-numbers/
+  - When journal entries are prepared in spreadsheets nobody controls | /discovery/when-journal-entries-are-prepared-in-spreadsheets-nobody-controls/
+  - Why revenue leakage only shows up at month-end reconciliation | /discovery/why-revenue-leakage-only-shows-up-at-month-end-reconciliation/
 summary: When every person in finance keeps a private month-end list, nobody can see the whole close and absences cause missed steps. How to build one shared, sequenced close plan.
 layout: plain
 ---

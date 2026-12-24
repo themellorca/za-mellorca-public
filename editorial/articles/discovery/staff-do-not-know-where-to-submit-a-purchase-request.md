@@ -13,9 +13,13 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Financial manager or procurement lead
 budget_owner: CFO or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+  - Purchase requisition overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+  - Purchasing policies overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
+  - Purchase requisition workflow - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+related:
+  - Every department uses its own purchase request form | /discovery/every-department-uses-a-different-purchase-request-form/
+  - Invoice exceptions cannot be traced back to the original request | /discovery/invoice-exceptions-that-cannot-be-traced-to-the-original-request/
+  - Catalogue purchases follow rules while everything else is bought ad hoc | /discovery/catalogue-and-free-text-purchases-follow-different-approval-rules/
 summary: New purchasing controls mean nothing if staff cannot find the start. How to give every request one entry point, one owner and a status people can check.
 layout: plain
 ---

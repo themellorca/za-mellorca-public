@@ -15,9 +15,13 @@ human_dividend: Presence: structured, regular time where the work happens lets l
 trade_off: Visits take time leaders must free from tasks they are used to controlling; badly handled visits feel like surveillance; leaders may hear about problems they cannot fix quickly; observation complements rather than replaces data.
 epistemic_state: HYPOTHESISED: reasoned from lean management practice and workplace health guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Gemba_walk | https://en.wikipedia.org/wiki/Gemba_walk
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Gemba - Wikipedia | https://en.wikipedia.org/wiki/Gemba_walk
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - When Remote Work Means Missing the Quiet Conversations | /moments/when-remote-work-means-missing-the-quiet-conversations/
+  - The Mentor Without Time to Mentor | /moments/the-mentor-without-time-to-mentor/
+  - The family dinner that competes with a group chat | /moments/the-family-dinner-that-competes-with-a-group-chat/
 summary: Owners and senior managers often see the business through summaries and exceptions. When reports replace visits, the picture gets tidier and less true. How to rebuild a direct line to the work.
 layout: plain
 ---

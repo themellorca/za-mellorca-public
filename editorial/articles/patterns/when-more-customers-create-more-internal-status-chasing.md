@@ -14,8 +14,12 @@ observable_condition: As customer numbers grow, each customer question triggers 
 primary_identification: Fragmented job status: each team holds part of the status in its own tools, with no shared stages or record, so status must be assembled by asking colleagues.
 commercial_value_dimensions: Capacity, customer experience, scalability and speed
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
-  - https://learn.microsoft.com/en-us/power-automate/modern-approvals | https://learn.microsoft.com/en-us/power-automate/modern-approvals
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Create and test an approval workflow with Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/modern-approvals
+related:
+  - Why does revenue growth always require more admin staff? | /patterns/why-revenue-growth-requires-more-admin-staff/
+  - When growth makes the business feel less efficient | /patterns/when-growth-makes-the-business-feel-less-efficient/
+  - The Difference Between Growing and Scaling | /patterns/the-difference-between-growing-and-scaling/
 summary: Each customer question sets off a chain of messages from sales to operations to procurement and back. As the customer base grows, staff spend more of the day asking colleagues where jobs stand.
 layout: plain
 ---

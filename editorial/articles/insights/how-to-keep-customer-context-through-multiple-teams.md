@@ -10,8 +10,12 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Customer Operations
 sources:
-  - https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
-  - https://popia.co.za/section-10-minimality/ | https://popia.co.za/section-10-minimality/
+  - 2. Solve a whole problem for users | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
+  - Section 10 Minimality - POPIA | https://popia.co.za/section-10-minimality/
+related:
+  - Why Service Teams Need Better Context Before Work Starts | /insights/why-service-teams-need-better-context-before-work-starts/
+  - Why Poor Internal Handoffs Feel Like Poor Customer Service | /insights/why-poor-internal-handoffs-feel-like-poor-customer-service/
+  - How to Automate Customer Onboarding Without Making It Impersonal | /insights/how-to-automate-client-onboarding-and-keep-the-human-touch/
 summary: When a live customer issue passes from support to operations to accounts, the facts survive but the story does not. Case ownership, short summaries and tracked promises keep it intact.
 layout: plain
 ---

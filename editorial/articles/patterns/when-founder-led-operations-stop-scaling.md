@@ -14,8 +14,12 @@ observable_condition: Proposals, staffing, quality and supplier decisions queue 
 primary_identification: Founder-centred operations: decision criteria exist only as the founder's tacit judgement, with no written rules, thresholds or delegated owners.
 commercial_value_dimensions: Growth capacity, speed, talent retention, resilience and business value
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/sequential-modern-approvals | https://learn.microsoft.com/en-us/power-automate/sequential-modern-approvals
-  - https://www.nist.gov/baldrige/publications/baldrige-excellence-framework | https://www.nist.gov/baldrige/publications/baldrige-excellence-framework
+  - Manage sequential approvals with Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/sequential-modern-approvals
+  - Baldrige Excellence Framework | https://www.nist.gov/baldrige/publications/baldrige-excellence-framework
+related:
+  - The Cost of Key-Person Dependency During Growth | /patterns/the-cost-of-key-person-dependency-during-growth/
+  - The Signs That Your Operating Model Cannot Scale Linearly | /patterns/signs-your-operating-model-cannot-scale-linearly/
+  - When Operational Complexity Grows Faster Than Revenue | /patterns/when-operational-complexity-grows-faster-than-revenue/
 summary: Proposals, staffing and quality calls all wait for the founder, while senior hires coordinate instead of deciding. The founder's judgement was the system, and growth has outrun one person's hours.
 layout: plain
 ---

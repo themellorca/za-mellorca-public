@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Automation
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
-  - https://popia.co.za/section-71-automated-decision-making/ | https://popia.co.za/section-71-automated-decision-making/
+  - Recommendations for implementing automation - Power Platform | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+  - Section 71 Automated decision making - POPIA | https://popia.co.za/section-71-automated-decision-making/
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - What to Automate in Service Delivery | /insights/what-to-automate-in-service-delivery/
+  - What should be automated inside a CRM? | /insights/crm-tasks-worth-automating-first/
+  - What should never be automated inside a CRM? | /insights/crm-actions-that-should-stay-with-a-person/
 summary: Some service delivery work should stay with people: decisions that significantly affect customers, complaints, safety sign-offs, rare cases and unsettled processes. How to recognise them and support them well.
 layout: plain
 ---

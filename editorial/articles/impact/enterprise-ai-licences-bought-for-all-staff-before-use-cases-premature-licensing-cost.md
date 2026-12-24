@@ -13,8 +13,12 @@ commercial_domain: Technology Spending
 primary_pain: Premium AI assistant licences are assigned to all or most staff before the business knows which roles have tasks that benefit, so many licences see little or no meaningful use
 primary_cost_mechanism: Per-seat licence fees paid for inactive or occasional users, annual commitments that cannot be reduced mid-term, dollar-linked pricing exposed to exchange rates, and staff time lost to unfocused experimentation without measurable outcomes
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage | https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage
-  - https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources | https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources
+  - Microsoft Copilot Usage Report - Microsoft 365 admin | https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage
+  - Microsoft Copilot adoption and onboarding guide for IT admins | https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources
+related:
+  - Software bought before the process was defined: What failed implementations cost | /impact/technology-bought-before-process-defined-failed-implementation-wasted-licences/
+  - Days Before a New Laptop Is Ready: The Cost of Slow Device Provisioning | /impact/new-computers-slow-provisioning-zero-touch-onboarding-it-labour-cost/
+  - Staff using AI with company data nobody governs | /impact/uncontrolled-ai-company-data-financial-risk/
 summary: Buying AI assistant licences for the whole staff at once feels decisive. Months later, the usage report shows a minority using it regularly, while the per-seat cost has been paid for everyone.
 layout: plain
 ---

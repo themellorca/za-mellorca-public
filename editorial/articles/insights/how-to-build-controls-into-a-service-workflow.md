@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Process Design
 sources:
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://www.sars.gov.za/businesses-and-employers/record-keeping/ | https://www.sars.gov.za/businesses-and-employers/record-keeping/
-  - https://dora.dev/capabilities/streamlining-change-approval/ | https://dora.dev/capabilities/streamlining-change-approval/
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+  - DORA - Capabilities: Streamlining change approval | https://dora.dev/capabilities/streamlining-change-approval/
+related:
+  - Why Processes Break Between Departments | /insights/why-processes-break-between-departments-and-how-to-close-the-gaps/
+  - Why Manual Work Often Hides Poor Ownership | /insights/why-manual-work-often-hides-poor-ownership/
+  - How to Design Ownership Into a Process | /insights/how-to-design-ownership-into-a-process/
 summary: Controls work best when the system enforces them at the moments where a service can go wrong. A step-by-step method for placing checks, approvals and evidence inside the workflow itself.
 layout: plain
 ---

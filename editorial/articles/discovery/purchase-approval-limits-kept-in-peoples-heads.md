@@ -13,9 +13,13 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Financial manager or financial director
 budget_owner: CFO or managing director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
-  - https://learn.microsoft.com/en-us/dynamicsax-2012/appuser-itpro/about-signing-limits | https://learn.microsoft.com/en-us/dynamicsax-2012/appuser-itpro/about-signing-limits
+  - Set up approval users - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
+  - Purchase requisition workflow - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+  - About signing limits | https://learn.microsoft.com/en-us/dynamicsax-2012/appuser-itpro/about-signing-limits
+related:
+  - Invoice exceptions cannot be traced back to the original request | /discovery/invoice-exceptions-that-cannot-be-traced-to-the-original-request/
+  - Purchase approvals go to the wrong people when suppliers multiply | /discovery/purchase-approvals-go-to-the-wrong-people-when-suppliers-multiply/
+  - Purchase requests arrive without enough information to evaluate | /discovery/purchase-requests-that-arrive-without-enough-information-to-approve/
 summary: Ask three managers how much they can approve and you get three answers. How to write down approval limits, load them into the system and keep them current as people change roles.
 layout: plain
 ---

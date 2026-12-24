@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Reporting and Decision-Making
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_team_enc_escalation.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_team_enc_escalation.html
-  - https://docs.pagerduty.com/ops-guides/incident-response-guide/severity-levels | https://docs.pagerduty.com/ops-guides/incident-response-guide/severity-levels
-  - https://dora.dev/capabilities/visual-management/ | https://dora.dev/capabilities/visual-management/
+  - OPS03-BP03 Escalation is encouraged - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_team_enc_escalation.html
+  - Severity Levels - PagerDuty Docs | https://docs.pagerduty.com/ops-guides/incident-response-guide/severity-levels
+  - DORA - Capabilities: Visual management | https://dora.dev/capabilities/visual-management/
+related:
+  - How to Design Leading Indicators Instead of Only Lagging Reports | /insights/how-to-design-leading-indicators-instead-of-only-lagging-reports/
+  - How to Turn Operational Data Into Management Decisions | /insights/how-to-turn-operational-data-into-management-decisions/
+  - Why Exception Reporting Is Often More Useful Than Another Dashboard | /insights/why-exception-reporting-is-often-more-useful-than-another-dashboard/
 summary: Most escalations die in inboxes and chat threads before leadership hears of them. How to set up a simple escalation log, a weekly view and the habits that keep bad news reaching the people who can act.
 layout: plain
 ---

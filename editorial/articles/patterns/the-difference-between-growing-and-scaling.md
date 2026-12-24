@@ -14,8 +14,12 @@ observable_condition: Revenue and customer numbers rise, but headcount, owner ho
 primary_identification: Growth without scale: bespoke, people-bound and manual per-customer work means each new unit of revenue carries the same cost to serve, so the business gets bigger without gaining operating leverage.
 commercial_value_dimensions: Operating leverage, margin, capacity and business value
 sources:
-  - https://sre.google/sre-book/introduction/ | https://sre.google/sre-book/introduction/
-  - https://sre.google/sre-book/automation-at-google/ | https://sre.google/sre-book/automation-at-google/
+  - Google SRE - IT Service Management: Automate Operations | https://sre.google/sre-book/introduction/
+  - Google SRE - Google Automation For Reliability | https://sre.google/sre-book/automation-at-google/
+related:
+  - The Pattern Behind Headcount Growing Faster Than Output | /patterns/why-headcount-grows-faster-than-output/
+  - When Operational Complexity Grows Faster Than Revenue | /patterns/when-operational-complexity-grows-faster-than-revenue/
+  - Why does revenue growth always require more admin staff? | /patterns/why-revenue-growth-requires-more-admin-staff/
 summary: Revenue doubles, headcount follows and margin stays flat. Growth makes a business bigger; scaling means each new customer costs less to serve than the last, and that has to be designed.
 layout: plain
 ---

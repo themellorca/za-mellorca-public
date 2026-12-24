@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Quotations take days to prepare because prices are scattered, calculations are manual and approvals wait on busy people
 primary_cost_mechanism: Jobs lost to faster competitors, discounts given to rescue late quotes, pricing errors and revised quotes, and skilled staff time spent assembling documents
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/sales/create-edit-quote-sales | https://learn.microsoft.com/en-us/dynamics365/sales/create-edit-quote-sales
-  - https://knowledge.hubspot.com/quotes/create-and-send-quotes | https://knowledge.hubspot.com/quotes/create-and-send-quotes
+  - Create or edit quotes in Dynamics 365 Sales | https://learn.microsoft.com/en-us/dynamics365/sales/create-edit-quote-sales
+  - Create and send quotes | https://knowledge.hubspot.com/quotes/create-and-send-quotes
+related:
+  - Discounts Given Blind: The Cost of Winning Sales That Earn Too Little | /impact/discounts-offered-without-margin-visibility-unprofitable-revenue-cost/
+  - Every Proposal From a Blank Page: The Payroll Cost of Repetitive Sales Admin | /impact/salespeople-writing-proposals-from-scratch-repetitive-sales-administration-payroll-cost/
+  - No Reliable View of Future Sales: The Cash-Flow Cost of Guessing | /impact/no-reliable-view-of-future-sales-poor-pipeline-visibility-cash-flow-planning-cost/
 summary: A quotation that takes three days to prepare often arrives after the buyer has already chosen someone else. The delay usually comes from scattered prices, manual calculation and approvals, not from salespeople.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Sales and marketing apply different definitions of a qualified lead, so lead reports and acquisition budgets rest on numbers the two teams dispute
 primary_cost_mechanism: Acquisition spend directed to channels that generate volume but few accepted opportunities, revenue lost from good leads ignored by sales, management time spent reconciling reports, and forecasts built on mixed definitions
 sources:
-  - https://knowledge.hubspot.com/records/use-lifecycle-stages | https://knowledge.hubspot.com/records/use-lifecycle-stages
-  - https://learn.microsoft.com/en-us/dynamics365/sales/qualify-lead-convert-opportunity-sales | https://learn.microsoft.com/en-us/dynamics365/sales/qualify-lead-convert-opportunity-sales
+  - Use contact and company lifecycle stages | https://knowledge.hubspot.com/records/use-lifecycle-stages
+  - Qualify and convert a lead to opportunity | https://learn.microsoft.com/en-us/dynamics365/sales/qualify-lead-convert-opportunity-sales
+related:
+  - No Reliable View of Future Sales: The Cash-Flow Cost of Guessing | /impact/no-reliable-view-of-future-sales-poor-pipeline-visibility-cash-flow-planning-cost/
+  - Marketing Leads Sales Never Works: The Cost of Paying for Wasted Demand | /impact/marketing-leads-sales-never-properly-works-paying-for-wasted-demand-cost/
+  - The 'Thanks for Your Enquiry' Problem: The Cost of Generic Lead Responses | /impact/website-leads-generic-delayed-responses-poor-lead-handling-conversion-cost/
 summary: If marketing counts a lead as qualified on criteria sales does not accept, acquisition budgets get steered by the wrong numbers, good prospects are ignored and both teams argue about whose figures are right.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Customer Operations
 primary_pain: Customers who reach a customer-facing AI assistant with a complaint, unusual request or buying question cannot get to a person, or reach one who has none of the conversation history
 primary_cost_mechanism: Abandoned enquiries and lost orders, customers repeating themselves on more expensive channels, longer handling time for staff who start without context, and reputational damage from public complaints about being stuck with a bot
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off | https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off
-  - https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-overview | https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-overview
+  - Hand off to a live agent - Microsoft Copilot Studio | https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off
+  - Monitor agent performance in Copilot Studio - Microsoft Copilot Studio | https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-overview
+related:
+  - Urgent Customer Issues Treated Like Routine Questions: The Revenue Cost | /impact/urgent-customer-issues-queued-like-routine-questions-prioritisation-revenue-cost/
+  - Customers on hold while staff search five systems: The cost of scattered answers | /impact/customers-waiting-staff-search-several-systems-service-payroll-cost/
+  - Answering the same customer questions daily: The labour cost of hidden knowledge | /impact/support-teams-answering-same-questions-daily-undocumented-knowledge-labour-cost/
 summary: An AI assistant that answers routine questions well can still lose customers at the moments that matter most: complaints, unusual orders and buying decisions it cannot handle and cannot pass to a person.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: After acquisitions, new branches or new divisions, the bus
 primary_identification: Expansion-driven tool duplication: expansion is planned commercially but not as a systems decision, so each new unit's tools are inherited by default.
 commercial_value_dimensions: Cost, operating leverage, scalability and data risk
 sources:
-  - https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-apps | https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-apps
-  - https://learn.microsoft.com/en-us/microsoftteams/manage-apps | https://learn.microsoft.com/en-us/microsoftteams/manage-apps
+  - View discovered apps on the Cloud discovery dashboard - Microsoft Defender for Cloud Apps | https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-apps
+  - Manage your apps in the Microsoft Teams admin center - Microsoft Teams | https://learn.microsoft.com/en-us/microsoftteams/manage-apps
+related:
+  - The Pattern Behind Headcount Growing Faster Than Output | /patterns/why-headcount-grows-faster-than-output/
+  - Why Growing Businesses Accumulate Process Debt | /patterns/why-growing-businesses-accumulate-process-debt/
+  - The Difference Between Growing and Scaling | /patterns/the-difference-between-growing-and-scaling/
 summary: An acquisition and a new office each arrived with their own software, so the practice now keeps client details in several systems and builds partner reports by hand from each office.
 layout: plain
 ---

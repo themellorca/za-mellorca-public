@@ -13,9 +13,13 @@ commercial_domain: Strategy and Operations
 primary_pain: AI tools are bought to solve problems whose real causes are unclear ownership, undefined processes, conflicting priorities or unreliable data, so the tools produce poor results and the underlying problem remains
 primary_cost_mechanism: Licence, implementation and consulting spend on AI that cannot perform in the conditions given, management time lost to a failed initiative, continued cost of the original operational problem, and reduced willingness to invest in AI where it would genuinely help
 sources:
-  - https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10 | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
-  - https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources | https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Artificial Intelligence Risk Management Framework (AI RMF 1.0) | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+  - Microsoft Copilot adoption and onboarding guide for IT admins | https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - New Branches, Old Habits: The Cost of Copying Inconsistent Processes as You Expand | /impact/opening-new-branches-copying-inconsistent-processes-scaling-bad-operations-cost/
+  - Bottlenecks You Cannot See: The Price of Problems Management Misses | /impact/not-knowing-where-operational-bottlenecks-form-hidden-delay-financial-cost/
+  - Waiting weeks for management reports: What late visibility costs the business | /impact/waiting-weeks-for-management-reports-late-visibility-cost/
 summary: AI is often bought as a cure for slow decisions, inconsistent work and unreliable reports. When the cause is unclear responsibility, undefined processes or poor data, the tool inherits the problem and adds a new cost on top.
 layout: plain
 ---

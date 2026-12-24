@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Process Improvement
 sources:
-  - https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm | https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm
-  - https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc12.htm | https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc12.htm
-  - https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+  - 6.3.1. What are Control Charts? | https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm
+  - 6.1.2. What are Process Control Techniques? | https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc12.htm
+  - Recommendations for implementing automation - Power Platform | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+related:
+  - How to Reduce Delays Between Sale and Service Delivery | /insights/how-to-reduce-delays-between-sale-and-service-delivery/
+  - How to Reduce Spreadsheet-Based Reconciliation | /insights/how-to-reduce-spreadsheet-based-reconciliation/
+  - How to Measure Process Cycle Time | /insights/how-to-measure-process-cycle-time/
 summary: When the same service takes two days for one customer and three weeks for another, the cause is usually in the process, not the people. How to measure the spread, find its sources and narrow it.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: An automation project keeps uncovering special cases becau
 primary_identification: Unstandardised process variation: no agreed baseline way of doing common work, so there is nothing stable for automation or shared systems to support.
 commercial_value_dimensions: Scalability, cost of systems change, speed and consistent customer experience
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-visualize | https://learn.microsoft.com/en-us/power-automate/process-mining-visualize
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Visualize and gain insights from processes - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-visualize
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - Why Capacity Constraints Often Appear Before Revenue Constraints | /patterns/why-capacity-constraints-appear-before-revenue-constraints/
+  - Why Digital Operations Determine How Far Headcount Can Stretch | /patterns/why-digital-operations-determine-how-far-headcount-can-stretch/
+  - When Growth Makes Reporting Slower Instead of Better | /patterns/when-growth-makes-reporting-slower-instead-of-better/
 summary: Three branches handle the same task three different ways, so an automation project keeps finding special cases. Agreeing one tested standard first makes automation cheaper and easier to scale.
 layout: plain
 ---

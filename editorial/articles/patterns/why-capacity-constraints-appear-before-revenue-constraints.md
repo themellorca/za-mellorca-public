@@ -14,8 +14,12 @@ observable_condition: The order book is full and sales are steady, but backlog, 
 primary_identification: Capacity constraint ahead of revenue constraint: one step between order and cash has less capacity than the rest, so it sets the maximum revenue regardless of demand.
 commercial_value_dimensions: Capacity, margin, cash flow and growth investment
 sources:
-  - https://www.tocinstitute.org/theory-of-constraints.html | https://www.tocinstitute.org/theory-of-constraints.html
-  - https://www.tocinstitute.org/five-focusing-steps.html | https://www.tocinstitute.org/five-focusing-steps.html
+  - Theory of Constraints of Eliyahu M. Goldratt | https://www.tocinstitute.org/theory-of-constraints.html
+  - Five Focusing Steps, a Process of On-Going Improvement | https://www.tocinstitute.org/five-focusing-steps.html
+related:
+  - Why does revenue growth always require more admin staff? | /patterns/why-revenue-growth-requires-more-admin-staff/
+  - Why Scale Requires Standardisation Before Automation | /patterns/why-scale-requires-standardisation-before-automation/
+  - The Pattern Behind Headcount Growing Faster Than Output | /patterns/why-headcount-grows-faster-than-output/
 summary: Demand is strong, the order book is full and revenue still stalls. For many growing businesses the first ceiling is not the market but one step in the path from order to cash.
 layout: plain
 ---

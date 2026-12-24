@@ -15,7 +15,11 @@ primary_identification: Accumulated process debt: additive process change with n
 commercial_value_dimensions: Margin, speed, scalability and risk
 sources:
   - https://www.mn.uio.no/ifi/english/people/aca/antonima/papers/PD_2025_published_100197932.pdf | https://www.mn.uio.no/ifi/english/people/aca/antonima/papers/PD_2025_published_100197932.pdf
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - The Pattern Behind Headcount Growing Faster Than Output | /patterns/why-headcount-grows-faster-than-output/
+  - When Expansion Creates Duplicate Tools and Duplicate Work | /patterns/when-expansion-creates-duplicate-tools-and-duplicate-work/
+  - The Cost of Key-Person Dependency During Growth | /patterns/the-cost-of-key-person-dependency-during-growth/
 summary: Steps added after incidents, controls written for one client and rules agreed 'for now' are never removed. Each made sense once; together they tax every new site, order and hire.
 layout: plain
 ---

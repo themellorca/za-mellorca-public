@@ -15,9 +15,13 @@ human_dividend: Presence and autonomy: with a weekend rule, scheduled sending an
 trade_off: Some roles need weekend contact and a fair rota; managers must change habits; some people prefer to check messages; rules ignored by seniors backfire; not every strain on friendship comes from work.
 epistemic_state: HYPOTHESISED: reasoned from the WHO fact sheet on mental health at work and Outlook and Gmail scheduling documentation, not from studies of South African workers' friendships; the worked example is illustrative.
 sources:
-  - https://support.microsoft.com/en-us/office/delay-or-schedule-sending-email-messages-in-outlook-026af69f-c287-490a-a72f-6c65793744ba | https://support.microsoft.com/en-us/office/delay-or-schedule-sending-email-messages-in-outlook-026af69f-c287-490a-a72f-6c65793744ba
-  - https://support.google.com/mail/answer/9214606 | https://support.google.com/mail/answer/9214606
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Delay or schedule sending email messages in Outlook - Microsoft Support | https://support.microsoft.com/en-us/office/delay-or-schedule-sending-email-messages-in-outlook-026af69f-c287-490a-a72f-6c65793744ba
+  - Schedule emails to send - iPhone & iPad - Gmail Help | https://support.google.com/mail/answer/9214606
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - The Business Dinner Interrupted by an Urgent Fix | /moments/the-business-dinner-interrupted-by-an-urgent-fix/
+  - The family dinner that competes with a group chat | /moments/the-family-dinner-that-competes-with-a-group-chat/
+  - When Customer History Lets Staff Be Human Again | /moments/when-customer-history-lets-staff-be-human-again/
 summary: Non-urgent work messages read on a Saturday can slowly change how friends plan around someone. How weekend rules, scheduled sending and one emergency route give attention back.
 layout: plain
 ---

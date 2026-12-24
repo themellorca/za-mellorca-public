@@ -13,9 +13,13 @@ commercial_domain: Sales and Revenue
 primary_pain: What customers tell the business is scattered across inboxes, chat apps, voice notes and notebooks instead of the shared customer record
 primary_cost_mechanism: Revenue lost through pricing and renewal decisions made without known facts, missed expansion signals, staff time spent reconstructing account history, and data protection exposure from personal information held in unmanaged places
 sources:
-  - https://knowledge.hubspot.com/records/manually-log-activities-on-records | https://knowledge.hubspot.com/records/manually-log-activities-on-records
-  - https://knowledge.hubspot.com/connected-email/log-email-in-your-crm-with-the-bcc-or-forwarding-address | https://knowledge.hubspot.com/connected-email/log-email-in-your-crm-with-the-bcc-or-forwarding-address
+  - Create or log activities on a record | https://knowledge.hubspot.com/records/manually-log-activities-on-records
+  - Log email in your CRM with the BCC or forwarding address | https://knowledge.hubspot.com/connected-email/log-email-in-your-crm-with-the-bcc-or-forwarding-address
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - Every Proposal From a Blank Page: The Payroll Cost of Repetitive Sales Admin | /impact/salespeople-writing-proposals-from-scratch-repetitive-sales-administration-payroll-cost/
+  - Selling Blind: When Sales Cannot See a Customer's Support or Account Issues | /impact/sales-unaware-customer-support-finance-conversations-fragmented-context-revenue-cost/
+  - Marketing Leads Sales Never Works: The Cost of Paying for Wasted Demand | /impact/marketing-leads-sales-never-properly-works-paying-for-wasted-demand-cost/
 summary: When what customers have told the business is spread across inboxes, chat apps and paper notebooks, account decisions are made on partial information, and the gaps show up in pricing, proposals and handovers.
 layout: plain
 ---

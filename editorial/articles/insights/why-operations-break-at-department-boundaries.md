@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Process Design
 sources:
-  - https://www.melconway.com/Home/Conways_Law.html | https://www.melconway.com/Home/Conways_Law.html
-  - https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
-  - https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels | https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels
+  - Conway's Law | https://www.melconway.com/Home/Conways_Law.html
+  - 2. Solve a whole problem for users | https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem
+  - 3. Provide a joined up experience across all channels | https://www.gov.uk/service-manual/service-standard/point-3-join-up-across-channels
+related:
+  - Why Processes Break Between Departments | /insights/why-processes-break-between-departments-and-how-to-close-the-gaps/
+  - How to Design Ownership Into a Process | /insights/how-to-design-ownership-into-a-process/
+  - Why Manual Work Often Hides Poor Ownership | /insights/why-manual-work-often-hides-poor-ownership/
 summary: The structural reasons work fails where one team hands to another: systems shaped like the org chart, local targets, definitions that differ, ownership that stops at the edge, and nobody holding the whole journey.
 layout: plain
 ---

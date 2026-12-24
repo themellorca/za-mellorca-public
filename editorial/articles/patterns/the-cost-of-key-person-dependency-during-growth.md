@@ -14,9 +14,13 @@ observable_condition: The same one or two people are needed for every expansion 
 primary_identification: Compounding key-person dependency: critical knowledge stays concentrated in individuals because growth consumes the time needed to transfer it.
 commercial_value_dimensions: Growth capacity, resilience, margin and staff wellbeing
 sources:
-  - https://arxiv.org/abs/1604.06766 | https://arxiv.org/abs/1604.06766
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
-  - https://www.gov.za/documents/skills-development-act | https://www.gov.za/documents/skills-development-act
+  - A Novel Approach for Estimating Truck Factors | https://arxiv.org/abs/1604.06766
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Skills Development Act 97 of 1998 - South African Government | https://www.gov.za/documents/skills-development-act
+related:
+  - Why Growing Businesses Accumulate Process Debt | /patterns/why-growing-businesses-accumulate-process-debt/
+  - Why a manual process gets harder to run every time volume grows | /patterns/why-a-manual-process-gets-harder-to-run-every-time-volume-grows/
+  - When Founder-Led Operations Stop Scaling | /patterns/when-founder-led-operations-stop-scaling/
 summary: Every new site, major customer and system change needs the same senior buyer, so his successor never gets taught. Growth is deepening the dependency at the moment it is most dangerous.
 layout: plain
 ---

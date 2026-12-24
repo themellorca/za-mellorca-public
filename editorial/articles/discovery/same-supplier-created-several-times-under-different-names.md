@@ -13,10 +13,14 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Financial manager or accounts payable lead
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-merge-duplicate-records | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-merge-duplicate-records
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-register-new-vendors | https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-register-new-vendors
-  - https://www.sars.gov.za/businesses-and-employers/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
-  - https://www.sars.gov.za/types-of-tax/value-added-tax/faqs-for-vat-vendors/ | https://www.sars.gov.za/types-of-tax/value-added-tax/faqs-for-vat-vendors/
+  - Merge Duplicate Customers, Vendors, or Contacts - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-merge-duplicate-records
+  - Register a new vendor - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-register-new-vendors
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+  - FAQs for VAT vendors - South African Revenue Service | https://www.sars.gov.za/types-of-tax/value-added-tax/faqs-for-vat-vendors/
+related:
+  - Every department uses its own purchase request form | /discovery/every-department-uses-a-different-purchase-request-form/
+  - When procurement treats strategic sourcing and routine buying the same | /discovery/strategic-sourcing-and-routine-buying-run-through-the-same-process/
+  - Low-value purchases stuck behind the same approvals as strategic spend | /discovery/low-value-purchases-wait-for-the-same-approvals-as-strategic-spend/
 summary: ABC Plumbing, A.B.C. Plumbing (Pty) Ltd and ABC Plumbing CPT are one business. How duplicate supplier records form, what they hide, and how to merge and prevent them.
 layout: plain
 ---

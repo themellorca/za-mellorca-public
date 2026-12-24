@@ -15,9 +15,13 @@ human_dividend: Presence and predictability: one shared job record lets office a
 trade_off: Shared records depend on use and field staff may see them as admin or monitoring; apps need data and signal; visible mistakes need a fixing culture; switching tools causes short-term disruption.
 epistemic_state: HYPOTHESISED: reasoned from information management principles and workplace guidance on roles and relationships, not from measured outcomes in South African field-service businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Single_source_of_truth | https://en.wikipedia.org/wiki/Single_source_of_truth
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
-  - https://www.hse.gov.uk/stress/standards/relationships.htm | https://www.hse.gov.uk/stress/standards/relationships.htm
+  - Single source of truth - Wikipedia | https://en.wikipedia.org/wiki/Single_source_of_truth
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+  - Management Standards - Relationships - HSE | https://www.hse.gov.uk/stress/standards/relationships.htm
+related:
+  - When Teams Across Sites Stop Feeling Like One Team | /moments/when-teams-across-sites-stop-feeling-like-one-team/
+  - When Customer History Lets Staff Be Human Again | /moments/when-customer-history-lets-staff-be-human-again/
+  - The Team Ritual That Survives a Good Tool Change | /moments/the-team-ritual-that-survives-a-good-tool-change/
 summary: The technician on site knows one thing, the office knows another, and the customer hears both. Why split information divides teams that should be working together, and what one shared record changes.
 layout: plain
 ---

@@ -10,8 +10,12 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Process Design
 sources:
-  - https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team | https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team
-  - https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+  - What each role does in a service team | https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team
+  - Recommendations for implementing automation - Power Platform | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+related:
+  - How to Handle Work That Does Not Fit the Standard Process | /insights/how-to-handle-work-that-does-not-fit-the-standard-process-without-breaking-it/
+  - Why Some Manual Work Is Actually Exception Handling | /insights/why-some-manual-work-is-actually-exception-handling/
+  - How to Turn Repetitive Tasks Into Repeatable Systems | /insights/how-to-turn-repetitive-tasks-into-repeatable-systems/
 summary: Ownerless tasks, records and systems rarely announce themselves. Seven practical tests for finding them in a growing business, and a simple routine for assigning and keeping owners.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Procurement lead or financial manager
 budget_owner: CFO or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-agreements | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-agreements
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
+  - Purchase agreements - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-agreements
+  - Purchasing policies overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
+related:
+  - Why procurement requests disappear into email and chat | /discovery/why-procurement-requests-disappear-into-email/
+  - Every department uses its own purchase request form | /discovery/every-department-uses-a-different-purchase-request-form/
+  - Staff don't know where to submit a purchase request: building one front door | /discovery/staff-do-not-know-where-to-submit-a-purchase-request/
 summary: The security contract, the cleaning service and the software licences renew every year, yet each renewal starts from a blank request. How to run renewals as reviews of an existing agreement.
 layout: plain
 ---

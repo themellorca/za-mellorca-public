@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Salespeople offer discounts to close deals without seeing the gross margin that remains, and discounts are approved by percentage rather than by profit left
 primary_cost_mechanism: Margin erosion on discounted orders, extra volume needed to recover lost gross profit, commission paid on low-profit revenue, and customers anchored to discounted prices on future orders
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-prices-and-discounts | https://learn.microsoft.com/en-us/dynamics365/business-central/across-prices-and-discounts
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-114 | https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-114
+  - Set up prices and discounts - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-prices-and-discounts
+  - Salesperson - Sales Statistics (report) - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-114
+related:
+  - Every Proposal From a Blank Page: The Payroll Cost of Repetitive Sales Admin | /impact/salespeople-writing-proposals-from-scratch-repetitive-sales-administration-payroll-cost/
+  - Slow Quotes, Lost Sales: The Revenue Cost of Taking Days to Price a Job | /impact/slow-quotation-preparation-delayed-commercial-response-revenue-cost/
+  - Selling Blind: When Sales Cannot See a Customer's Support or Account Issues | /impact/sales-unaware-customer-support-finance-conversations-fragmented-context-revenue-cost/
 summary: When salespeople agree discounts without seeing the margin underneath, a routine 10% concession can wipe out a third or more of an order's gross profit while revenue reports still look healthy.
 layout: plain
 ---

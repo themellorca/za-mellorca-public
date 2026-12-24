@@ -13,9 +13,13 @@ problem_domain: Payments, Expenses & Spend Operations
 problem_owner: Financial manager or expense administrator
 budget_owner: Financial director or CFO
 sources:
-  - https://www.zoho.com/us/expense/kb/expenses/policy-violated-reports | https://www.zoho.com/us/expense/kb/expenses/policy-violated-reports
-  - https://www.zoho.com/au/expense/help/custom-approval | https://www.zoho.com/au/expense/help/custom-approval
-  - https://www.sars.gov.za/faq/faq-how-are-travel-expenses-for-which-i-was-reimbursed-treated-for-paye-purposes/ | https://www.sars.gov.za/faq/faq-how-are-travel-expenses-for-which-i-was-reimbursed-treated-for-paye-purposes/
+  - Can I add an expense with a policy violation to a report? - FAQ - Zoho Expense | https://www.zoho.com/us/expense/kb/expenses/policy-violated-reports
+  - Configuring Approvals - User Guide - Zoho Expense | https://www.zoho.com/au/expense/help/custom-approval
+  - FAQ: How are travel expenses for which I was reimbursed treated for PAYE purposes? - South African Revenue Service | https://www.sars.gov.za/faq/faq-how-are-travel-expenses-for-which-i-was-reimbursed-treated-for-paye-purposes/
+related:
+  - Software subscriptions slip through as expense claims | /discovery/software-subscriptions-slip-through-as-expense-claims/
+  - Paying suppliers means approving the same payment twice, in ERP and bank | /discovery/approving-the-same-supplier-payment-twice-in-erp-and-bank/
+  - Card and expense receipts that only turn up after month-end reminders | /discovery/card-and-expense-receipts-that-only-turn-up-after-month-end-reminders/
 summary: Staff ask managers for exceptions on chat, then finance rejects the claim and chases screenshots. How to move exceptions into a pre-approval route linked to the claim and payroll.
 layout: plain
 ---

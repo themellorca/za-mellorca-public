@@ -13,8 +13,12 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Procurement lead or financial manager
 budget_owner: CFO or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+  - Purchasing policies overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
+  - Purchase requisition workflow - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+related:
+  - Staff don't know where to submit a purchase request: building one front door | /discovery/staff-do-not-know-where-to-submit-a-purchase-request/
+  - Renewal purchases handled as if they were brand-new requests | /discovery/renewal-purchases-treated-as-brand-new-requests/
+  - The same supplier set up several times under different names | /discovery/same-supplier-created-several-times-under-different-names/
 summary: Workshop, IT and marketing each have their own request sheet, and buyers retype them all. How to move to one request with shared core fields and department-specific extras.
 layout: plain
 ---

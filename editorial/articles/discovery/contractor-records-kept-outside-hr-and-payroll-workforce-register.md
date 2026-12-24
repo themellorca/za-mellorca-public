@@ -14,8 +14,12 @@ problem_owner: HR manager, working with the financial manager
 budget_owner: Financial director or managing director
 sources:
   - https://www.sars.gov.za/lapd-intr-in-2012-17-employees-tax-independent-contractors | https://www.sars.gov.za/lapd-intr-in-2012-17-employees-tax-independent-contractors
-  - https://www.sars.gov.za/types-of-tax/pay-as-you-earn/ | https://www.sars.gov.za/types-of-tax/pay-as-you-earn/
-  - https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision
+  - Pay As You Earn - South African Revenue Service | https://www.sars.gov.za/types-of-tax/pay-as-you-earn/
+  - Plan cloud HR application to Microsoft Entra user provisioning - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision
+related:
+  - Employee queries lost in a shared HR inbox: moving to tracked cases | /discovery/employee-hr-queries-in-shared-inboxes-without-case-tracking/
+  - Why employee documents collected by email attachment get lost and exposed | /discovery/employee-documents-collected-as-email-attachments-scatter-personal-information/
+  - When a manager change in HR never reaches approvals, reviews and org charts | /discovery/when-a-manager-change-in-hr-never-reaches-approvals-reviews-and-org-charts/
 summary: Contractors are tracked in folders, supplier records and spreadsheets, so nobody reviews whether their status still holds. How to build one worker register and record status decisions.
 layout: plain
 ---

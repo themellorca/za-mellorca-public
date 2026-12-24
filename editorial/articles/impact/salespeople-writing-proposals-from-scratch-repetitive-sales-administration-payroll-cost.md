@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Salespeople build each proposal by copying old documents, retyping customer details and rebuilding pricing by hand
 primary_cost_mechanism: Senior sales payroll spent on document assembly, reduced selling capacity and slower proposals, errors and inconsistent offers from copied content, and slower onboarding of new salespeople
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/admin/using-word-templates-dynamics-365 | https://learn.microsoft.com/en-us/power-platform/admin/using-word-templates-dynamics-365
-  - https://knowledge.hubspot.com/documents/use-documents | https://knowledge.hubspot.com/documents/use-documents
+  - Use Word templates to create standardized documents - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/using-word-templates-dynamics-365
+  - Upload and share documents | https://knowledge.hubspot.com/documents/use-documents
+related:
+  - Customer Notes Everywhere: The Cost of Incomplete Sales Information | /impact/customer-notes-scattered-emails-messages-notebooks-incomplete-sales-information-cost/
+  - Discounts Given Blind: The Cost of Winning Sales That Earn Too Little | /impact/discounts-offered-without-margin-visibility-unprofitable-revenue-cost/
+  - Selling Blind: When Sales Cannot See a Customer's Support or Account Issues | /impact/sales-unaware-customer-support-finance-conversations-fragmented-context-revenue-cost/
 summary: Senior salespeople rebuilding proposals by copying old documents and retyping customer details lose selling hours every week, introduce errors and send out inconsistent offers.
 layout: plain
 ---

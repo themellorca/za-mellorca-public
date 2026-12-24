@@ -10,8 +10,12 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Process Documentation
 sources:
-  - https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record | https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record
-  - https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html | https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html
+  - Maintain an architecture decision record (ADR) - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record
+  - Architectural decision record process - AWS Prescriptive Guidance | https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html
+related:
+  - When a Checklist Is Better Than an SOP | /insights/when-a-checklist-is-better-than-an-sop-for-routine-business-tasks/
+  - How to Document a Workflow People Will Actually Follow | /insights/writing-down-a-workflow-so-that-it-gets-used/
+  - What a System Runbook Should Contain | /insights/what-a-system-runbook-should-contain/
 summary: A short, dated decision record stops future owners undoing choices they do not understand. Which decisions need one, the fields to capture, and how to keep the log honest.
 layout: plain
 ---

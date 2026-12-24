@@ -15,9 +15,13 @@ human_dividend: Time and presence: once repetitive matching shrinks, the manager
 trade_off: Automation setup needs time the senior lacks; some manual work teaches useful detail; not everyone enjoys mentoring; mentoring time competes with billable and deadline work.
 epistemic_state: HYPOTHESISED: reasoned from published engineering practice on toil, the Skills Development Act framework and HSE support guidance, not from measured mentoring time in South African finance teams; the worked example is illustrative.
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://www.gov.za/documents/skills-development-act | https://www.gov.za/documents/skills-development-act
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Skills Development Act 97 of 1998 - South African Government | https://www.gov.za/documents/skills-development-act
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+related:
+  - The Front Desk That Has Time to Look Up | /moments/the-front-desk-that-has-time-to-look-up/
+  - Why Celebrating Wins Requires Seeing Them | /moments/why-celebrating-wins-requires-seeing-them/
+  - The Manager Too Busy With Reports to Talk to People | /moments/the-manager-too-busy-with-reports-to-talk-to-the-people-they-manage/
 summary: Experienced finance staff often want to teach juniors but spend their weeks on matching and rebuilding reports. How removing repetitive admin makes room for real mentoring.
 layout: plain
 ---

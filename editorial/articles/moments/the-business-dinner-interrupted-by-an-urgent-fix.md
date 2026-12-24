@@ -15,9 +15,13 @@ human_dividend: Presence: with agreed seriousness levels, a named first responde
 trade_off: Stand-ins may handle faults differently at first; first responders need fair terms rather than inherited interruptions; some owners and clients prefer the owner to be called; preparation takes time up front.
 epistemic_state: HYPOTHESISED: reasoned from Google's published incident-management and on-call practice and HSE fatigue guidance, not from measured interruption rates in South African businesses; the worked example is illustrative.
 sources:
-  - https://sre.google/sre-book/managing-incidents/ | https://sre.google/sre-book/managing-incidents/
-  - https://sre.google/sre-book/being-on-call/ | https://sre.google/sre-book/being-on-call/
-  - https://www.hse.gov.uk/humanfactors/topics/fatigue.htm | https://www.hse.gov.uk/humanfactors/topics/fatigue.htm
+  - Google SRE - Incident Management: Key to Restore Operations | https://sre.google/sre-book/managing-incidents/
+  - Google SRE - On Call Engineer Best Practices for IT Services | https://sre.google/sre-book/being-on-call/
+  - Fatigue - HSE | https://www.hse.gov.uk/humanfactors/topics/fatigue.htm
+related:
+  - When Sunday Lunch Is Interrupted by a Supplier Crisis | /moments/when-sunday-lunch-is-interrupted-by-a-supplier-crisis/
+  - When Weekend Messages Strain Friendships Outside Work | /moments/when-weekend-messages-strain-friendships-outside-work/
+  - The family dinner that competes with a group chat | /moments/the-family-dinner-that-competes-with-a-group-chat/
 summary: A client dinner meant to build trust ends with the owner on the phone in the car park. Why emergencies find one person, and how clear roles and severity rules change that.
 layout: plain
 ---

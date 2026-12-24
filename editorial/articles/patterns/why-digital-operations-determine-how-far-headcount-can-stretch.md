@@ -14,8 +14,12 @@ observable_condition: Businesses or branches of similar size need very different
 primary_identification: Digital operations as the limit on headcount: repeated capture, status held by people, offline steps, manual follow-up and unconnected systems fix how much volume each person can carry.
 commercial_value_dimensions: Capacity, margin, growth speed and customer experience
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://learn.microsoft.com/en-us/power-automate/getting-started | https://learn.microsoft.com/en-us/power-automate/getting-started
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Explore the Power Automate home page - Power Automate | https://learn.microsoft.com/en-us/power-automate/getting-started
+related:
+  - The Signs That Your Operating Model Cannot Scale Linearly | /patterns/signs-your-operating-model-cannot-scale-linearly/
+  - Why Managers Spend More Time Coordinating as Teams Expand | /patterns/why-managers-spend-more-time-coordinating-as-teams-expand/
+  - Why Scale Requires Standardisation Before Automation | /patterns/why-scale-requires-standardisation-before-automation/
 summary: Two firms of the same size can need three or seven administrators. The difference is how information is captured, moved and followed up, not how hard people work.
 layout: plain
 ---

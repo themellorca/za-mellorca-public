@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Automation
 sources:
-  - https://diataxis.fr/how-to-guides/ | https://diataxis.fr/how-to-guides/
-  - https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner | https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner
-  - https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/ | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/
+  - How-to guides - Diátaxis | https://diataxis.fr/how-to-guides/
+  - Change the owner of a cloud flow in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner
+  - Power Automate coding guidelines for cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/
+related:
+  - How to Repair Automations Built by Someone Who Has Left | /insights/how-to-repair-automations-built-by-someone-who-has-left/
+  - How to Test a Business Automation Before It Goes Live | /insights/how-to-test-a-business-automation-before-it-goes-live/
+  - How to design automations that people can understand | /insights/how-to-design-automations-that-people-can-understand/
 summary: Documentation that survives turnover is short, kept beside the automation and written for a specific reader. A practical format covering purpose, ownership, connections, failure handling and change history.
 layout: plain
 ---

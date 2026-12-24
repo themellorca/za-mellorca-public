@@ -10,9 +10,13 @@ published_date: 2026-12-24
 updated_date: 2026-12-24
 eyebrow: Workflow Design
 sources:
-  - https://www.gov.uk/service-manual/design/form-structure | https://www.gov.uk/service-manual/design/form-structure
-  - https://www.gov.uk/service-manual/design/designing-good-questions | https://www.gov.uk/service-manual/design/designing-good-questions
-  - https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+  - Structuring forms | https://www.gov.uk/service-manual/design/form-structure
+  - Designing good questions | https://www.gov.uk/service-manual/design/designing-good-questions
+  - Recommendations for implementing automation - Power Platform | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+related:
+  - How to Design a Service Delivery Workflow | /insights/how-to-design-a-service-delivery-workflow/
+  - How to See Work That Is Stuck Between Teams | /insights/how-to-see-work-that-is-stuck-between-teams/
+  - What an Operationally Mature Workflow Looks Like | /insights/what-an-operationally-mature-workflow-looks-like/
 summary: A practical method for designing the requests staff send to finance, HR, IT and operations: a short catalogue, forms that ask only what is needed, clear routing and honest response times.
 layout: plain
 ---

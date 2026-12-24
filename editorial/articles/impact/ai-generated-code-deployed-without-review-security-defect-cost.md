@@ -13,10 +13,14 @@ commercial_domain: Security and Risk
 primary_pain: Scripts, integrations and automations written with AI assistance go into live use without testing, code review or security checks, often by people who cannot fully explain how they work
 primary_cost_mechanism: Data corruption and incorrect transactions from untested logic, security breaches from vulnerabilities in generated code, emergency developer time to diagnose code nobody understands, and regulatory and customer costs when personal information is exposed
 sources:
-  - https://docs.github.com/en/copilot/responsible-use/copilot-code-completion | https://docs.github.com/en/copilot/responsible-use/copilot-code-completion
-  - https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/ | https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/
-  - https://csrc.nist.gov/pubs/sp/800/218/final | https://csrc.nist.gov/pubs/sp/800/218/final
+  - Application card: GitHub Copilot inline suggestions - GitHub Docs | https://docs.github.com/en/copilot/responsible-use/copilot-code-completion
+  - LLM05:2025 Improper Output Handling | https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/
+  - SP 800-218, Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities | https://csrc.nist.gov/pubs/sp/800/218/final
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - Using AI on an Undocumented Process: The Cost of Automating Ambiguity | /impact/ai-replacing-undocumented-process-automating-ambiguity-cost/
+  - The automation only one person understands: The hidden cost of dependency | /impact/automation-understood-by-one-employee-continuity-maintenance-cost/
+  - Not knowing who still has access to your systems | /impact/uncontrolled-system-access-financial-risk/
 summary: AI coding assistants and automation builders produce working-looking scripts in minutes. When those scripts go live without testing and review, the business inherits bugs and security holes that nobody wrote and nobody understands.
 layout: plain
 ---

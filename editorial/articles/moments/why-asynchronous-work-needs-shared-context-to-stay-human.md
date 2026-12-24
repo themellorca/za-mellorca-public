@@ -15,9 +15,13 @@ human_dividend: Presence and predictability: when context lives in a shared plac
 trade_off: Summaries and decision notes take time; shared channels can get noisy; sensitive matters need live conversation; norms fail if senior people keep replying at midnight.
 epistemic_state: HYPOTHESISED: reasoned from Microsoft documentation on channels and scheduled sending and the Basic Conditions of Employment Act framework, not from measured handoff delays in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/microsoftteams/teams-channels-overview | https://learn.microsoft.com/en-us/microsoftteams/teams-channels-overview
-  - https://support.microsoft.com/en-us/office/delay-or-schedule-sending-email-messages-in-outlook-026af69f-c287-490a-a72f-6c65793744ba | https://support.microsoft.com/en-us/office/delay-or-schedule-sending-email-messages-in-outlook-026af69f-c287-490a-a72f-6c65793744ba
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
+  - Overview of teams and channels in Microsoft Teams - Microsoft Teams | https://learn.microsoft.com/en-us/microsoftteams/teams-channels-overview
+  - Delay or schedule sending email messages in Outlook - Microsoft Support | https://support.microsoft.com/en-us/office/delay-or-schedule-sending-email-messages-in-outlook-026af69f-c287-490a-a72f-6c65793744ba
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+related:
+  - The family dinner that competes with a group chat | /moments/the-family-dinner-that-competes-with-a-group-chat/
+  - The Team Ritual That Survives a Good Tool Change | /moments/the-team-ritual-that-survives-a-good-tool-change/
+  - When Customer History Lets Staff Be Human Again | /moments/when-customer-history-lets-staff-be-human-again/
 summary: Messages sent at any hour can protect focus and flexibility, or leave people guessing and anxious. Why the difference lies in shared context and agreed response norms, not in the tool.
 layout: plain
 ---

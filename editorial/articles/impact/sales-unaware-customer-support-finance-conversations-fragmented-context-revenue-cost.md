@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Salespeople cannot see open support cases, complaints, overdue balances or billing disputes before they contact customers
 primary_cost_mechanism: Renewal and upsell revenue lost through badly timed offers, churn not anticipated, selling time spent on accounts that cannot buy, and credit exposure from orders taken on accounts in arrears
 sources:
-  - https://learn.microsoft.com/en-us/power-apps/user/add-activities | https://learn.microsoft.com/en-us/power-apps/user/add-activities
-  - https://learn.microsoft.com/en-us/dynamics365/outlook-app/overview | https://learn.microsoft.com/en-us/dynamics365/outlook-app/overview
+  - Timeline Overview for Users - Power Apps | https://learn.microsoft.com/en-us/power-apps/user/add-activities
+  - Dynamics 365 App for Outlook Overview (Dynamics 365 apps) | https://learn.microsoft.com/en-us/dynamics365/outlook-app/overview
+related:
+  - Customer Notes Everywhere: The Cost of Incomplete Sales Information | /impact/customer-notes-scattered-emails-messages-notebooks-incomplete-sales-information-cost/
+  - Every Proposal From a Blank Page: The Payroll Cost of Repetitive Sales Admin | /impact/salespeople-writing-proposals-from-scratch-repetitive-sales-administration-payroll-cost/
+  - No Reliable View of Future Sales: The Cash-Flow Cost of Guessing | /impact/no-reliable-view-of-future-sales-poor-pipeline-visibility-cash-flow-planning-cost/
 summary: Salespeople who cannot see open complaints, overdue balances or pending credit notes walk into renewals and upsell calls unprepared, damaging trust and wasting effort on deals that were never going to close.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Financial manager or financial controller
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration | https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+  - Budget control overview - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration
+  - Purchase requisition workflow - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+  - Purchase requisition overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-overview
+related:
+  - Purchases split across cost centres stall because nobody knows who approves | /discovery/purchases-split-across-cost-centres-stall-in-approval/
+  - Low-value purchases stuck behind the same approvals as strategic spend | /discovery/low-value-purchases-wait-for-the-same-approvals-as-strategic-spend/
+  - Suppliers start work before onboarding checks are finished | /discovery/suppliers-start-work-before-onboarding-checks-are-finished/
 summary: When a cost centre manager first sees spend on the monthly report, the decision has already been made. How to put budget checks and owners before the order, not after.
 layout: plain
 ---

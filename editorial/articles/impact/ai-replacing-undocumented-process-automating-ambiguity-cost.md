@@ -13,8 +13,12 @@ commercial_domain: Operations
 primary_pain: A process that exists only in an experienced employee's habits is given to an AI tool, which applies its own interpretation of the unwritten rules with no reference point for checking the output
 primary_cost_mechanism: Rework and corrections when AI output follows the wrong rules, customer disputes and write-offs from inconsistent decisions, staff time spent checking every output without a standard, and project cost spent on a tool that has to be rolled back
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
-  - https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10 | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Artificial Intelligence Risk Management Framework (AI RMF 1.0) | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+related:
+  - New Branches, Old Habits: The Cost of Copying Inconsistent Processes as You Expand | /impact/opening-new-branches-copying-inconsistent-processes-scaling-bad-operations-cost/
+  - Tasks Given in Passing: The Cost of Work That Disappears Between Conversations | /impact/work-assigned-verbally-then-forgotten-tasks-lost-between-conversations-cost/
+  - Growth on Unconnected Systems: Why Integration Problems Get Pricier With Scale | /impact/business-growth-on-systems-not-designed-to-work-together-integration-scaling-cost/
 summary: When a task lives in one person's head, an AI tool given that task inherits every gap and contradiction in it. The result is confident output that nobody can check, because nobody wrote down what correct looks like.
 layout: plain
 ---

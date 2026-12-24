@@ -13,9 +13,13 @@ problem_domain: HR & Workforce Operations
 problem_owner: Financial manager, working with the HR manager and payroll administrator
 budget_owner: Financial director or CFO
 sources:
-  - https://simplepay.co.za/help/accounting/advanced-options/xero-tracking-categories | https://simplepay.co.za/help/accounting/advanced-options/xero-tracking-categories
-  - https://www.sars.gov.za/types-of-tax/pay-as-you-earn/ | https://www.sars.gov.za/types-of-tax/pay-as-you-earn/
+  - Using Xero Tracking Categories - Payroll Help | https://simplepay.co.za/help/accounting/advanced-options/xero-tracking-categories
+  - Pay As You Earn - South African Revenue Service | https://www.sars.gov.za/types-of-tax/pay-as-you-earn/
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf
+related:
+  - Why benefit changes get typed into HR, payroll and the provider separately | /discovery/benefit-changes-keyed-separately-into-hr-payroll-and-provider-portals/
+  - Why payroll keeps receiving late or incomplete employee changes | /discovery/payroll-receives-late-or-incomplete-employee-changes/
+  - Employee onboarding leaves HR chasing every other department | /discovery/employee-onboarding-leaves-hr-chasing-multiple-departments/
 summary: Headcount, cost centres and tax details drift apart across HR, payroll and the ledger until reports cannot be reconciled. How to use one employee key and a monthly three-way tie-out.
 layout: plain
 ---

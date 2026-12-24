@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Leads generated and paid for by marketing are not properly worked by sales, and there is no shared definition, handover rule or outcome record between the two
 primary_cost_mechanism: Wasted advertising and event spend, a cost per customer that looks far higher than it needs to, budget cut from channels that actually work, missed revenue from buyers who went to competitors, and management time lost to blame between teams
 sources:
-  - https://knowledge.hubspot.com/records/use-lifecycle-stages | https://knowledge.hubspot.com/records/use-lifecycle-stages
-  - https://hbr.org/2011/03/the-short-life-of-online-sales-leads | https://hbr.org/2011/03/the-short-life-of-online-sales-leads
+  - Use contact and company lifecycle stages | https://knowledge.hubspot.com/records/use-lifecycle-stages
+  - The Short Life of Online Sales Leads | https://hbr.org/2011/03/the-short-life-of-online-sales-leads
+related:
+  - Customer Notes Everywhere: The Cost of Incomplete Sales Information | /impact/customer-notes-scattered-emails-messages-notebooks-incomplete-sales-information-cost/
+  - Selling Blind: When Sales Cannot See a Customer's Support or Account Issues | /impact/sales-unaware-customer-support-finance-conversations-fragmented-context-revenue-cost/
+  - No Reliable View of Future Sales: The Cash-Flow Cost of Guessing | /impact/no-reliable-view-of-future-sales-poor-pipeline-visibility-cash-flow-planning-cost/
 summary: Marketing pays to generate enquiries, sales quietly decides most of them are not worth a call, and nobody compares notes. The business keeps buying demand it does not use, and the budget conversation goes in circles.
 layout: plain
 ---

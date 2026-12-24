@@ -15,9 +15,13 @@ human_dividend: Presence: with a briefed colleague introduced to clients and a s
 trade_off: Some clients insist on the partner; briefing takes time before leave; colleagues need capacity and their own protected leave; real emergencies still happen; some partners prefer limited contact.
 epistemic_state: HYPOTHESISED: reasoned from Outlook automatic reply documentation, the Basic Conditions of Employment Act framework and the WHO fact sheet on mental health at work, not from surveys of South African partners on leave; the worked example is illustrative.
 sources:
-  - https://support.microsoft.com/en-us/office/send-automatic-out-of-office-replies-from-outlook-9742f476-5348-4f9f-997f-5e208513bd67 | https://support.microsoft.com/en-us/office/send-automatic-out-of-office-replies-from-outlook-9742f476-5348-4f9f-997f-5e208513bd67
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - How to set up out of office automatic replies in Outlook - Microsoft Support | https://support.microsoft.com/en-us/office/send-automatic-out-of-office-replies-from-outlook-9742f476-5348-4f9f-997f-5e208513bd67
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - When Teams Across Sites Stop Feeling Like One Team | /moments/when-teams-across-sites-stop-feeling-like-one-team/
+  - Why Client Relationships Erode When Follow-Ups Slip | /moments/why-client-relationships-erode-when-follow-ups-slip/
+  - The team that only talks when something breaks | /moments/the-team-that-only-talks-when-something-breaks/
 summary: In firms where each client belongs to one partner, the festive break often turns into a string of client calls. Why that happens, and how a briefed second contact changes it.
 layout: plain
 ---

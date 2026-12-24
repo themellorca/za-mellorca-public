@@ -14,8 +14,12 @@ observable_condition: As branches, channels and transactions are added, reports 
 primary_identification: Reporting outgrown by volume: a data model, full-reload refresh approach and manual source connections designed for a smaller business degrade as volume and systems grow.
 commercial_value_dimensions: Decision speed, management capacity, scalability and return on reporting investment
 sources:
-  - https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-overview | https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-overview
-  - https://learn.microsoft.com/en-us/power-bi/guidance/star-schema | https://learn.microsoft.com/en-us/power-bi/guidance/star-schema
+  - Configure incremental refresh and real-time data for Power BI semantic models - Power BI | https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-overview
+  - Understand star schema and the importance for Power BI - Power BI | https://learn.microsoft.com/en-us/power-bi/guidance/star-schema
+related:
+  - When growth makes the business feel less efficient | /patterns/when-growth-makes-the-business-feel-less-efficient/
+  - Why does revenue growth always require more admin staff? | /patterns/why-revenue-growth-requires-more-admin-staff/
+  - Why Scale Requires Standardisation Before Automation | /patterns/why-scale-requires-standardisation-before-automation/
 summary: More branches, channels and transactions should mean better information. When reports refresh overnight, fail and drive staff back to spreadsheets, the reporting design has been outgrown.
 layout: plain
 ---

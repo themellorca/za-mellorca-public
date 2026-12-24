@@ -15,8 +15,12 @@ human_dividend: Presence: keeping the huddle around the new system lets the ritu
 trade_off: Rituals take time and some staff see them as redundant; not every routine deserves saving; boards plus apps can create two versions of the truth; dispersed teams need a different form of gathering.
 epistemic_state: HYPOTHESISED: reasoned from workplace change guidance and technology acceptance research, not from measured effects of tool changes in South African teams; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/change.htm | https://www.hse.gov.uk/stress/standards/change.htm
-  - https://en.wikipedia.org/wiki/Technology_acceptance_model | https://en.wikipedia.org/wiki/Technology_acceptance_model
+  - Management Standards - Change - HSE | https://www.hse.gov.uk/stress/standards/change.htm
+  - Technology acceptance model - Wikipedia | https://en.wikipedia.org/wiki/Technology_acceptance_model
+related:
+  - When Teams Across Sites Stop Feeling Like One Team | /moments/when-teams-across-sites-stop-feeling-like-one-team/
+  - When Remote Work Means Missing the Quiet Conversations | /moments/when-remote-work-means-missing-the-quiet-conversations/
+  - Why Asynchronous Work Needs Shared Context to Stay Human | /moments/why-asynchronous-work-needs-shared-context-to-stay-human/
 summary: A Monday huddle around a whiteboard, a shared tea break before the dispatch run: small rituals hold teams together. A well-run system change keeps what those rituals do for people while removing the admin they carried.
 layout: plain
 ---

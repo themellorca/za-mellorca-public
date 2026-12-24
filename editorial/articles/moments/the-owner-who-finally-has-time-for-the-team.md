@@ -15,9 +15,13 @@ human_dividend: Presence and time: when routine approvals follow written rules a
 trade_off: Delegated decisions will sometimes differ or go wrong; rules need writing and revisiting; some staff do not want approval authority; freed time is easily swallowed by new work unless protected.
 epistemic_state: HYPOTHESISED: reasoned from HSE and WHO guidance on support and management and Microsoft documentation on approval workflows, not from measured owner time use in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+related:
+  - The Front Desk That Has Time to Look Up | /moments/the-front-desk-that-has-time-to-look-up/
+  - The Manager Too Busy With Reports to Talk to People | /moments/the-manager-too-busy-with-reports-to-talk-to-the-people-they-manage/
+  - Why Celebrating Wins Requires Seeing Them | /moments/why-celebrating-wins-requires-seeing-them/
 summary: When every approval, price and exception passes through the owner, the team sees them only in passing. How moving routine decisions off the owner's desk frees time for real conversations.
 layout: plain
 ---

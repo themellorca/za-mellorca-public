@@ -13,8 +13,12 @@ commercial_domain: Technology Operations
 primary_pain: AI services billed per request or per token run inside automations, chat tools and developer workflows with nobody watching consumption, so the monthly cost is only known when the invoice or card statement arrives
 primary_cost_mechanism: Unbudgeted dollar-denominated charges that rise with volume and exchange rates, runaway costs from loops or oversized requests, expensive models used where cheaper ones would do, and finance time spent investigating unexplained charges
 sources:
-  - https://platform.claude.com/docs/en/about-claude/pricing | https://platform.claude.com/docs/en/about-claude/pricing
-  - https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets
+  - Pricing | https://platform.claude.com/docs/en/about-claude/pricing
+  - Tutorial - Create and manage budgets - Microsoft Cost Management | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets
+related:
+  - Small Glitches, Big Bill: The Cumulative Cost of Daily Tech Friction | /impact/daily-technology-friction-minor-annoyances-cumulative-productivity-cost/
+  - Infrastructure Bills Are Not Rent: The Cost of Unmanaged Technology Consumption | /impact/infrastructure-bills-treated-as-fixed-overhead-unmanaged-consumption-cost/
+  - Connected but Undocumented: The Cost of Integrations Only One Person Understands | /impact/system-connections-undocumented-maintenance-outages-individual-dependency-cost/
 summary: Pay-per-use AI services bill for every request, every document processed and every automated run. Without tracking, a single busy workflow or a coding loop can turn a small monthly line item into a dollar-denominated surprise.
 layout: plain
 ---

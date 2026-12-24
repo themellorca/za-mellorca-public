@@ -14,8 +14,12 @@ observable_condition: Orders and requests go missing, duplicate or arrive outdat
 primary_identification: Team-shaped tracking: work is managed inside each team's list and handed over by message, so the boundary between teams has no owner, record or acknowledgement.
 commercial_value_dimensions: Cycle time, rework cost, customer response and staff capacity
 sources:
-  - https://www.melconway.com/Home/Committees_Paper.html | https://www.melconway.com/Home/Committees_Paper.html
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
+  - Committees Paper | https://www.melconway.com/Home/Committees_Paper.html
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+related:
+  - The Cost of Unclear Escalation Paths | /patterns/the-cost-of-unclear-escalation-paths/
+  - When “I Thought You Had It” Becomes an Operating Model | /patterns/when-i-thought-you-had-it-becomes-an-operating-model/
+  - When work sits waiting more than it moves | /patterns/when-work-sits-waiting-more-than-it-moves/
 summary: Each team runs its own list well, but nobody manages the gap between them. Orders vanish in transit, surface late as rework and leave customers without answers.
 layout: plain
 ---

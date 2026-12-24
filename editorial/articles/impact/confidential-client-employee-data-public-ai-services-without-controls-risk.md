@@ -14,8 +14,12 @@ primary_pain: Staff paste customer and employee personal information into public
 primary_cost_mechanism: Potential security compromises that must be investigated and reported under POPIA, professional fees and management time for incident handling, loss of client trust and contracts, employee relations damage, and exposure to regulatory action
 sources:
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
-  - https://help.openai.com/en/articles/7730893-data-controls-faq | https://help.openai.com/en/articles/7730893-data-controls-faq
-  - https://learn.microsoft.com/en-us/purview/ai-microsoft-purview | https://learn.microsoft.com/en-us/purview/ai-microsoft-purview
+  - Data controls in ChatGPT - OpenAI Help Center | https://help.openai.com/en/articles/7730893-data-controls-faq
+  - Microsoft Purview data security and compliance protections for Microsoft 365 Copilot and other generative AI apps | https://learn.microsoft.com/en-us/purview/ai-microsoft-purview
+related:
+  - Shadow AI: Why Blocking or Delaying Approved Tools Pushes Staff to Personal Accounts | /impact/shadow-ai-restrictive-approved-tools-personal-accounts-cost/
+  - Connected but Undocumented: The Cost of Integrations Only One Person Understands | /impact/system-connections-undocumented-maintenance-outages-individual-dependency-cost/
+  - No List of Technology Suppliers: The Cost of Scattered Spend and Forgotten Obligations | /impact/no-current-list-technology-suppliers-contracts-fragmented-spend-unmanaged-obligations-cost/
 summary: A payslip query, a disciplinary note or a customer complaint pasted into a public chatbot leaves the business's control in seconds. Without technical safeguards, one well-meant shortcut can become a reportable privacy incident.
 layout: plain
 ---

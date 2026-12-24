@@ -14,9 +14,13 @@ observable_condition: Serious problems reach decision-makers by different routes
 primary_identification: Undefined escalation path: no triggers, levels, time limits or ownership transfer, so urgent problems are routed by habit and persistence rather than by rule.
 commercial_value_dimensions: Customer response time, retention, cycle time, staff capacity and management attention
 sources:
-  - https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders | https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
+  - 2016 Letter to Shareholders | https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders
+  - Configure service-level agreements in Dynamics 365 Customer Service | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
+  - Set up approval users - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
+related:
+  - Why Work Gets Lost at Team Boundaries | /patterns/why-work-gets-lost-at-team-boundaries/
+  - When waiting for approval costs more than the approval protects | /patterns/when-waiting-for-approval-costs-more-than-the-approval-protects/
+  - When “I Thought You Had It” Becomes an Operating Model | /patterns/when-i-thought-you-had-it-becomes-an-operating-model/
 summary: When nobody has defined when a problem moves up, to whom and how fast, urgent issues wander between people and the unhappiest customers wait longest.
 layout: plain
 ---

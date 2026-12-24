@@ -15,9 +15,13 @@ human_dividend: Presence: with a role checklist, setup started before day one, a
 trade_off: Early accounts must be removed if a hire falls through; checklists can become box-ticking; buddies take on extra work; some newcomers prefer less structure; automation needs licences and suits larger teams.
 epistemic_state: HYPOTHESISED: reasoned from HSE role guidance and Google and Microsoft documentation on account setup, not from measured onboarding outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
-  - https://knowledge.workspace.google.com/admin/users/add-an-account-for-a-new-user | https://knowledge.workspace.google.com/admin/users/add-an-account-for-a-new-user
-  - https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+  - Add an account for a new user - User management - Google Workspace Help | https://knowledge.workspace.google.com/admin/users/add-an-account-for-a-new-user
+  - What are lifecycle workflows? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+related:
+  - When a Partner's Holiday Is Spent on Calls | /moments/when-a-partners-holiday-is-spent-on-calls/
+  - Why Good Handover Notes Are a Form of Care | /moments/why-a-good-handover-note-is-an-act-of-care-for-colleagues/
+  - When Customers Become Ticket Numbers | /moments/when-customers-become-ticket-numbers/
 summary: No login, no laptop and the one person who could help is on leave. Why a new starter's first days often depend on a single colleague, and how to prepare access and guidance in advance.
 layout: plain
 ---

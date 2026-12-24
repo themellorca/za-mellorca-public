@@ -13,9 +13,13 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR manager or payroll administrator
 budget_owner: Financial director or managing director
 sources:
-  - https://www.sars.gov.za/types-of-tax/personal-income-tax/medical-credits/ | https://www.sars.gov.za/types-of-tax/personal-income-tax/medical-credits/
-  - https://simplepay.co.za/help/payroll-processing/system-items-deductions/medical-aid | https://simplepay.co.za/help/payroll-processing/system-items-deductions/medical-aid
-  - https://www.sars.gov.za/guide-for-employers-in-respect-of-employees-tax-2027/ | https://www.sars.gov.za/guide-for-employers-in-respect-of-employees-tax-2027/
+  - Medical Credits - South African Revenue Service | https://www.sars.gov.za/types-of-tax/personal-income-tax/medical-credits/
+  - Medical Aid - Payroll Help | https://simplepay.co.za/help/payroll-processing/system-items-deductions/medical-aid
+  - Guide for Employers in Respect of Employees’ Tax (2027) - South African Revenue Service | https://www.sars.gov.za/guide-for-employers-in-respect-of-employees-tax-2027/
+related:
+  - Why payroll keeps receiving late or incomplete employee changes | /discovery/payroll-receives-late-or-incomplete-employee-changes/
+  - When HR, payroll and finance each hold a different version of the employee | /discovery/employee-headcount-and-staff-cost-differ-between-hr-payroll-and-ledger/
+  - Why employee documents collected by email attachment get lost and exposed | /discovery/employee-documents-collected-as-email-attachments-scatter-personal-information/
 summary: A new dependant or contribution change is captured three times by three people, and one entry is often missed. How to capture benefit changes once and reconcile providers monthly.
 layout: plain
 ---

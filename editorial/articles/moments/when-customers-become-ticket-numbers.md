@@ -15,9 +15,13 @@ human_dividend: Presence and dignity: when follow-ups reach an owner who can see
 trade_off: Owner routing can bottleneck without a fallback; confirming before closing makes response metrics look slower; fuller history means more personal information to protect; some customers prefer anonymity.
 epistemic_state: HYPOTHESISED: reasoned from help-desk vendor documentation and the stated aims of the Consumer Protection Act and POPIA, not from measured repeat-contact rates in South African businesses; the worked example is illustrative.
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets | https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
+  - Understanding follow-up tickets | https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - The Founder Who Misses Milestones at Home | /moments/the-founder-who-misses-milestones-at-home/
+  - The Front Desk That Has Time to Look Up | /moments/the-front-desk-that-has-time-to-look-up/
+  - When New Hires Feel Alone Because Systems Don't Welcome Them | /moments/when-new-hires-feel-alone-because-systems-dont-welcome-them/
 summary: Reference numbers help a business track requests, but they can turn a person with a problem into a queue item. How follow-up design, ownership and plain replies keep the human visible.
 layout: plain
 ---

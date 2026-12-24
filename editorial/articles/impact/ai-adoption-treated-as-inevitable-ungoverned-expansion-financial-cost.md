@@ -13,9 +13,13 @@ commercial_domain: AI Governance
 primary_pain: AI is added continuously because adoption feels inevitable, with no governance, integration plan or return measure
 primary_cost_mechanism: Accumulating licence, add-on and usage charges, staff time moving data in and out of unconnected tools, unpriced data protection exposure, and opportunity cost of spreading spend across low-value experiments
 sources:
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/govern | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/govern
+  - AI strategy - Guidance to set your organization's AI strategy - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy
+  - Govern AI - Guidance to set up your organization's AI governance process - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/govern
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - Staff using AI with company data nobody governs | /impact/uncontrolled-ai-company-data-financial-risk/
+  - When Nobody Owns the Outcome: Automating Decisions with AI Too Early | /impact/automating-decisions-with-ai-before-defining-accountability-outcome-ownership-cost/
+  - No Rules for AI Tools: The Cost of Uncontrolled Data Entry | /impact/no-rules-for-company-information-entered-into-ai-tools-compliance-cost/
 summary: When AI is treated as something the business simply has to keep adding, features, add-ons and usage charges multiply without governance, integration or any test of return, and the costs compound quietly.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: Cases in the workflow system skip stages or are updated in
 primary_identification: Exception bypass: the workflow has no states, owners or escalation routes for recurring exceptions, so they leave the system and the hidden parallel process becomes the real workflow.
 commercial_value_dimensions: Cycle time, customer response, audit and dispute risk, and return on workflow investment
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
-  - https://docs.camunda.io/docs/components/modeler/bpmn/escalation-events/ | https://docs.camunda.io/docs/components/modeler/bpmn/escalation-events/
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Escalation events - Camunda 8 Docs | https://docs.camunda.io/docs/components/modeler/bpmn/escalation-events/
+related:
+  - The Cost of Unclear Escalation Paths | /patterns/the-cost-of-unclear-escalation-paths/
+  - The Pattern Behind Work That Gets Stuck Between Departments | /patterns/the-pattern-behind-work-that-gets-stuck-between-departments/
+  - When “I Thought You Had It” Becomes an Operating Model | /patterns/when-i-thought-you-had-it-becomes-an-operating-model/
 summary: The workflow board looks orderly, but stuck, urgent and unusual cases are sorted out by phone and chat. Once that is a third of the volume, the bypass is the real process.
 layout: plain
 ---

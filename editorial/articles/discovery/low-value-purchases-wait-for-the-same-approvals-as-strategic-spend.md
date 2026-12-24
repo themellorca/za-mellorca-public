@@ -13,9 +13,13 @@ problem_domain: Procurement & Supplier Operations
 problem_owner: Financial manager or procurement lead
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
+  - Purchase requisition workflow - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-requisitions-workflow
   - https://archive.treasury.gov.za/divisions/ocpo/sc/PracticeNotes/Practice%20note%20SCM%208%20of%202007_8.pdf | https://archive.treasury.gov.za/divisions/ocpo/sc/PracticeNotes/Practice%20note%20SCM%208%20of%202007_8.pdf
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
+  - Purchasing policies overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-policies
+related:
+  - Purchase approvals go to the wrong people when suppliers multiply | /discovery/purchase-approvals-go-to-the-wrong-people-when-suppliers-multiply/
+  - When procurement treats strategic sourcing and routine buying the same | /discovery/strategic-sourcing-and-routine-buying-run-through-the-same-process/
+  - Budget owners only see purchases after the money is already committed | /discovery/budget-owners-see-purchases-only-after-commitments-are-made/
 summary: A R600 toner order and a R2 million contract climb the same approval ladder. How tiered routes by value and risk free up approvers without weakening audit evidence.
 layout: plain
 ---

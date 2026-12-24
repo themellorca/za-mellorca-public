@@ -14,8 +14,12 @@ observable_condition: Output rises only when people are pushed with targets, inc
 primary_identification: Effort-driven growth without operational leverage: work is designed so every unit starts from scratch, with no reuse, standardisation or automation to reduce effort per unit.
 commercial_value_dimensions: Margin, scalability, capacity and staff retention
 sources:
-  - https://www.bls.gov/productivity/ | https://www.bls.gov/productivity/
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
+  - Productivity Home Page : U.S. Bureau of Labor Statistics | https://www.bls.gov/productivity/
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+related:
+  - The Pattern Behind Headcount Growing Faster Than Output | /patterns/why-headcount-grows-faster-than-output/
+  - When Operational Complexity Grows Faster Than Revenue | /patterns/when-operational-complexity-grows-faster-than-revenue/
+  - Why Capacity Constraints Often Appear Before Revenue Constraints | /patterns/why-capacity-constraints-appear-before-revenue-constraints/
 summary: Targets, bonuses and overtime lifted output for a while, but every kitchen still needed the same drawing, quoting and admin. Growth that depends on effort hits a ceiling; structure keeps paying.
 layout: plain
 ---
