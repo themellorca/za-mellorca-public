@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Quotations are emailed to customers and then left without follow-up, status tracking or expiry management
 primary_cost_mechanism: Winnable orders lost to competitors who follow up, margin lost when expired quotes are honoured at old prices, repeated quoting effort, and no visibility of forward demand
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/sales/create-edit-quote-sales | https://learn.microsoft.com/en-us/dynamics365/sales/create-edit-quote-sales
-  - https://knowledge.hubspot.com/quotes/create-and-send-quotes | https://knowledge.hubspot.com/quotes/create-and-send-quotes
+  - Create or edit quotes in Dynamics 365 Sales | https://learn.microsoft.com/en-us/dynamics365/sales/create-edit-quote-sales
+  - Create and send quotes | https://knowledge.hubspot.com/quotes/create-and-send-quotes
+related:
+  - Slow Quotes, Lost Sales: The Revenue Cost of Taking Days to Price a Job | /impact/slow-quotation-preparation-delayed-commercial-response-revenue-cost/
+  - Marketing Leads Sales Never Works: The Cost of Paying for Wasted Demand | /impact/marketing-leads-sales-never-properly-works-paying-for-wasted-demand-cost/
+  - Selling Blind: When Sales Cannot See a Customer's Support or Account Issues | /impact/sales-unaware-customer-support-finance-conversations-fragmented-context-revenue-cost/
 summary: A quotation marks the moment interest becomes a buying decision. When quotes are emailed and never tracked, the business loses winnable orders, honours stale prices and cannot see its own forward demand.
 layout: plain
 ---

@@ -10,10 +10,14 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Data Management
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration
-  - https://learn.microsoft.com/en-us/power-platform/architecture/key-concepts/data-migration | https://learn.microsoft.com/en-us/power-platform/architecture/key-concepts/data-migration
-  - https://www.sars.gov.za/businesses-and-employers/record-keeping/ | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+  - Manage configuration and migration data for Dynamics 365 projects - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration
+  - CRM data migration to Dataverse: Key insights and best practices - Power Platform | https://learn.microsoft.com/en-us/power-platform/architecture/key-concepts/data-migration
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/record-keeping/
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf
+related:
+  - How to Clean Data During a System Migration | /insights/how-to-clean-data-during-a-system-migration/
+  - Structured vs Unstructured Data: What Matters Operationally? | /insights/structured-vs-unstructured-data-what-matters-operationally/
+  - How to Choose Where Business Data Should Live | /insights/how-to-choose-where-business-data-should-live/
 summary: A migration can copy every row and still lose what the data meant. Why meaning, history, relationships and reconciliation decide whether a new system can be trusted on day one.
 layout: plain
 ---

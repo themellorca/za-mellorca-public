@@ -13,9 +13,13 @@ commercial_domain: Digital Marketing Operations
 primary_pain: The business knows how many enquiries each marketing channel produces but not which channels produce customers who stay and earn a profit
 primary_cost_mechanism: Marketing budget shifted towards cheap but low-value demand, lost gross profit from long-term customers, and extra sales and admin effort serving one-off, discount-seeking buyers
 sources:
-  - https://knowledge.hubspot.com/properties/understand-traffic-source-properties | https://knowledge.hubspot.com/properties/understand-traffic-source-properties
-  - https://learn.microsoft.com/en-us/dynamics365/sales/qualify-lead-convert-opportunity-sales | https://learn.microsoft.com/en-us/dynamics365/sales/qualify-lead-convert-opportunity-sales
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-112 | https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-112
+  - Understand Original and Latest traffic source properties | https://knowledge.hubspot.com/properties/understand-traffic-source-properties
+  - Qualify and convert a lead to opportunity | https://learn.microsoft.com/en-us/dynamics365/sales/qualify-lead-convert-opportunity-sales
+  - Sales Statistics (report) - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-112
+related:
+  - When Only One Person Can Update the Website: The Revenue Cost of Slow Publishing | /impact/website-content-outdated-one-technical-person-slow-publishing-revenue-cost/
+  - Four tools, one job: The real cost of departments buying their own software | /impact/departments-buying-separate-tools-same-need-duplicate-subscription-cost/
+  - What Counts as a Customer? The Cost of Running a Business Without Agreed Definitions | /impact/no-agreed-definition-revenue-customers-leads-completed-work-inconsistent-metrics-cost/
 summary: Ranking marketing channels by cost per enquiry can reward the sources that bring one-off, discount-seeking buyers. Without linking lead source to customer profit, budgets drift towards the least valuable demand.
 layout: plain
 ---

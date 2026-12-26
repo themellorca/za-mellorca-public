@@ -10,9 +10,13 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Process Design
 sources:
-  - https://sre.google/sre-book/being-on-call/ | https://sre.google/sre-book/being-on-call/
-  - https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_resource_owners.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_resource_owners.html
+  - Google SRE - On Call Engineer Best Practices for IT Services | https://sre.google/sre-book/being-on-call/
+  - Manage emergency access admin accounts - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+  - OPS02-BP01 Resources have identified owners - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_resource_owners.html
+related:
+  - How to Route New Customers to the Right Team Automatically | /insights/how-to-route-new-customers-to-the-right-team-automatically/
+  - How to Build Controls Into a Service Workflow | /insights/how-to-build-controls-into-a-service-workflow/
+  - How to Handle Work That Does Not Fit the Standard Process | /insights/how-to-handle-work-that-does-not-fit-the-standard-process-without-breaking-it/
 summary: A backup owner is a second named person who can run and decide on a critical workflow when the main owner is away. What a real backup needs beyond a name, and how to keep them ready.
 layout: plain
 ---

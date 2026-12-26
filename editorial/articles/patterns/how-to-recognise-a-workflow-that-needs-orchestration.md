@@ -14,8 +14,12 @@ observable_condition: A multi-step process has several automated parts but still
 primary_identification: Missing orchestration: nothing owns the state of the whole workflow, so sequencing, parallel steps, waits, retries and escalations stay manual.
 commercial_value_dimensions: Cycle time, coordinator capacity, execution reliability and growth without proportional hiring
 sources:
-  - https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html | https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html
-  - https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview
+  - What is Step Functions? - AWS Step Functions | https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html
+  - What is Azure Logic Apps? - Azure Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview
+related:
+  - When Bottlenecks Move After You Automate One Step | /patterns/when-bottlenecks-move-after-you-automate-one-step/
+  - Why Approval Chains Often Outlive Their Original Purpose | /patterns/why-approval-chains-outlive-their-original-purpose/
+  - Why Teams Keep Follow-Up Reminders in Their Personal Calendars | /patterns/why-teams-keep-follow-up-reminders-in-personal-calendars/
 summary: Multi-step processes that span several systems, wait on external events and branch on exceptions often still rely on one coordinator. These signs show when task automation is not enough.
 layout: plain
 ---

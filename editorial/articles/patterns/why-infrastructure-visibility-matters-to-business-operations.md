@@ -15,7 +15,11 @@ primary_identification: Infrastructure invisibility: there is no inventory linki
 commercial_value_dimensions: Revenue protection, resilience, productivity and quality of technology spending
 sources:
   - https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf | https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+related:
+  - Why backups do not equal business resilience | /patterns/why-backups-do-not-equal-business-resilience/
+  - Why does a small technical failure stop the whole business? | /patterns/why-does-a-small-technical-failure-stop-the-whole-business/
+  - Why Disaster Recovery Plans Fail Without Operational Testing | /patterns/why-disaster-recovery-plans-fail-without-operational-testing/
 summary: Full disks, expired certificates and silent integrations keep surprising the business. Why management needs to see what its operations run on, and how to build that view.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Customer contract and subscription renewal dates are tracked by memory or a single person's spreadsheet rather than a managed process
 primary_cost_mechanism: Recurring revenue lost when clients leave unmanaged at renewal, annual increases not applied, weaker last-minute renegotiations, and exposure when consumer notice periods are missed
 sources:
-  - https://www.acts.co.za/consumer-protection/14_expiry_and_renewal_of_fixed_term_agreements | https://www.acts.co.za/consumer-protection/14_expiry_and_renewal_of_fixed_term_agreements
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/srb/working-with-contracts/contract-renewal | https://learn.microsoft.com/en-us/dynamics365/business-central/srb/working-with-contracts/contract-renewal
+  - Consumer Protection Act, 2008 (Act No. 68 of 2008) - 14. Expiry and renewal of fixed-term agreements - Acts Online | https://www.acts.co.za/consumer-protection/14_expiry_and_renewal_of_fixed_term_agreements
+  - Subscription contract renewal - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/srb/working-with-contracts/contract-renewal
+related:
+  - Missed Cross-Sales: The Revenue Cost of Seeing Only Part of Each Customer | /impact/cross-selling-missed-fragmented-customer-information-incomplete-visibility-revenue-cost/
+  - Discounts Given Blind: The Cost of Winning Sales That Earn Too Little | /impact/discounts-offered-without-margin-visibility-unprofitable-revenue-cost/
+  - Growing Sales on Memory and Spreadsheets: The Revenue Cost of No Shared Customer System | /impact/growing-sales-team-without-shared-customer-system-scaling-revenue-cost/
 summary: Service, rental and support agreements look like stable income, but each end date is a decision point. When renewal dates live in one person's spreadsheet, clients drift away, increases are missed and consumer notices go out late.
 layout: plain
 ---

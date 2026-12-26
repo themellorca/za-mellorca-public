@@ -14,9 +14,13 @@ observable_condition: After one step is automated or sped up, the end result bar
 primary_identification: Shifting bottleneck: improvements were made without identifying the process constraint or preparing the next one, so the queue relocates instead of disappearing.
 commercial_value_dimensions: Throughput, cycle time, customer response and return on automation investment
 sources:
-  - https://www.leanproduction.com/theory-of-constraints/ | https://www.leanproduction.com/theory-of-constraints/
+  - Theory of Constraints (TOC) - Lean Production | https://www.leanproduction.com/theory-of-constraints/
   - https://repository.up.ac.za/server/api/core/bitstreams/27a91d35-9d8f-4f16-8112-f7580ee3504f/content | https://repository.up.ac.za/server/api/core/bitstreams/27a91d35-9d8f-4f16-8112-f7580ee3504f/content
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - How to Recognise a Workflow That Needs Orchestration | /patterns/how-to-recognise-a-workflow-that-needs-orchestration/
+  - Why Approval Chains Often Outlive Their Original Purpose | /patterns/why-approval-chains-outlive-their-original-purpose/
+  - The Pattern Behind Work That Gets Stuck Between Departments | /patterns/the-pattern-behind-work-that-gets-stuck-between-departments/
 summary: Speeding up one step often just relocates the queue to the next slowest step. Understanding constraints helps businesses sequence automation so the whole process actually gets faster.
 layout: plain
 ---

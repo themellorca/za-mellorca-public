@@ -10,9 +10,13 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Systems Integration
 sources:
-  - https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Task.CDC.html | https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Task.CDC.html
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration
-  - https://martinfowler.com/articles/patterns-legacy-displacement/transitional-architecture.html | https://martinfowler.com/articles/patterns-legacy-displacement/transitional-architecture.html
+  - Creating tasks for ongoing replication using AWS DMS - AWS Database Migration Service | https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Task.CDC.html
+  - Manage configuration and migration data for Dynamics 365 projects - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration
+  - Transitional Architecture | https://martinfowler.com/articles/patterns-legacy-displacement/transitional-architecture.html
+related:
+  - How to integrate a new platform into an existing business | /insights/how-to-integrate-a-new-platform-into-an-existing-business/
+  - When an integration platform makes sense—and when it does not | /insights/when-an-integration-platform-is-worth-buying-and-when-it-is-not/
+  - How to Plan Integrations During a Platform Replacement | /insights/how-to-plan-integrations-during-a-platform-replacement/
 summary: Running two systems at once is where data quietly diverges. Rules for deciding which system each record is edited in, choosing one-way or two-way sync, and reconciling daily until the old one is off.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Process Documentation
 sources:
-  - https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-titles/ | https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-titles/
-  - https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/find-tools-resources/find-out-terms-users-searching | https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/find-tools-resources/find-out-terms-users-searching
-  - https://learn.microsoft.com/en-us/microsoftsearch/manage-bookmarks | https://learn.microsoft.com/en-us/microsoftsearch/manage-bookmarks
+  - Write clear titles | https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-titles/
+  - Find out what terms users are searching for | https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/find-tools-resources/find-out-terms-users-searching
+  - Manage bookmarks | https://learn.microsoft.com/en-us/microsoftsearch/manage-bookmarks
+related:
+  - How to Document a Workflow People Will Actually Follow | /insights/writing-down-a-workflow-so-that-it-gets-used/
+  - How to Document Exceptions, Not Just the Happy Path | /insights/how-to-document-exceptions-not-just-the-happy-path/
+  - Why Ownership Maps Matter | /insights/why-ownership-maps-matter/
 summary: Staff ask a colleague because finding the procedure takes longer. Make process guides findable with plain titles, the words staff actually type, curated answers and regular checks of failed searches.
 layout: plain
 ---

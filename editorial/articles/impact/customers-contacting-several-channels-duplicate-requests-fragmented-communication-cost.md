@@ -13,8 +13,12 @@ commercial_domain: Sales and Customer Operations
 primary_pain: Customers contact the business through several channels about one problem and each contact is handled as a separate request
 primary_cost_mechanism: Staff time spent handling the same problem repeatedly, duplicated call-outs, credits and replacements, conflicting promises that damage trust and renewals, and planning decisions based on inflated request volumes
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408882445594-Merging-tickets | https://support.zendesk.com/hc/en-us/articles/4408882445594-Merging-tickets
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/record-identification-rule | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/record-identification-rule
+  - Merging tickets | https://support.zendesk.com/hc/en-us/articles/4408882445594-Merging-tickets
+  - Identify customers automatically | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/record-identification-rule
+related:
+  - Phone calls recorded on notepads: The cost of incomplete customer records | /impact/phone-call-notes-not-recorded-in-shared-system-cost/
+  - What Sales Promised: The Cost of Support Working Blind | /impact/support-cannot-see-sales-promises-handover-gaps-service-failure-cost/
+  - Service Promises Nobody Measures: The Cost of Unmanaged Customer Expectations | /impact/service-level-promises-not-measured-unmanaged-customer-expectations-retention-cost/
 summary: When email, phone, WhatsApp and social media are answered separately, one customer problem becomes several requests, handled by different people who duplicate work and contradict each other.
 layout: plain
 ---

@@ -15,7 +15,11 @@ primary_identification: Continuity planning without dependency mapping: plans st
 commercial_value_dimensions: Uptime, revenue protection, resilience, recovery speed and allocation of continuity spending
 sources:
   - https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf | https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/identify-flows | https://learn.microsoft.com/en-us/azure/well-architected/reliability/identify-flows
+  - Architecture strategies for identifying and rating flows - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/identify-flows
+related:
+  - When one unmonitored component can stop a critical service | /patterns/when-one-unmonitored-component-can-stop-a-critical-service/
+  - The Pattern Behind Recurring Outages Nobody Permanently Fixes | /patterns/the-pattern-behind-recurring-outages-nobody-permanently-fixes/
+  - When Infrastructure Knowledge Lives With One Technical Person | /patterns/when-infrastructure-knowledge-lives-with-one-technical-person/
 summary: Continuity plans list systems and backups, but a business stops when a sign-in service, a supplier feed or one shared connection fails. Without mapping what each process relies on, plans protect the wrong things.
 layout: plain
 ---

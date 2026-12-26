@@ -10,8 +10,12 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Process Documentation
 sources:
-  - https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/301-Evolve_Loop/Practice_5_Content_Health/Technique_5.2 | https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/301-Evolve_Loop/Practice_5_Content_Health/Technique_5.2
-  - https://sre.google/sre-book/accelerating-sre-on-call/ | https://sre.google/sre-book/accelerating-sre-on-call/
+  - Technique 5.2: KCS Article State | https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/301-Evolve_Loop/Practice_5_Content_Health/Technique_5.2
+  - Google SRE Onboarding Guide with a Suggested Learning Path | https://sre.google/sre-book/accelerating-sre-on-call/
+related:
+  - How to Keep SOPs From Becoming Outdated PDFs | /insights/how-to-keep-sops-from-becoming-outdated-pdfs/
+  - How to Document Exceptions, Not Just the Happy Path | /insights/how-to-document-exceptions-not-just-the-happy-path/
+  - When a Checklist Is Better Than an SOP | /insights/when-a-checklist-is-better-than-an-sop-for-routine-business-tasks/
 summary: Writing knowledge down is only half the job. Learn how to give captured know-how an owner, a status, a single home and a review cycle so people can trust and act on it.
 layout: plain
 ---

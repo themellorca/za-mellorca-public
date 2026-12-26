@@ -10,8 +10,12 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Process Design
 sources:
-  - https://www.hse.gov.uk/humanfactors/topics/humanfail.htm | https://www.hse.gov.uk/humanfactors/topics/humanfail.htm
-  - https://psnet.ahrq.gov/primer/human-factors-engineering | https://psnet.ahrq.gov/primer/human-factors-engineering
+  - Managing human failures: Overview - HSE | https://www.hse.gov.uk/humanfactors/topics/humanfail.htm
+  - Human Factors Engineering - PSNet | https://psnet.ahrq.gov/primer/human-factors-engineering
+related:
+  - How to Build Controls Into a Service Workflow | /insights/how-to-build-controls-into-a-service-workflow/
+  - Why Some Manual Work Is Actually Exception Handling | /insights/why-some-manual-work-is-actually-exception-handling/
+  - Why Processes Break Between Departments | /insights/why-processes-break-between-departments-and-how-to-close-the-gaps/
 summary: When the same mistake keeps happening, another training session rarely stops it. Learn which errors training can fix, which need the work itself redesigned, and how to tell them apart.
 layout: plain
 ---

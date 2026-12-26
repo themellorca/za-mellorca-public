@@ -13,8 +13,12 @@ commercial_domain: Sales and Customer Operations
 primary_pain: Sales managers rebuild the pipeline report by hand every week because representatives do not keep CRM stages, values and close dates current
 primary_cost_mechanism: Management salary spent on exporting, chasing and reconciling, interrupted selling time for representatives, coaching and deal reviews that do not happen, and planning decisions made on stale pipeline numbers
 sources:
-  - https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines | https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines
-  - https://learn.microsoft.com/en-us/dynamics365/sales/use-opportunity-pipeline-view | https://learn.microsoft.com/en-us/dynamics365/sales/use-opportunity-pipeline-view
+  - Set up and manage object pipelines | https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines
+  - Manage Opportunities in the Opportunity Pipeline View | https://learn.microsoft.com/en-us/dynamics365/sales/use-opportunity-pipeline-view
+related:
+  - Leads nobody has touched: The revenue cost of invisible follow-up failure | /impact/untouched-leads-invisible-follow-up-failure-revenue-cost/
+  - Salespeople as data clerks: The payroll cost of re-entering customer details | /impact/salespeople-re-entering-customer-details-administrative-selling-payroll-cost/
+  - Retyping website enquiries into the CRM: The cost of slow, error-prone lead capture | /impact/retyping-website-enquiries-into-crm-lead-capture-cost/
 summary: When representatives do not keep the CRM current, sales managers rebuild the pipeline report every week from exports, phone calls and private spreadsheets, spending management hours on clerical work instead of coaching.
 layout: plain
 ---

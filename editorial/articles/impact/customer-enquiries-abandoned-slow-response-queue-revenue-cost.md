@@ -13,9 +13,13 @@ commercial_domain: Customer Service
 primary_pain: Customers with time-sensitive enquiries give up and buy elsewhere because calls, chats and messages are not answered quickly enough
 primary_cost_mechanism: Lost gross profit from abandoned high-intent enquiries, duplicate contacts across channels, wasted marketing spend on enquiries that are never converted and reputational damage from slow service
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/omnichannel-summary-dashboard | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/omnichannel-summary-dashboard
-  - https://support.zendesk.com/hc/en-us/articles/4408821871642-Understanding-ticket-reply-time | https://support.zendesk.com/hc/en-us/articles/4408821871642-Understanding-ticket-reply-time
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/manage-overflow | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/manage-overflow
+  - Summary dashboard in Omnichannel historical analytics | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/omnichannel-summary-dashboard
+  - Understanding ticket reply time | https://support.zendesk.com/hc/en-us/articles/4408821871642-Understanding-ticket-reply-time
+  - Manage overflow of work items in queues | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/manage-overflow
+related:
+  - "Just checking on my order": The labour cost of manual progress updates | /impact/manual-customer-progress-updates-status-message-labour-cost/
+  - Phone calls recorded on notepads: The cost of incomplete customer records | /impact/phone-call-notes-not-recorded-in-shared-system-cost/
+  - Online Customers Who Cannot Find Basic Answers: The Cost of Weak Self-Service | /impact/online-customers-cannot-find-basic-answers-weak-self-service-support-cost/
 summary: Missed calls, unanswered chats and WhatsApp messages read hours later rarely look like lost sales, yet customers with urgent stock, price and booking questions buy from whoever answers first.
 layout: plain
 ---

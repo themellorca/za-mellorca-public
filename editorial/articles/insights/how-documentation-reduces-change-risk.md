@@ -10,9 +10,13 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Change Management
 sources:
-  - https://dora.dev/capabilities/documentation-quality/ | https://dora.dev/capabilities/documentation-quality/
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_mit_deploy_risks_plan_for_unsucessful_changes.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_mit_deploy_risks_plan_for_unsucessful_changes.html
-  - https://sre.google/sre-book/release-engineering/ | https://sre.google/sre-book/release-engineering/
+  - DORA - Capabilities: Documentation quality | https://dora.dev/capabilities/documentation-quality/
+  - OPS06-BP01 Plan for unsuccessful changes - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_mit_deploy_risks_plan_for_unsucessful_changes.html
+  - Google SRE: Role of Release Engineer and Best Practices | https://sre.google/sre-book/release-engineering/
+related:
+  - How to know whether your business depends too much on one person | /insights/how-to-know-whether-your-business-depends-too-much-on-one-person/
+  - Why business systems need ongoing stewardship | /insights/why-business-systems-need-ongoing-stewardship/
+  - Why uncontrolled configuration changes create operational risk | /insights/why-uncontrolled-configuration-changes-create-operational-risk/
 summary: Changes break things when nobody can see what depends on them, why they were built that way, how they looked before or how to undo them. Four records close those gaps.
 layout: plain
 ---

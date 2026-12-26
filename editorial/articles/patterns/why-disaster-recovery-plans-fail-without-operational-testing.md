@@ -15,7 +15,11 @@ primary_identification: Untested recovery capability: the plan was treated as a 
 commercial_value_dimensions: Uptime, revenue protection, client trust in recovery commitments and resilience
 sources:
   - https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf | https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf
-  - https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_testing_resiliency_game_days_resiliency.html | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_testing_resiliency_game_days_resiliency.html
+  - REL12-BP05 Conduct game days regularly - Reliability Pillar | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_testing_resiliency_game_days_resiliency.html
+related:
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
+  - The Cost of Environments That Drift Apart | /patterns/the-cost-of-environments-that-drift-apart/
+  - Why Infrastructure Visibility Matters to Business Operations | /patterns/why-infrastructure-visibility-matters-to-business-operations/
 summary: The recovery plan was written for the audit, signed and filed. Nobody has run it. When a real failure comes, the steps are out of date, the contacts have left and the timings were guesses.
 layout: plain
 ---

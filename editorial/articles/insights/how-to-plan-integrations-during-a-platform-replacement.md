@@ -10,9 +10,13 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Systems Integration
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/integrate-other-solutions-challenges | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/integrate-other-solutions-challenges
-  - https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer | https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer
-  - https://martinfowler.com/articles/patterns-legacy-displacement/transitional-architecture.html | https://martinfowler.com/articles/patterns-legacy-displacement/transitional-architecture.html
+  - Overcome integration challenges in Dynamics 365 projects - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/integrate-other-solutions-challenges
+  - Anti-Corruption Layer Pattern - Azure Architecture Center | https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer
+  - Transitional Architecture | https://martinfowler.com/articles/patterns-legacy-displacement/transitional-architecture.html
+related:
+  - How to integrate a new platform into an existing business | /insights/how-to-integrate-a-new-platform-into-an-existing-business/
+  - How to handle failed integrations without losing work | /insights/how-to-handle-failed-integrations-without-losing-the-work-in-flight/
+  - How to Keep Old and New Systems in Sync During Transition | /insights/how-to-keep-old-and-new-systems-in-sync-during-transition/
 summary: When a core platform is replaced, every connection to it must be found and decided on. A method for listing hidden integrations, choosing rebuild, bridge or retire, and sequencing cutover.
 layout: plain
 ---

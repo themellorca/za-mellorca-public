@@ -14,8 +14,12 @@ observable_condition: Senior people sign large volumes of routine requests under
 primary_identification: Approval drift: approvals created in response to past events are never re-indexed or reviewed as prices, systems and roles change, so they add delay while providing weaker control.
 commercial_value_dimensions: Cycle time, senior capacity, stock availability and effectiveness of financial control
 sources:
-  - https://csrc.nist.gov/glossary/term/separation_of_duty | https://csrc.nist.gov/glossary/term/separation_of_duty
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
+  - Separation of Duty (SOD) - Glossary - CSRC | https://csrc.nist.gov/glossary/term/separation_of_duty
+  - Set up approval users - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
+related:
+  - How to Recognise a Workflow That Needs Orchestration | /patterns/how-to-recognise-a-workflow-that-needs-orchestration/
+  - When Bottlenecks Move After You Automate One Step | /patterns/when-bottlenecks-move-after-you-automate-one-step/
+  - When waiting for approval costs more than the approval protects | /patterns/when-waiting-for-approval-costs-more-than-the-approval-protects/
 summary: An approval introduced after one incident, at a threshold set years ago, can still route routine requests to the top long after systems and prices have changed.
 layout: plain
 ---

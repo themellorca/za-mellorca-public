@@ -10,8 +10,12 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Systems Implementation
 sources:
-  - https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html | https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_evolve_ops_knowledge_management.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_evolve_ops_knowledge_management.html
+  - Knowledge and Skills: Generation, Transfer and Sharing - Guidance Note (HTML) | https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html
+  - OPS11-BP04 Perform knowledge management - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_evolve_ops_knowledge_management.html
+related:
+  - How to Migrate Systems in Stages | /insights/how-to-migrate-systems-in-stages/
+  - Why Big-Bang System Replacements Are Risky | /insights/why-big-bang-system-replacements-are-risky/
+  - How to scope a systems implementation properly | /insights/how-to-scope-a-systems-implementation-properly-before-you-sign/
 summary: An eight-step sequence for passing a business system from one owner to another: inventory, access, written know-how, side-by-side work, role reversal, supported running and formal close.
 layout: plain
 ---

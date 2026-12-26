@@ -10,8 +10,12 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Implementation Planning
 sources:
-  - https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html | https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html
-  - https://www.gov.uk/government/publications/the-sourcing-and-consultancy-playbooks/the-sourcing-playbook-html | https://www.gov.uk/government/publications/the-sourcing-and-consultancy-playbooks/the-sourcing-playbook-html
+  - Knowledge and Skills: Generation, Transfer and Sharing - Guidance Note (HTML) | https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html
+  - The Sourcing Playbook (HTML) | https://www.gov.uk/government/publications/the-sourcing-and-consultancy-playbooks/the-sourcing-playbook-html
+related:
+  - How to Decide What Goes Into Phase One | /insights/how-to-decide-what-goes-into-phase-one-of-a-systems-project/
+  - How to Prepare Digital Systems Before a Growth Push | /insights/how-to-prepare-digital-systems-before-a-growth-push/
+  - How to Track AI Agent Actions | /insights/how-to-keep-a-reliable-record-of-what-your-ai-agents-did/
 summary: Keep using contractors without being held hostage by them: own the accounts, buy knowledge transfer as a deliverable, pair them with an internal owner and agree the exit up front.
 layout: plain
 ---

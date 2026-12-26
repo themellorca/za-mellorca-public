@@ -13,8 +13,12 @@ commercial_domain: Sales and Customer Operations
 primary_pain: New support employees take months to become productive because answers are scattered across drives, chats, inboxes and long-serving colleagues
 primary_cost_mechanism: Salary paid before new agents reach full productivity, senior staff time spent mentoring and answering questions, errors made from incomplete information during the learning period, and the same cost repeated with every replacement hire
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-knowledge-management-embedded-knowledge-search | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-knowledge-management-embedded-knowledge-search
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/customer-service-hub-user-guide-knowledge-article | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/customer-service-hub-user-guide-knowledge-article
+  - Configure knowledge management | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-knowledge-management-embedded-knowledge-search
+  - Create and manage knowledge articles | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/customer-service-hub-user-guide-knowledge-article
+related:
+  - Service That Depends on Who Answers: The Financial Cost of Inconsistent Support | /impact/support-quality-depends-on-which-employee-answers-inconsistent-service-cost/
+  - Support Finds Out Last: The Cost of Hidden Billing, Delivery and Product Problems | /impact/support-unaware-of-billing-delivery-product-problems-repeat-contact-cost/
+  - What Sales Promised: The Cost of Support Working Blind | /impact/support-cannot-see-sales-promises-handover-gaps-service-failure-cost/
 summary: When support knowledge is spread across drives, chats and long-serving colleagues, every new agent takes months to become productive, and turnover makes the business pay that cost again and again.
 layout: plain
 ---

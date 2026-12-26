@@ -13,8 +13,12 @@ commercial_domain: Sales and Customer Operations
 primary_pain: A growing sales team runs on personal memory, phones and individual spreadsheets instead of one shared customer system with clear ownership
 primary_cost_mechanism: Slower ramp-up salary for new representatives, revenue lost from accounts that drift away unnoticed, margin conceded when colleagues quote the same customer, management time spent settling ownership disputes, and growing POPIA exposure from uncontrolled copies of customer data
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/admin/wp-security-cds | https://learn.microsoft.com/en-us/power-platform/admin/wp-security-cds
+  - Ownership-based security in Microsoft Dataverse - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/wp-security-cds
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - Missed Cross-Sales: The Revenue Cost of Seeing Only Part of Each Customer | /impact/cross-selling-missed-fragmented-customer-information-incomplete-visibility-revenue-cost/
+  - Deals That Stall Unseen: The Revenue Cost of Not Timing Your Sales Stages | /impact/time-in-sales-stage-not-tracked-stalled-opportunities-hidden-bottleneck-revenue-cost/
+  - Renewals That Rely on Memory: The Recurring-Revenue Cost of Missed Dates | /impact/customer-contract-renewals-dependent-on-memory-missed-recurring-revenue-cost/
 summary: A sales team that grows without one shared customer record starts quoting the same buyers twice, losing quiet accounts and paying new hires to rebuild relationships the business already had.
 layout: plain
 ---

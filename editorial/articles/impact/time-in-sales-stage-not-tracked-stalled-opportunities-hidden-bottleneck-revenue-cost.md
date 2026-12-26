@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Opportunities sit in a sales stage for weeks without anyone measuring how long, so the stage or team holding deals up is never identified
 primary_cost_mechanism: Deals lost to faster competitors while waiting, revenue and deposits arriving later than planned, and marketing and sales effort spent on the wrong fix
 sources:
-  - https://knowledge.hubspot.com/properties/stage-calculated-properties | https://knowledge.hubspot.com/properties/stage-calculated-properties
-  - https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+  - Use stage calculated properties | https://knowledge.hubspot.com/properties/stage-calculated-properties
+  - Business process flows overview - Power Automate | https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview
+related:
+  - Growing Sales on Memory and Spreadsheets: The Revenue Cost of No Shared Customer System | /impact/growing-sales-team-without-shared-customer-system-scaling-revenue-cost/
+  - Customer Notes Everywhere: The Cost of Incomplete Sales Information | /impact/customer-notes-scattered-emails-messages-notebooks-incomplete-sales-information-cost/
+  - Missed Cross-Sales: The Revenue Cost of Seeing Only Part of Each Customer | /impact/cross-selling-missed-fragmented-customer-information-incomplete-visibility-revenue-cost/
 summary: Knowing which stage a deal is in is not the same as knowing how long it has been there. Without stage timing, bottlenecks in estimating, approvals or proposals stay hidden while buyers drift to faster competitors.
 layout: plain
 ---

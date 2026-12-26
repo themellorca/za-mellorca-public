@@ -13,9 +13,13 @@ commercial_domain: Automation and Integration
 primary_pain: Staff copy, personalise and send predictable customer reminders, confirmations, document requests and renewal notices by hand
 primary_cost_mechanism: Administrative payroll hours spent on predictable messages, no-shows, deadline rushes and lapsed renewals when reminders are forgotten, rework from inconsistent wording and weak evidence of what customers were told
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/dataverse/create-update-delete-trigger | https://learn.microsoft.com/en-us/power-automate/dataverse/create-update-delete-trigger
-  - https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
-  - https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview | https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview
+  - Trigger flows when a row is added, modified, or deleted - Power Automate | https://learn.microsoft.com/en-us/power-automate/dataverse/create-update-delete-trigger
+  - Run a cloud flow on a schedule in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks
+  - Template fundamentals - Meta for Developers | https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview
+related:
+  - Automated Messages That Ignore the Exceptions: The Cost of Tone-Deaf Automation | /impact/automated-customer-communication-without-exception-handling-bad-experience-revenue-cost/
+  - When the Customer Spots the Broken Automation First: The Cost of Weak Controls | /impact/automation-failures-discovered-by-customer-complaints-weak-monitoring-controls-cost/
+  - Two Hours of Checking Every Morning: The Cost of Manual Monitoring Work | /impact/manual-checks-reconciliations-notifications-not-automated-monitoring-labour-cost/
 summary: Appointment reminders, document requests, confirmations and renewal notices are predictable, yet many businesses still copy, edit and send each one by hand, at a steady cost in payroll and missed messages.
 layout: plain
 ---

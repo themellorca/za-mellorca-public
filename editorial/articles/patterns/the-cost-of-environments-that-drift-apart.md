@@ -14,9 +14,13 @@ observable_condition: Changes pass in testing and fail in production, issues can
 primary_identification: Environment drift: environments are built and changed by hand with no shared definition or drift detection, so small fixes in one place accumulate into differences that make testing unreliable.
 commercial_value_dimensions: Uptime, revenue protection, release speed, security consistency and scalability
 sources:
-  - https://12factor.net/dev-prod-parity | https://12factor.net/dev-prod-parity
-  - https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/infrastructure-as-code-design | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/infrastructure-as-code-design
-  - https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html | https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html
+  - The Twelve-Factor App | https://12factor.net/dev-prod-parity
+  - Architecture strategies for using infrastructure as code - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/infrastructure-as-code-design
+  - Detect unmanaged configuration changes to stacks and resources with drift detection - AWS CloudFormation | https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html
+related:
+  - When Cloud Spend Grows but Reliability Does Not | /patterns/when-cloud-spend-grows-but-reliability-does-not/
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
+  - Why Disaster Recovery Plans Fail Without Operational Testing | /patterns/why-disaster-recovery-plans-fail-without-operational-testing/
 summary: It worked in testing, then failed in production. Test, staging and live systems were once identical, but quick fixes, manual tweaks and different versions have pulled them apart.
 layout: plain
 ---

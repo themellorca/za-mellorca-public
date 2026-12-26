@@ -14,8 +14,12 @@ observable_condition: Response and resolution targets are missed more often, whi
 primary_identification: Unmanaged internal waiting: the customer promise is not broken into internal targets, so approvals, handoffs and relays consume the clock unseen.
 commercial_value_dimensions: Customer response, cycle time, penalty and renewal risk, and capacity lost to firefighting
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
-  - https://www.bmc.com/blogs/ola-operational-level-agreement/ | https://www.bmc.com/blogs/ola-operational-level-agreement/
+  - Configure service-level agreements in Dynamics 365 Customer Service | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
+  - What Is an Operational Level Agreement (OLA)? - BMC Software | https://www.bmc.com/blogs/ola-operational-level-agreement/
+related:
+  - When work sits waiting more than it moves | /patterns/when-work-sits-waiting-more-than-it-moves/
+  - The Pattern Behind Work That Gets Stuck Between Departments | /patterns/the-pattern-behind-work-that-gets-stuck-between-departments/
+  - The Operational Cost of Serial Work That Could Run in Parallel | /patterns/the-cost-of-serial-work-that-could-run-in-parallel/
 summary: Missed response and resolution targets are often blamed on technicians or agents, but the clock is usually lost earlier, in approvals, handoffs and queues between internal teams.
 layout: plain
 ---

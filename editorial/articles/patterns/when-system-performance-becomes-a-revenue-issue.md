@@ -14,9 +14,13 @@ observable_condition: Customer-facing pages are slow on ordinary phones and netw
 primary_identification: Performance treated as an IT issue rather than a revenue issue: speed is not measured from the user's side or connected to commercial outcomes, so it never competes with features for priority.
 commercial_value_dimensions: Revenue protection, conversion, search visibility, staff capacity and scalability
 sources:
-  - https://web.dev/learn/performance/why-speed-matters | https://web.dev/learn/performance/why-speed-matters
-  - https://developers.google.com/search/docs/appearance/core-web-vitals | https://developers.google.com/search/docs/appearance/core-web-vitals
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
+  - Why does speed matter? - web.dev | https://web.dev/learn/performance/why-speed-matters
+  - Understanding Core Web Vitals and Google search results - Google Search Central - Documentation - Google for Developers | https://developers.google.com/search/docs/appearance/core-web-vitals
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+related:
+  - When one unmonitored component can stop a critical service | /patterns/when-one-unmonitored-component-can-stop-a-critical-service/
+  - Why backups do not equal business resilience | /patterns/why-backups-do-not-equal-business-resilience/
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
 summary: Slow checkout pages, quote screens that take a minute and portals that lag on mobile are logged as IT complaints. Meanwhile buyers abandon, staff wait and nobody connects speed to sales.
 layout: plain
 ---

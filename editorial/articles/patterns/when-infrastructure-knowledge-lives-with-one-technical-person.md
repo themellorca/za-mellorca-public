@@ -14,8 +14,12 @@ observable_condition: One IT person or contractor knows how the network, servers
 primary_identification: Concentrated infrastructure knowledge: infrastructure built and changed by hand over years with no documentation, shared access or second person, so the business depends on one individual to operate and recover its systems.
 commercial_value_dimensions: Uptime, resilience, continuity, control of business accounts and capacity for growth
 sources:
-  - https://sre.google/sre-book/accelerating-sre-on-call/ | https://sre.google/sre-book/accelerating-sre-on-call/
-  - https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/infrastructure-as-code-design | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/infrastructure-as-code-design
+  - Google SRE Onboarding Guide with a Suggested Learning Path | https://sre.google/sre-book/accelerating-sre-on-call/
+  - Architecture strategies for using infrastructure as code - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/infrastructure-as-code-design
+related:
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
+  - Why Business Continuity Depends on Dependency Mapping | /patterns/why-business-continuity-depends-on-dependency-mapping/
+  - When your website is up but the business process behind it is down | /patterns/when-your-website-is-up-but-the-business-process-behind-it-is-down/
 summary: One IT person or contractor knows how the servers, cloud accounts, firewall and backups fit together. Nothing is written down, the passwords are theirs, and every outage waits until they answer the phone.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Customer Service
 primary_pain: Service-level promises are made in proposals, contracts and marketing without any definition or measurement of whether they are met
 primary_cost_mechanism: Lost renewals and contract revenue, credits and negotiated discounts, escalation and firefighting that displace planned work, inbound chasing calls, and premium service tiers priced without knowing their true cost
 sources:
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
-  - https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service | https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+  - Consumer Protection Act, 2008 (Act No. 68 of 2008) - 54. Consumer's rights to demand quality service - Acts Online | https://www.acts.co.za/consumer-protection/54_consumer_s_rights_to_demand_quality_service
+related:
+  - Support Finds Out Last: The Cost of Hidden Billing, Delivery and Product Problems | /impact/support-unaware-of-billing-delivery-product-problems-repeat-contact-cost/
+  - Phone calls recorded on notepads: The cost of incomplete customer records | /impact/phone-call-notes-not-recorded-in-shared-system-cost/
+  - One Problem, Four Tickets: The Cost of Customers Contacting Every Channel | /impact/customers-contacting-several-channels-duplicate-requests-fragmented-communication-cost/
 summary: Response times and turnaround commitments are written into proposals and websites to win work, yet many businesses never record whether they are met. Customers keep score, and the business finds out at renewal.
 layout: plain
 ---

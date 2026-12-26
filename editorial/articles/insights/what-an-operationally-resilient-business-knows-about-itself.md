@@ -10,8 +10,12 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Data and Systems
 sources:
-  - https://www.ncsc.gov.uk/collection/cyber-assessment-framework/caf-objective-a-managing-security-risk/principle-a3-asset-management | https://www.ncsc.gov.uk/collection/cyber-assessment-framework/caf-objective-a-managing-security-risk/principle-a3-asset-management
-  - https://www.ncsc.gov.uk/guidance/asset-management | https://www.ncsc.gov.uk/guidance/asset-management
+  - Principle A3 Asset Management | https://www.ncsc.gov.uk/collection/cyber-assessment-framework/caf-objective-a-managing-security-risk/principle-a3-asset-management
+  - Asset management | https://www.ncsc.gov.uk/guidance/asset-management
+related:
+  - When Real-Time Data Becomes Operationally Important | /insights/when-real-time-data-becomes-operationally-important/
+  - How Databases Support Everyday Business Operations | /insights/how-databases-support-everyday-business-operations/
+  - What a Trusted Operational Data Foundation Looks Like | /insights/what-a-trusted-operational-data-foundation-looks-like/
 summary: Resilience starts with self-knowledge: the services that matter, what they depend on, who can recover them, which suppliers they rely on, how much downtime they tolerate, and whether that is current.
 layout: plain
 ---

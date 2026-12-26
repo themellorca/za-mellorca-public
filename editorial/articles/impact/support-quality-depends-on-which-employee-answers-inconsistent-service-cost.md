@@ -13,8 +13,12 @@ commercial_domain: Sales and Customer Operations
 primary_pain: The quality of answers, decisions and concessions a customer receives depends on which support employee handles the request
 primary_cost_mechanism: Uncontrolled credits and fee waivers, contract revenue lost when customers compare treatment, rework from incorrect answers, and bottlenecks and continuity risk around a few expert staff
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408887656602-Using-macros-to-update-tickets | https://support.zendesk.com/hc/en-us/articles/4408887656602-Using-macros-to-update-tickets
-  - https://learn.microsoft.com/en-us/dynamics365/contact-center/use/evaluation-criteria | https://learn.microsoft.com/en-us/dynamics365/contact-center/use/evaluation-criteria
+  - Using macros to update tickets | https://support.zendesk.com/hc/en-us/articles/4408887656602-Using-macros-to-update-tickets
+  - Use evaluation criteria | https://learn.microsoft.com/en-us/dynamics365/contact-center/use/evaluation-criteria
+related:
+  - Support Finds Out Last: The Cost of Hidden Billing, Delivery and Product Problems | /impact/support-unaware-of-billing-delivery-product-problems-repeat-contact-cost/
+  - Online Customers Who Cannot Find Basic Answers: The Cost of Weak Self-Service | /impact/online-customers-cannot-find-basic-answers-weak-self-service-support-cost/
+  - Months to Learn Where Answers Live: The Ramp-Up Cost of Weak Knowledge Management | /impact/new-support-staff-months-learning-where-answers-stored-knowledge-management-ramp-up-cost/
 summary: When answers, credits and decisions vary by agent, customers notice, compare notes and leave, while the business overspends on concessions and depends on a few experts.
 layout: plain
 ---

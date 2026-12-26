@@ -14,8 +14,12 @@ observable_condition: Small repairs, refunds, discounts and schedule changes gat
 primary_identification: Undefined decision tiers: every decision follows the same heavy process regardless of value or reversibility, and consultation is mistaken for approval, so each participant can delay but nobody owns the outcome.
 commercial_value_dimensions: Execution speed, customer response, staff capacity and senior attention
 sources:
-  - https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders | https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
+  - 2016 Letter to Shareholders | https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders
+  - Set up approval users - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
+related:
+  - When waiting for approval costs more than the approval protects | /patterns/when-waiting-for-approval-costs-more-than-the-approval-protects/
+  - When “I Thought You Had It” Becomes an Operating Model | /patterns/when-i-thought-you-had-it-becomes-an-operating-model/
+  - When work sits waiting more than it moves | /patterns/when-work-sits-waiting-more-than-it-moves/
 summary: Small repairs, refunds and discounts collect five opinions and two days of email because every decision follows the same heavy process, whatever its size.
 layout: plain
 ---

@@ -10,8 +10,12 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Systems Implementation
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy-test-types | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy-test-types
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy
+  - Types of tests that implementation projects use - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy-test-types
+  - Test your Dynamics 365 solution before deployment - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy
+related:
+  - What Belongs in an Implementation Plan | /insights/the-parts-of-a-sound-systems-implementation-plan/
+  - How to Handover a Business System Properly | /insights/how-to-handover-a-business-system-properly/
+  - Why Big-Bang System Replacements Are Risky | /insights/why-big-bang-system-replacements-are-risky/
 summary: Supplier test scripts check that screens work, not that your team can run the business. Build acceptance tests from last month's real transactions, real roles and agreed expected results.
 layout: plain
 ---

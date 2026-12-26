@@ -13,8 +13,12 @@ commercial_domain: Sales and Revenue
 primary_pain: Customer information is split across divisions, systems and inboxes, so nobody sees everything a customer buys and needs
 primary_cost_mechanism: Lost cross-selling revenue from existing customers, competitors gaining a foothold that threatens current contracts, and higher cost of growth through new-customer acquisition
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/sales/define-related-products-increase-chances-sales | https://learn.microsoft.com/en-us/dynamics365/sales/define-related-products-increase-chances-sales
-  - https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/ | https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/
+  - Define related products to increase sales | https://learn.microsoft.com/en-us/dynamics365/sales/define-related-products-increase-chances-sales
+  - Section 69 Direct marketing by means of unsolicited electronic communications - POPIA | https://popia.co.za/section-69-direct-marketing-by-means-of-unsolicited-electronic-communications/
+related:
+  - Growing Sales on Memory and Spreadsheets: The Revenue Cost of No Shared Customer System | /impact/growing-sales-team-without-shared-customer-system-scaling-revenue-cost/
+  - No Reliable View of Future Sales: The Cash-Flow Cost of Guessing | /impact/no-reliable-view-of-future-sales-poor-pipeline-visibility-cash-flow-planning-cost/
+  - Renewals That Rely on Memory: The Recurring-Revenue Cost of Missed Dates | /impact/customer-contract-renewals-dependent-on-memory-missed-recurring-revenue-cost/
 summary: When each division or system holds only its own slice of a customer, obvious second purchases go unoffered and competitors win them instead. A joined-up customer view turns existing relationships into extra revenue.
 layout: plain
 ---

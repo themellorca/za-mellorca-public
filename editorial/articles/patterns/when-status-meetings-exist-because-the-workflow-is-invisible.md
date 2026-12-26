@@ -14,8 +14,12 @@ observable_condition: The team holds several recurring meetings and circulates u
 primary_identification: Invisible workflow: work status lives in people's heads and private lists, so meetings become the only place status can be seen and blockers surface on the meeting's schedule.
 commercial_value_dimensions: Senior staff capacity, execution speed, time to unblock work and customer response
 sources:
-  - https://asana.com/resources/why-work-about-work-is-bad | https://asana.com/resources/why-work-about-work-is-bad
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
+  - How Work About Work Gets in the Way of Real Work [2026] • Asana | https://asana.com/resources/why-work-about-work-is-bad
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+related:
+  - Why Teams Keep Follow-Up Reminders in Their Personal Calendars | /patterns/why-teams-keep-follow-up-reminders-in-personal-calendars/
+  - Why Work Gets Lost at Team Boundaries | /patterns/why-work-gets-lost-at-team-boundaries/
+  - When “I Thought You Had It” Becomes an Operating Model | /patterns/when-i-thought-you-had-it-becomes-an-operating-model/
 summary: Recurring update meetings, status spreadsheets and check-in calls often exist only because nobody can see where work stands. The cost is senior time and late blockers.
 layout: plain
 ---

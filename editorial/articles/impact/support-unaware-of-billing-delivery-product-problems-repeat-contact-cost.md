@@ -13,9 +13,13 @@ commercial_domain: Customer Service
 primary_pain: Support staff learn about billing errors, delivery delays and product faults from customers because the departments that know about them do not share the information
 primary_cost_mechanism: Duplicate investigation time across many contacts about one issue, repeat contacts after inconsistent answers, collection and credit problems from conflicting advice, account loss and management time spent on escalations
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408835103898-Working-with-problem-and-incident-tickets | https://support.zendesk.com/hc/en-us/articles/4408835103898-Working-with-problem-and-incident-tickets
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/marketing-integrate-dynamicscrm | https://learn.microsoft.com/en-us/dynamics365/business-central/marketing-integrate-dynamicscrm
-  - https://support.atlassian.com/statuspage/docs/what-is-statuspage/ | https://support.atlassian.com/statuspage/docs/what-is-statuspage/
+  - Working with problem and incident tickets | https://support.zendesk.com/hc/en-us/articles/4408835103898-Working-with-problem-and-incident-tickets
+  - Manage Customers Using Dynamics 365 Sales - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/marketing-integrate-dynamicscrm
+  - What is Statuspage? - Statuspage - Atlassian Support | https://support.atlassian.com/statuspage/docs/what-is-statuspage/
+related:
+  - When Service Can't See the Customer's History: The Cost of Inconsistent Support | /impact/service-teams-cannot-see-customer-full-history-inconsistent-support-cost/
+  - Support Desks Acting as Switchboards: The Cost of Manual Ticket Triage | /impact/support-staff-manually-routing-tickets-other-departments-triage-labour-delay-cost/
+  - Service That Depends on Who Answers: The Financial Cost of Inconsistent Support | /impact/support-quality-depends-on-which-employee-answers-inconsistent-service-cost/
 summary: When finance, dispatch or product teams do not share known problems, the support desk learns about them from customers, handling each contact as a new investigation and giving inconsistent answers.
 layout: plain
 ---

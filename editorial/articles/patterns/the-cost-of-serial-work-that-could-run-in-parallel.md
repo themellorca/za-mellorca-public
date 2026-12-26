@@ -14,8 +14,12 @@ observable_condition: A process made of short tasks takes days or weeks because 
 primary_identification: False sequencing: independent steps are chained by convention or single-file handover, so every queue adds to elapsed time instead of running alongside the others.
 commercial_value_dimensions: Cycle time, time to revenue, customer response, win rate on urgent business and process resilience
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/parallel-modern-approvals | https://learn.microsoft.com/en-us/power-automate/parallel-modern-approvals
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
+  - Create parallel approval workflows - Power Automate | https://learn.microsoft.com/en-us/power-automate/parallel-modern-approvals
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+related:
+  - When work sits waiting more than it moves | /patterns/when-work-sits-waiting-more-than-it-moves/
+  - The Pattern Behind Work That Gets Stuck Between Departments | /patterns/the-pattern-behind-work-that-gets-stuck-between-departments/
+  - When waiting for approval costs more than the approval protects | /patterns/when-waiting-for-approval-costs-more-than-the-approval-protects/
 summary: Checks, documents and set-up tasks that do not depend on each other still run single file, so a few hours of work stretch into days of waiting and lost business.
 layout: plain
 ---

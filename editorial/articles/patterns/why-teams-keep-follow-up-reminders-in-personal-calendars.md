@@ -14,8 +14,12 @@ observable_condition: Staff keep calendar entries, flagged emails and notes to r
 primary_identification: Missing waiting states: the workflow records work but not dependencies, due replies or escalation rules, so follow-up depends on personal memory.
 commercial_value_dimensions: Cycle time, customer response, coordinator capacity and continuity when staff are away
 sources:
-  - https://pmc.ncbi.nlm.nih.gov/articles/PMC3809757 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3809757
-  - https://learn.microsoft.com/en-us/power-automate/approvals-known-issues | https://learn.microsoft.com/en-us/power-automate/approvals-known-issues
+  - Checking your browser - reCAPTCHA | https://pmc.ncbi.nlm.nih.gov/articles/PMC3809757
+  - Known issues - Power Automate | https://learn.microsoft.com/en-us/power-automate/approvals-known-issues
+related:
+  - When Status Meetings Exist Because the Workflow Is Invisible | /patterns/when-status-meetings-exist-because-the-workflow-is-invisible/
+  - When “I Thought You Had It” Becomes an Operating Model | /patterns/when-i-thought-you-had-it-becomes-an-operating-model/
+  - How to Recognise a Workflow That Needs Orchestration | /patterns/how-to-recognise-a-workflow-that-needs-orchestration/
 summary: Calendar entries saying 'chase supplier' or 'check client replied' show that the workflow cannot see when work is waiting on someone. Follow-up becomes a personal memory task.
 layout: plain
 ---

@@ -14,8 +14,12 @@ observable_condition: Releases are infrequent, manual and scheduled for nights o
 primary_identification: Deployment risk throttling change: a manual, unrepeatable, all-or-nothing release path leaves the business able to control risk only by deploying less, which makes each release larger and riskier.
 commercial_value_dimensions: Revenue protection, uptime, speed of change, technical staff retention and scalability
 sources:
-  - https://sre.google/sre-book/release-engineering/ | https://sre.google/sre-book/release-engineering/
-  - https://dora.dev/guides/dora-metrics-four-keys/ | https://dora.dev/guides/dora-metrics-four-keys/
+  - Google SRE: Role of Release Engineer and Best Practices | https://sre.google/sre-book/release-engineering/
+  - DORA - DORA’s software delivery performance metrics | https://dora.dev/guides/dora-metrics-four-keys/
+related:
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
+  - The Pattern Behind Recurring Outages Nobody Permanently Fixes | /patterns/the-pattern-behind-recurring-outages-nobody-permanently-fixes/
+  - Why Business Continuity Depends on Dependency Mapping | /patterns/why-business-continuity-depends-on-dependency-mapping/
 summary: Releases are batched, scheduled for weekends and dreaded. Each change waits for the next risky window, so the business improves slowly because shipping anything feels dangerous.
 layout: plain
 ---

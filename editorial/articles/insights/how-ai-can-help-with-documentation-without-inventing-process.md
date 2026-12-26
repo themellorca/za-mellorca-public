@@ -11,7 +11,11 @@ updated_date: 2026-12-25
 eyebrow: AI in Business Operations
 sources:
   - https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf | https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
-  - https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations | https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations
+  - Reduce hallucinations | https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations
+related:
+  - Why AI Pilots Do Not Automatically Become Business Operations | /insights/why-ai-pilots-do-not-automatically-become-business-operations/
+  - Why AI Projects Need Operational Owners | /insights/why-ai-projects-need-operational-owners/
+  - What AI Changes About the Digital Operating Model | /insights/what-ai-changes-about-the-digital-operating-model/
 summary: AI can draft procedures quickly, but it will also fill gaps with plausible steps nobody follows. Here is how to use it on real evidence, mark unknowns and keep a person accountable.
 layout: plain
 ---

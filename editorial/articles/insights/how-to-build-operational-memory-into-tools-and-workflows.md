@@ -10,8 +10,12 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Process Documentation
 sources:
-  - https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record | https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
+  - Maintain an architecture decision record (ADR) - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+related:
+  - Why Ownership Maps Matter | /insights/why-ownership-maps-matter/
+  - How to Document the Reason Behind a System Decision | /insights/how-to-document-the-reason-behind-a-system-decision/
+  - How to Document a Workflow People Will Actually Follow | /insights/writing-down-a-workflow-so-that-it-gets-used/
 summary: Businesses forget why a setting exists, why a customer gets special terms and what went wrong last time. How to record decisions, incidents and exceptions inside the tools where work happens.
 layout: plain
 ---

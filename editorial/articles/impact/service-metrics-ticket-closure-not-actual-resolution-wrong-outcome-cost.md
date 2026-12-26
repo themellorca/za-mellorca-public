@@ -13,8 +13,12 @@ commercial_domain: Sales and Customer Operations
 primary_pain: Customer service performance is measured and rewarded on tickets closed and time to close rather than on whether customer problems are actually resolved
 primary_cost_mechanism: Staff time spent on reopened tickets and repeat contacts, clients and contracts lost through unresolved problems, incentives paid for premature closure, and management decisions based on misleading service dashboards
 sources:
-  - https://support.zendesk.com/hc/en-us/articles/4408827693594-Metrics-and-attributes-for-Zendesk-Support | https://support.zendesk.com/hc/en-us/articles/4408827693594-Metrics-and-attributes-for-Zendesk-Support
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/summary-dashboard-cs | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/summary-dashboard-cs
+  - Metrics and attributes for Zendesk Support | https://support.zendesk.com/hc/en-us/articles/4408827693594-Metrics-and-attributes-for-Zendesk-Support
+  - Summary dashboard | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/summary-dashboard-cs
+related:
+  - When Service Can't See the Customer's History: The Cost of Inconsistent Support | /impact/service-teams-cannot-see-customer-full-history-inconsistent-support-cost/
+  - Support Desks Acting as Switchboards: The Cost of Manual Ticket Triage | /impact/support-staff-manually-routing-tickets-other-departments-triage-labour-delay-cost/
+  - Phone calls recorded on notepads: The cost of incomplete customer records | /impact/phone-call-notes-not-recorded-in-shared-system-cost/
 summary: Help desks rewarded for closing tickets quickly learn to close them, solved or not. The result is repeat contacts, lost clients and a dashboard that hides the failures it should reveal.
 layout: plain
 ---

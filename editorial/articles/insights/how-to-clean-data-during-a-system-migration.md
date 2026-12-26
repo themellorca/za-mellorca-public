@@ -10,9 +10,13 @@ published_date: 2026-12-25
 updated_date: 2026-12-25
 eyebrow: Data Management
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://learn.microsoft.com/en-us/power-platform/architecture/key-concepts/data-migration | https://learn.microsoft.com/en-us/power-platform/architecture/key-concepts/data-migration
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - CRM data migration to Dataverse: Key insights and best practices - Power Platform | https://learn.microsoft.com/en-us/power-platform/architecture/key-concepts/data-migration
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf
+related:
+  - How to Choose Where Business Data Should Live | /insights/how-to-choose-where-business-data-should-live/
+  - Why Data Migration Is More Than Moving Records | /insights/why-data-migration-is-more-than-moving-records/
+  - How to Design a Simple Business Database | /insights/how-to-design-a-simple-business-database/
 summary: A step-by-step method for cleansing data as part of a system migration: profile it, set rules, decide where each fix happens, merge duplicates and prove the result in trial loads.
 layout: plain
 ---
