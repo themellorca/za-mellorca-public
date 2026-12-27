@@ -14,7 +14,11 @@ problem_owner: Project sponsor or steering committee chair, with the PMO lead
 budget_owner: COO or CIO
 sources:
   - https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/638436/delivery_confidence_guide_for_review_teams.pdf | https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/638436/delivery_confidence_guide_for_review_teams.pdf
-  - https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts | https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
+  - The Orange Book Management of Risk – Principles and Concepts | https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
+related:
+  - Resource conflicts found only after project deadlines have slipped | /discovery/resource-conflicts-found-only-after-project-deadlines-slip/
+  - Benefits approved in the business case but never measured after launch | /discovery/benefits-approved-in-the-business-case-but-never-measured-after-launch/
+  - Decisions lost across email, chat and meeting notes | /discovery/decisions-lost-across-email-chat-and-meeting-notes/
 summary: Monthly steering packs report spend to date, milestones missed and percentage complete. By the time those numbers move, the decision the committee needed to make has passed.
 layout: plain
 ---

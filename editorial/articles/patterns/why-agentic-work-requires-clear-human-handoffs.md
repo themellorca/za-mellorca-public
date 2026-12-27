@@ -14,8 +14,12 @@ observable_condition: AI agents complete routine cases quickly, but the cases th
 primary_identification: Undesigned human handoffs: the workflow was built around what the agent does, so the points where work returns to people have no named owner, no context package and no measured waiting time.
 commercial_value_dimensions: Productivity, customer experience, operational risk and return on AI investment
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off | https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off
-  - https://www.nist.gov/itl/ai-risk-management-framework | https://www.nist.gov/itl/ai-risk-management-framework
+  - Hand off to a live agent - Microsoft Copilot Studio | https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off
+  - AI Risk Management Framework | https://www.nist.gov/itl/ai-risk-management-framework
+related:
+  - Why buying AI does not automatically create business value | /patterns/why-buying-ai-does-not-automatically-create-business-value/
+  - Why AI Cannot Fix Fragmented Systems by Itself | /patterns/why-ai-cannot-fix-fragmented-systems-by-itself/
+  - When Nobody Knows Who Is Accountable for AI-Executed Work | /patterns/when-nobody-knows-who-is-accountable-for-ai-executed-work/
 summary: AI agents move routine cases quickly, then exceptions sit in shared inboxes without context or an owner. Why the handoff back to people decides whether agentic work pays off.
 layout: plain
 ---

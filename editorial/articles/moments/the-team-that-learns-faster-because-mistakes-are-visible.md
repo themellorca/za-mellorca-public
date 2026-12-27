@@ -15,9 +15,13 @@ human_dividend: Optionality: a shared, blame-free record of slips gives the team
 trade_off: Misconduct still needs consequences; logs can become box-ticking; some people find sharing mistakes uncomfortable; reviews take time.
 epistemic_state: HYPOTHESISED: reasoned from published blameless-review practice and research on psychological safety and team learning, not from measured error rates in South African teams; the distributor example is illustrative.
 sources:
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
-  - https://en.wikipedia.org/wiki/Psychological_safety | https://en.wikipedia.org/wiki/Psychological_safety
-  - https://en.wikipedia.org/wiki/Learning_organization | https://en.wikipedia.org/wiki/Learning_organization
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+  - Psychological safety - Wikipedia | https://en.wikipedia.org/wiki/Psychological_safety
+  - Learning organization - Wikipedia | https://en.wikipedia.org/wiki/Learning_organization
+related:
+  - When Experiments Are Impossible Because Systems Are Fragile | /moments/when-experiments-are-impossible-because-systems-are-fragile/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
+  - When Curiosity Is Squeezed Out by Busywork | /moments/when-curiosity-is-squeezed-out-by-busywork/
 summary: Some teams hide errors and repeat them; others write them down and stop making them. What makes mistakes safe to show, how a simple shared log turns slips into lessons, and what it asks of managers.
 layout: plain
 ---

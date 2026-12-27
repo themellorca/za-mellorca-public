@@ -13,8 +13,12 @@ commercial_domain: Human Resources
 primary_pain: Mandatory employee tasks such as policy acknowledgements, safety inductions and declarations are issued by email and nobody can see who has completed them
 primary_cost_mechanism: HR and manager time spent chasing and compiling evidence, audit and due-diligence scrambles that delay contracts, and regulatory and insurance exposure from undetected gaps
 sources:
-  - https://www.acts.co.za/occupational-health-/8__general_duties_of_employers_to_their_employees | https://www.acts.co.za/occupational-health-/8__general_duties_of_employers_to_their_employees
-  - https://www.acts.co.za/protection-of-personal-information-/19__security_measures_on_integ | https://www.acts.co.za/protection-of-personal-information-/19__security_measures_on_integ
+  - Occupational Health and Safety Act, 1993 (Act No. 85 of 1993) - 8. General duties of employers to their employees - Acts Online | https://www.acts.co.za/occupational-health-/8__general_duties_of_employers_to_their_employees
+  - Protection of Personal Information Act, 2013 (Act No. 4 of 2013) - 19. Security measures on integrity and confidentiality of personal inform | https://www.acts.co.za/protection-of-personal-information-/19__security_measures_on_integ
+related:
+  - Employee Files Scattered Across Inboxes: The Compliance Cost of Fragmented Records | /impact/employee-documents-personal-folders-inboxes-fragmented-hr-records-compliance-admin-cost/
+  - Training Records Kept by Hand: The Compliance Cost of Not Knowing Who Is Trained | /impact/training-records-maintained-manually-incomplete-training-visibility-compliance-cost/
+  - Payroll Changes Sent by WhatsApp and Email: The Cost of Missed and Wrong Pay | /impact/payroll-changes-informal-messages-emails-missed-incorrect-pay-financial-risk/
 summary: Safety inductions, policy acknowledgements, data protection briefings and declarations of interest are all things every employee must complete. When completion lives in emails and memory, managers cannot see who is outstanding and HR spends weeks chasing.
 layout: plain
 ---

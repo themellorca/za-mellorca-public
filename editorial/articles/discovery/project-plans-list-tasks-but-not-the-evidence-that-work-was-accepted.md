@@ -13,8 +13,12 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: Project or delivery lead, with named business acceptors per deliverable
 budget_owner: Operations director or project sponsor
 sources:
-  - https://www.scrumguides.org/scrum-guide.html | https://www.scrumguides.org/scrum-guide.html
-  - https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/agile-process-workflow | https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/agile-process-workflow
+  - Scrum Guide - Scrum Guides | https://www.scrumguides.org/scrum-guide.html
+  - Agile Workflow in Azure Boards - Azure Boards | https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/agile-process-workflow
+related:
+  - Data migration readiness tracked apart from process readiness | /discovery/data-migration-readiness-tracked-apart-from-process-readiness/
+  - Projects that close while operational defects are still open | /discovery/projects-that-close-while-operational-defects-are-still-open/
+  - Resource conflicts found only after project deadlines have slipped | /discovery/resource-conflicts-found-only-after-project-deadlines-slip/
 summary: A plan can be 95 percent ticked while nothing has been signed off. Why task lists hide acceptance risk until go-live, and how to add criteria, an acceptor and evidence to each deliverable.
 layout: plain
 ---

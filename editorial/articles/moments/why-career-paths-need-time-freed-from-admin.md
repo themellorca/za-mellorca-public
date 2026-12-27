@@ -15,9 +15,13 @@ human_dividend: Optionality and time: when routine admin is measured, capped and
 trade_off: Automation has set-up costs; some routine work remains; protected time is hard in busy periods; not everyone wants promotion; developed staff may leave.
 epistemic_state: HYPOTHESISED: reasoned from published engineering practice on routine work, South African skills legislation and workplace control guidance, not from measured career outcomes in South African businesses; the accounting practice example is illustrative.
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://www.gov.za/documents/skills-development-act | https://www.gov.za/documents/skills-development-act
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Skills Development Act 97 of 1998 - South African Government | https://www.gov.za/documents/skills-development-act
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - When Curiosity Is Squeezed Out by Busywork | /moments/when-curiosity-is-squeezed-out-by-busywork/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
+  - The apprentice who learns workarounds instead of craft | /moments/the-apprentice-who-learns-workarounds-instead-of-craft/
 summary: A training plan, a course budget and a promotion path mean little if every working hour is spent on capture, filing and chasing. Why growth needs protected time, and how trimming routine admin creates it.
 layout: plain
 ---

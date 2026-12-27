@@ -13,9 +13,13 @@ commercial_domain: Information Security
 primary_pain: Role changes are handled as HR and payroll decisions with no access step, so movers wait for new access while access from their old role stays in place
 primary_cost_mechanism: Lost productivity while movers wait for access, shared-login workarounds that break accountability, residual access risk and repeated one-off clean-up projects
 sources:
-  - https://learn.microsoft.com/en-us/entra/id-governance/understanding-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/understanding-lifecycle-workflows
-  - https://learn.microsoft.com/en-us/entra/id-governance/tutorial-mover-custom-workflow-portal | https://learn.microsoft.com/en-us/entra/id-governance/tutorial-mover-custom-workflow-portal
-  - https://www.cisecurity.org/controls/access-control-management | https://www.cisecurity.org/controls/access-control-management
+  - Understanding lifecycle workflows - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/understanding-lifecycle-workflows
+  - Automate employee mover tasks when they change jobs using the Microsoft Entra admin center - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/tutorial-mover-custom-workflow-portal
+  - CIS Control 6: Access Control Management | https://www.cisecurity.org/controls/access-control-management
+related:
+  - The Wi-Fi password everyone knows: The cost of never changing shared access | /impact/shared-wifi-password-never-changed-weak-access-control-security-support-cost/
+  - One Open Network: Why Critical Systems Need Their Own Space | /impact/critical-systems-not-separated-from-employee-traffic-flat-network-financial-security-cost/
+  - Guests on the Business Network: The Hidden Cost of Poor Separation | /impact/guest-devices-sharing-network-with-business-systems-poor-network-separation-financial-security-risk/
 summary: Businesses usually have a routine for new starters and another for leavers, but nothing for the person who moves from the warehouse to the sales desk or from one branch to another. Without a defined mover step, the new role waits for access while the old role's access lingers.
 layout: plain
 ---

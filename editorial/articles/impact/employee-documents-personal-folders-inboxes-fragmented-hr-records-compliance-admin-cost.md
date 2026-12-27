@@ -13,9 +13,13 @@ commercial_domain: Human Resources
 primary_pain: Employee documents such as contracts, ID copies, warnings, leave forms and payroll records are stored in managers' inboxes, desktops and personal folders instead of one controlled personnel record
 primary_cost_mechanism: Administrative hours spent searching and reconstructing files, weaker positions in labour disputes when evidence cannot be produced, exposure of sensitive personal information under POPIA, records kept too long or lost too soon, and continuity loss when a manager leaves
 sources:
-  - https://source.acts.co.za/basic-conditions-of-employment-act-1997/bcoe97_31__keeping_of_records.php | https://source.acts.co.za/basic-conditions-of-employment-act-1997/bcoe97_31__keeping_of_records.php
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://popia.co.za/section-14-retention-and-restriction-of-records/ | https://popia.co.za/section-14-retention-and-restriction-of-records/
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) > Chapter Four : Particulars of employment and remuneration > 31. Keeping of r | https://source.acts.co.za/basic-conditions-of-employment-act-1997/bcoe97_31__keeping_of_records.php
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Section 14 Retention and restriction of records - POPIA | https://popia.co.za/section-14-retention-and-restriction-of-records/
+related:
+  - Training Records Kept by Hand: The Compliance Cost of Not Knowing Who Is Trained | /impact/training-records-maintained-manually-incomplete-training-visibility-compliance-cost/
+  - Did Everyone Sign the Policy? The Cost of Chasing Mandatory Employee Tasks by Hand | /impact/managers-not-knowing-mandatory-employee-tasks-completed-manual-compliance-chasing-cost/
+  - Equipment Not Returned When Staff Leave: The Cost of Lost Company Assets | /impact/company-equipment-not-recovered-when-employees-leave-asset-loss-cost/
 summary: Contracts, ID copies, warnings and leave forms end up in managers' inboxes, desktops and personal drives. When a dispute, audit or access request arrives, the business cannot quickly prove what it holds or who can see it.
 layout: plain
 ---

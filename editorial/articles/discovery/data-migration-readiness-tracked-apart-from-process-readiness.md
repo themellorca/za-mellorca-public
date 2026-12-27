@@ -13,8 +13,12 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: Project sponsor, with business process owners and the data migration lead
 budget_owner: CFO or COO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist
+  - Manage configuration and migration data for Dynamics 365 projects - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-configuration-data-migration
+  - Use the go-live checklist to make sure your solution is ready - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist
+related:
+  - Projects that close while operational defects are still open | /discovery/projects-that-close-while-operational-defects-are-still-open/
+  - Project plans list tasks but not the evidence that work was accepted | /discovery/project-plans-list-tasks-but-not-the-evidence-that-work-was-accepted/
+  - Project status stays green because teams report activity, not outcomes | /discovery/project-status-stays-green-because-teams-report-activity-not-outcomes/
 summary: The data team reports that migration is on track while the business reports that its new processes are ready. Then go-live arrives and the processes fail on the migrated data.
 layout: plain
 ---

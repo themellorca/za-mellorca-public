@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: Project sponsor for closure, with the head of operations or IT service as receiving owner
 budget_owner: COO or CIO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-cutover-strategy | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-cutover-strategy
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support
+  - Use the go-live checklist to make sure your solution is ready - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist
+  - Transition to new solutions successfully with the cutover process - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-cutover-strategy
+  - Create a support strategy for your Dynamics 365 solution - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support
+related:
+  - Data migration readiness tracked apart from process readiness | /discovery/data-migration-readiness-tracked-apart-from-process-readiness/
+  - Resource conflicts found only after project deadlines have slipped | /discovery/resource-conflicts-found-only-after-project-deadlines-slip/
+  - Project plans list tasks but not the evidence that work was accepted | /discovery/project-plans-list-tasks-but-not-the-evidence-that-work-was-accepted/
 summary: The project team disbands, the supplier rolls off and the budget is closed, but the issues users raised in the first weeks are still unresolved. Who fixes them now?
 layout: plain
 ---

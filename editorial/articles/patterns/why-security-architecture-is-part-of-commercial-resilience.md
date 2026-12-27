@@ -14,8 +14,12 @@ observable_condition: A single compromised office device spreads to production, 
 primary_identification: Security architecture treated as technical detail: systems were connected by convenience and never designed around which business functions must keep running, so the blast radius of any incident is the whole business.
 commercial_value_dimensions: Resilience, revenue continuity, customer retention and recovery cost
 sources:
-  - https://www.ncsc.gov.uk/collection/cyber-security-design-principles | https://www.ncsc.gov.uk/collection/cyber-security-design-principles
-  - https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final | https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final
+  - Secure design principles | https://www.ncsc.gov.uk/collection/cyber-security-design-principles
+  - SP 800-160 Vol. 2 Rev. 1, Developing Cyber-Resilient Systems: A Systems Security Engineering Approach - CSRC | https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final
+related:
+  - Why Security Controls Get Bypassed by Bad Processes | /patterns/why-security-controls-get-bypassed-by-bad-processes/
+  - When AI agents can act but governance cannot see them | /patterns/when-ai-agents-can-act-but-governance-cannot-see-them/
+  - The Risk of Automating a Process With Excessive Permissions | /patterns/the-risk-of-automating-a-process-with-excessive-permissions/
 summary: How systems are separated, how administrator rights are arranged and where backups live decide whether one bad click stops a factory. Why leadership should treat security design as a continuity decision.
 layout: plain
 ---

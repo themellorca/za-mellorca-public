@@ -15,9 +15,13 @@ human_dividend: Predictability: know-how shared through pairing and short living
 trade_off: Pairing and notes take time with no visible payoff until someone leaves; some judgement stays personal; staff may fear becoming replaceable; documentation can go stale.
 epistemic_state: HYPOTHESISED: reasoned from established concepts of tacit knowledge and key-person risk and from workplace role guidance, not from measured turnover effects in South African businesses; the wholesaler example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Tacit_knowledge | https://en.wikipedia.org/wiki/Tacit_knowledge
-  - https://en.wikipedia.org/wiki/Bus_factor | https://en.wikipedia.org/wiki/Bus_factor
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
+  - Tacit knowledge - Wikipedia | https://en.wikipedia.org/wiki/Tacit_knowledge
+  - Bus factor - Wikipedia | https://en.wikipedia.org/wiki/Bus_factor
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+related:
+  - When Curiosity Is Squeezed Out by Busywork | /moments/when-curiosity-is-squeezed-out-by-busywork/
+  - When Upskilling Means Doing Two Jobs at Once | /moments/when-upskilling-means-doing-two-jobs-at-once/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
 summary: A resignation letter gives a business a month's notice, but the know-how built up over years walks out on the last day. Why that happens, what it costs the people left behind, and how to keep learning in the business.
 layout: plain
 ---

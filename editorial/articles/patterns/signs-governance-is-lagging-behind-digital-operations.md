@@ -14,8 +14,12 @@ observable_condition: Policies and approval rules describe an older, paper-based
 primary_identification: Governance lag: digital change arrives in increments below any approval threshold, and decision rights, reporting and policy review were designed for money and paper rather than systems.
 commercial_value_dimensions: Governance, resilience, financial risk and stakeholder confidence
 sources:
-  - https://www.gov.uk/government/publications/cyber-governance-code-of-practice | https://www.gov.uk/government/publications/cyber-governance-code-of-practice
-  - https://www.ncsc.gov.uk/collection/board-toolkit | https://www.ncsc.gov.uk/collection/board-toolkit
+  - Cyber Governance Code of Practice | https://www.gov.uk/government/publications/cyber-governance-code-of-practice
+  - Cyber Security Toolkit for Boards | https://www.ncsc.gov.uk/collection/board-toolkit
+related:
+  - Why AI adoption creates a new access-control problem | /patterns/why-ai-adoption-creates-a-new-access-control-problem/
+  - The Operational Pattern Behind Shadow IT | /patterns/what-shadow-it-reveals-about-unmet-operational-demand/
+  - Why Security Architecture Is Part of Commercial Resilience | /patterns/why-security-architecture-is-part-of-commercial-resilience/
 summary: Policies that mention a server room nobody uses, portals nobody authorised and AI tools nobody approved. How to spot governance lag and extend decision rights to the digital steps where money and data move.
 layout: plain
 ---

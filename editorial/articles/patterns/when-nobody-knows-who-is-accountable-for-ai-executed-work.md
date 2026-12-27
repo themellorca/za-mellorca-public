@@ -14,8 +14,12 @@ observable_condition: An AI agent makes a mistake such as wrong refunds or unsup
 primary_identification: Unassigned outcome accountability: work was delegated to an agent without mapping each type of action to the business role that owns it, so limits, authority records and remedy routes are missing.
 commercial_value_dimensions: Customer experience, financial loss, operational risk and return on AI investment
 sources:
-  - https://airc.nist.gov/airmf-resources/airmf/5-sec-core/ | https://airc.nist.gov/airmf-resources/airmf/5-sec-core/
-  - https://oecd.ai/en/dashboards/ai-principles/P9 | https://oecd.ai/en/dashboards/ai-principles/P9
+  - AI RMF Core - AIRC | https://airc.nist.gov/airmf-resources/airmf/5-sec-core/
+  - Accountability (OECD AI Principle) - OECD.AI | https://oecd.ai/en/dashboards/ai-principles/P9
+related:
+  - Why buying AI does not automatically create business value | /patterns/why-buying-ai-does-not-automatically-create-business-value/
+  - When your business wants agents but has no defined workflow | /patterns/when-your-business-wants-agents-but-has-no-defined-workflow/
+  - When an AI Assistant Saves Time but the Process Still Bottlenecks | /patterns/when-an-ai-assistant-saves-time-but-the-process-still-bottlenecks/
 summary: An agent refunds the wrong orders and every team can explain its own part, but nobody owns the result. Why delegating work to AI needs a delegation record that names who answers for each outcome.
 layout: plain
 ---

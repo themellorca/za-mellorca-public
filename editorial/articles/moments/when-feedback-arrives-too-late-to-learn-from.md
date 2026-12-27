@@ -15,8 +15,12 @@ human_dividend: Optionality: results seen within days of a decision let people a
 trade_off: Capturing data on the day adds field effort; job-level visibility can feel like surveillance; early figures are provisional; weekly reviews take time.
 epistemic_state: HYPOTHESISED: reasoned from established improvement-cycle methods and workplace feedback guidance, not from measured reporting delays or learning outcomes in South African businesses; the signage example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/PDCA | https://en.wikipedia.org/wiki/PDCA
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
+  - PDCA - Wikipedia | https://en.wikipedia.org/wiki/PDCA
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+related:
+  - The Owner Learning to Read Their Own Numbers | /moments/the-owner-learning-to-read-their-own-numbers/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
 summary: A quarterly report says the margin slipped in August, but by October nobody remembers what changed. How slow, assembled-by-hand reporting stops people learning from their own decisions, and what shorter loops look like.
 layout: plain
 ---

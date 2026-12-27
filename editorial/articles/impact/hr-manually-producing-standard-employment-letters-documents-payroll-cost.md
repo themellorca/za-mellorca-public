@@ -13,9 +13,13 @@ commercial_domain: Human Resources
 primary_pain: HR builds proof-of-employment letters, contract amendments, certificates of service and warning letters by hand from old files
 primary_cost_mechanism: HR labour spent retyping known employee data, rework from copied errors, compliance exposure from unrevised written particulars and HR capacity lost to recruitment and employee relations
 sources:
-  - https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment | https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment
-  - https://www.acts.co.za/basic/bcoe97_42__certificate_of_service | https://www.acts.co.za/basic/bcoe97_42__certificate_of_service
-  - https://support.microsoft.com/en-us/office/use-mail-merge-for-bulk-email-letters-labels-and-envelopes-f488ed5b-b849-4c11-9cff-932c49474705 | https://support.microsoft.com/en-us/office/use-mail-merge-for-bulk-email-letters-labels-and-envelopes-f488ed5b-b849-4c11-9cff-932c49474705
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 29. Written particulars of employment - Acts Online | https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 42. Certificate of service - Acts Online | https://www.acts.co.za/basic/bcoe97_42__certificate_of_service
+  - Use mail merge for bulk email, letters, labels, and envelopes - Microsoft Support | https://support.microsoft.com/en-us/office/use-mail-merge-for-bulk-email-letters-labels-and-envelopes-f488ed5b-b849-4c11-9cff-932c49474705
+related:
+  - Three Systems, One Employee: The Cost of Records That Disagree | /impact/employee-records-held-separately-payroll-hr-access-inconsistent-record-cost/
+  - Leave by WhatsApp and Spreadsheet: The Cost of Manual Leave Management | /impact/leave-requests-messages-spreadsheets-manual-leave-management-admin-staffing-risk-cost/
+  - Training Records Kept by Hand: The Compliance Cost of Not Knowing Who Is Trained | /impact/training-records-maintained-manually-incomplete-training-visibility-compliance-cost/
 summary: Proof-of-employment letters, contract amendments, certificates of service and warning letters follow the same structure every time, yet many HR teams still build each one by hand from an old file. The hours, errors and delays add up to a real payroll cost.
 layout: plain
 ---

@@ -15,9 +15,13 @@ human_dividend: Autonomy and optionality: an owner who can read a handful of key
 trade_off: Learning takes time owners lack; numbers can cause anxiety; weekly routines slip in busy seasons; partial understanding can lead owners to skip advice they still need.
 epistemic_state: HYPOTHESISED: reasoned from basic financial reporting concepts, SARS record-keeping rules and workplace skills guidance, not from measured outcomes of owner financial learning in South Africa; the Soweto example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Cash_flow_statement | https://en.wikipedia.org/wiki/Cash_flow_statement
-  - https://www.sars.gov.za/client-segments/record-keeping/ | https://www.sars.gov.za/client-segments/record-keeping/
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Cash flow statement - Wikipedia | https://en.wikipedia.org/wiki/Cash_flow_statement
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/client-segments/record-keeping/
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - When Feedback Arrives Too Late to Learn From | /moments/when-feedback-arrives-too-late-to-learn-from/
+  - Why Good Data Lets People Learn From Their Own Work | /moments/why-good-data-lets-people-learn-from-their-own-work/
+  - Why Small Businesses Struggle to Grow Their People | /moments/why-small-businesses-struggle-to-grow-their-people/
 summary: Many owners hand the figures to a bookkeeper and wait for good or bad news. Learning to read a few key numbers themselves can turn anxiety into choice. What that learning looks like and what makes it possible.
 layout: plain
 ---

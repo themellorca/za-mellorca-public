@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: PMO lead or operations director, with line managers of shared staff
 budget_owner: COO or managing director
 sources:
-  - https://support.microsoft.com/en-us/project/view-resource-workloads-and-availability-in-project-desktop | https://support.microsoft.com/en-us/project/view-resource-workloads-and-availability-in-project-desktop
-  - https://support.microsoft.com/en-us/project/distribute-project-work-evenly-level-resource-assignments | https://support.microsoft.com/en-us/project/distribute-project-work-evenly-level-resource-assignments
-  - https://www.nao.org.uk/insights/lessons-learned-from-major-programmes/ | https://www.nao.org.uk/insights/lessons-learned-from-major-programmes/
+  - View resource workloads and availability in Project desktop - Microsoft Support | https://support.microsoft.com/en-us/project/view-resource-workloads-and-availability-in-project-desktop
+  - Distribute project work evenly (level resource assignments) - Microsoft Support | https://support.microsoft.com/en-us/project/distribute-project-work-evenly-level-resource-assignments
+  - Lessons learned from Major Programmes - NAO insight | https://www.nao.org.uk/insights/lessons-learned-from-major-programmes/
+related:
+  - Steering committees that only see what has already gone wrong | /discovery/steering-committees-that-only-see-what-has-already-gone-wrong/
+  - Projects that close while operational defects are still open | /discovery/projects-that-close-while-operational-defects-are-still-open/
+  - Benefits approved in the business case but never measured after launch | /discovery/benefits-approved-in-the-business-case-but-never-measured-after-launch/
 summary: When the same people are booked on several projects at once, the clash usually shows up as a missed date. How to see overbooking weeks earlier and decide who works on what.
 layout: plain
 ---

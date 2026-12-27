@@ -14,8 +14,12 @@ observable_condition: Quarterly access reviews produce exported user lists that 
 primary_identification: Ownerless access reviews: systems have technical administrators but no accountable business owner and no description of which roles need which access, so there is nobody able to make review decisions.
 commercial_value_dimensions: Governance accuracy, client and partner assurance, fraud and data risk, and administrative time
 sources:
-  - https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews | https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews
-  - https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
+  - Plan a Microsoft Entra access reviews deployment - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews
+  - What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
+related:
+  - When Operational Workarounds Create Security Exposure | /patterns/when-operational-workarounds-create-security-exposure/
+  - The Risk of Automating a Process With Excessive Permissions | /patterns/the-risk-of-automating-a-process-with-excessive-permissions/
+  - Why Sensitive Data Travels Through Unnecessary Channels | /patterns/why-sensitive-data-travels-through-unnecessary-channels/
 summary: When every system has an administrator but nobody owns it, quarterly access checks get rubber-stamped or abandoned. Why ownership has to come before the review, and how to set it up.
 layout: plain
 ---

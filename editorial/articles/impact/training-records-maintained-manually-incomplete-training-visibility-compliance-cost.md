@@ -13,9 +13,13 @@ commercial_domain: Human Resources
 primary_pain: Training records are kept on paper registers, emailed certificates and occasionally updated spreadsheets, so nobody can quickly show who is trained or when training expires
 primary_cost_mechanism: HR labour reconstructing records, forfeited Skills Development Levy mandatory grants, duplicate training spend and weaker liability position after safety incidents
 sources:
-  - https://www.acts.co.za/occupational-health-/8__general_duties_of_employers_to_their_employees | https://www.acts.co.za/occupational-health-/8__general_duties_of_employers_to_their_employees
-  - https://www.sars.gov.za/types-of-tax/skills-development-levy/ | https://www.sars.gov.za/types-of-tax/skills-development-levy/
-  - https://www.fanews.co.za/article/compliance-regulatory/2/general/1082/workplace-skills-plan-and-annual-training-report-submissions-strategic-skills-development-or-last-minute-compliance-panic/43306 | https://www.fanews.co.za/article/compliance-regulatory/2/general/1082/workplace-skills-plan-and-annual-training-report-submissions-strategic-skills-development-or-last-minute-compliance-panic/43306
+  - Occupational Health and Safety Act, 1993 (Act No. 85 of 1993) - 8. General duties of employers to their employees - Acts Online | https://www.acts.co.za/occupational-health-/8__general_duties_of_employers_to_their_employees
+  - Skills Development Levy - South African Revenue Service | https://www.sars.gov.za/types-of-tax/skills-development-levy/
+  - Workplace Skills Plan and Annual Training Report submissions: Strategic Skills Development or Last-minute Compliance Panic? | https://www.fanews.co.za/article/compliance-regulatory/2/general/1082/workplace-skills-plan-and-annual-training-report-submissions-strategic-skills-development-or-last-minute-compliance-panic/43306
+related:
+  - Employee Files Scattered Across Inboxes: The Compliance Cost of Fragmented Records | /impact/employee-documents-personal-folders-inboxes-fragmented-hr-records-compliance-admin-cost/
+  - Typing the Same Employment Letter Again: The Payroll Cost of Manual HR Documents | /impact/hr-manually-producing-standard-employment-letters-documents-payroll-cost/
+  - Did Everyone Sign the Policy? The Cost of Chasing Mandatory Employee Tasks by Hand | /impact/managers-not-knowing-mandatory-employee-tasks-completed-manual-compliance-chasing-cost/
 summary: Attendance registers in a lever-arch file, certificates in email attachments and a spreadsheet updated when someone remembers. When training records are kept manually, the business cannot prove who is trained, repeats courses it already paid for and scrambles every April.
 layout: plain
 ---
