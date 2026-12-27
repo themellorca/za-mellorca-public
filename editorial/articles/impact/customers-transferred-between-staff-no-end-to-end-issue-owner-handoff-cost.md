@@ -13,8 +13,12 @@ commercial_domain: Customer Service
 primary_pain: Customers with cross-department problems are transferred from person to person because no one takes ownership of resolving the whole issue
 primary_cost_mechanism: Staff time lost to re-reading, re-asking and re-checking at each handoff, repeat contacts and escalations, credits offered to close drawn-out disputes and accounts lost after poor experiences
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/voice-channel-transfer-consult | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/voice-channel-transfer-consult
-  - https://support.zendesk.com/hc/en-us/articles/4408835846810-Analyzing-your-Support-ticket-activity-and-agent-performance | https://support.zendesk.com/hc/en-us/articles/4408835846810-Analyzing-your-Support-ticket-activity-and-agent-performance
+  - Transfer calls and consult with users | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/voice-channel-transfer-consult
+  - Analyzing your Support ticket activity and agent performance | https://support.zendesk.com/hc/en-us/articles/4408835846810-Analyzing-your-Support-ticket-activity-and-agent-performance
+related:
+  - Support Finds Out Last: The Cost of Hidden Billing, Delivery and Product Problems | /impact/support-unaware-of-billing-delivery-product-problems-repeat-contact-cost/
+  - Trapped in the Menu: The Revenue Cost of Service Automation With No Way Out | /impact/customer-service-automation-no-clear-escalation-to-people-trapped-customer-revenue-cost/
+  - "Just checking on my order": The labour cost of manual progress updates | /impact/manual-customer-progress-updates-status-message-labour-cost/
 summary: When customer problems cross departments, many businesses transfer the customer instead of owning the issue, so each handoff adds staff time, repetition and delay until the customer escalates or leaves.
 layout: plain
 ---

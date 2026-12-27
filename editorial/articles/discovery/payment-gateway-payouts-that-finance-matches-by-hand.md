@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial manager or bookkeeper
 budget_owner: CFO or owner-manager
 sources:
-  - https://docs.stripe.com/payouts/reconciliation | https://docs.stripe.com/payouts/reconciliation
-  - https://docs.stripe.com/reports/payout-reconciliation | https://docs.stripe.com/reports/payout-reconciliation
+  - Payout reconciliation | https://docs.stripe.com/payouts/reconciliation
+  - Payout reconciliation report | https://docs.stripe.com/reports/payout-reconciliation
+related:
+  - Bank reconciliations buried under hundreds of unmatched transactions | /discovery/bank-reconciliations-buried-under-unmatched-transactions/
+  - When each system maps the chart of accounts differently | /discovery/chart-of-account-mappings-differ-across-source-systems/
+  - Month-end close depends on dozens of manual spreadsheet reconciliations | /discovery/month-end-close-depends-on-manual-spreadsheet-reconciliations/
 summary: Each gateway deposit bundles hundreds of orders, net of fees, refunds and chargebacks. How a clearing account per gateway and imported settlement detail make payouts reconcile themselves.
 layout: plain
 ---

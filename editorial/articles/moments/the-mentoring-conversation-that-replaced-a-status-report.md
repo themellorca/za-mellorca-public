@@ -15,9 +15,13 @@ human_dividend: Presence and time: with status in a shared record, the same half
 trade_off: Trackers need discipline or status creeps back; some partners need help to mentor; some juniors prefer informal or private development talk; rigid agendas feel stiff.
 epistemic_state: HYPOTHESISED: reasoned from mentoring research summaries and workplace guidance on support and control, not from measured outcomes in South African practices; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Mentorship | https://en.wikipedia.org/wiki/Mentorship
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Mentorship - Wikipedia | https://en.wikipedia.org/wiki/Mentorship
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - Why Meetings Without Preparation Crowd Out Real Discussion | /moments/why-meetings-without-preparation-crowd-out-real-discussion/
+  - Why Shared Truth Reduces Workplace Conflict | /moments/why-shared-truth-reduces-workplace-conflict/
+  - The Mentor Without Time to Mentor | /moments/the-mentor-without-time-to-mentor/
 summary: A weekly one-to-one that is all task updates leaves no room to talk about growth. When the status can be read from a shared record, the meeting can become a real mentoring conversation.
 layout: plain
 ---

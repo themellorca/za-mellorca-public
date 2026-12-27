@@ -10,9 +10,13 @@ published_date: 2026-12-27
 updated_date: 2026-12-27
 eyebrow: Systems Integration
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center | https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center
-  - https://learn.microsoft.com/en-us/graph/versioning-and-support | https://learn.microsoft.com/en-us/graph/versioning-and-support
-  - https://docs.github.com/en/rest/about-the-rest-api/api-versions | https://docs.github.com/en/rest/about-the-rest-api/api-versions
+  - Prepare for Microsoft 365 updates with Message center | https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center
+  - Versioning, support, and breaking change policies for Microsoft Graph - Microsoft Graph | https://learn.microsoft.com/en-us/graph/versioning-and-support
+  - API Versions - GitHub Docs | https://docs.github.com/en/rest/about-the-rest-api/api-versions
+related:
+  - How Often Should You Review Your Integrations? | /insights/how-often-should-you-review-your-integrations/
+  - What to Do When a Vendor Changes Its API | /insights/what-to-do-when-a-vendor-changes-its-api/
+  - How to integrate a new platform into an existing business | /insights/how-to-integrate-a-new-platform-into-an-existing-business/
 summary: Cloud vendors announce most changes before they land. A simple weekly routine for reading those notices, judging which ones touch your workflows and acting before the deadline.
 layout: plain
 ---

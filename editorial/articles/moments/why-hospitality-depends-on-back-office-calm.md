@@ -15,9 +15,13 @@ human_dividend: Presence: when the back office holds one reliable record of each
 trade_off: Booking and channel software has a monthly cost; connectivity and load shedding need a paper fallback; some owners value handwritten knowledge; the emotional demands of hospitality remain.
 epistemic_state: HYPOTHESISED: reasoned from emotional labour research and workplace health guidance, not from measured outcomes in South African guesthouses; the Knysna example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Emotional_labor | https://en.wikipedia.org/wiki/Emotional_labor
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Emotional labor - Wikipedia | https://en.wikipedia.org/wiki/Emotional_labor
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - Why Connection Needs Unhurried Time | /moments/why-connection-needs-unhurried-time/
+  - Why Clients Remember How Easy You Made It | /moments/why-clients-remember-how-easy-you-made-it/
+  - The Front Desk That Has Time to Look Up | /moments/the-front-desk-that-has-time-to-look-up/
 summary: Warm service at the front desk is hard to sustain when the booking sheet, the deposit list and the kitchen notes are in chaos behind it. How a calmer back office protects the welcome guests remember.
 layout: plain
 ---

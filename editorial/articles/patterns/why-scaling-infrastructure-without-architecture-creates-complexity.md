@@ -14,8 +14,12 @@ observable_condition: Servers, databases and cloud services are added each time 
 primary_identification: Unarchitected infrastructure growth: symptom-driven additions with no target design, standards or decision records, so the estate grows in complexity rather than useful capacity.
 commercial_value_dimensions: Scalability, infrastructure cost, uptime and speed of change
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html | https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
-  - https://learn.microsoft.com/en-us/azure/well-architected/pillars | https://learn.microsoft.com/en-us/azure/well-architected/pillars
+  - AWS Well-Architected Framework - AWS Well-Architected Framework | https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+  - Microsoft Azure Well-Architected Framework - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/pillars
+related:
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
+  - Why Business Continuity Depends on Dependency Mapping | /patterns/why-business-continuity-depends-on-dependency-mapping/
+  - When Infrastructure Knowledge Lives With One Technical Person | /patterns/when-infrastructure-knowledge-lives-with-one-technical-person/
 summary: Each new server or database fixed a real problem. Without a target design, the estate now costs more, changes slowly and depends on the one person who knows how it connects.
 layout: plain
 ---

@@ -15,9 +15,13 @@ human_dividend: Presence and time: when status moves into shared records and som
 trade_off: Unhurried time costs billable hours; some people dislike unstructured time; open slots can drift; introverted staff may not want more social contact.
 epistemic_state: HYPOTHESISED: reasoned from social network research and workplace health guidance, not from measured relationship outcomes in South African firms; the Bloemfontein example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Interpersonal_ties | https://en.wikipedia.org/wiki/Interpersonal_ties
-  - https://www.hse.gov.uk/stress/standards/relationships.htm | https://www.hse.gov.uk/stress/standards/relationships.htm
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Interpersonal ties - Wikipedia | https://en.wikipedia.org/wiki/Interpersonal_ties
+  - Management Standards - Relationships - HSE | https://www.hse.gov.uk/stress/standards/relationships.htm
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - Why Meetings Without Preparation Crowd Out Real Discussion | /moments/why-meetings-without-preparation-crowd-out-real-discussion/
+  - The Manager Too Busy With Reports to Talk to People | /moments/the-manager-too-busy-with-reports-to-talk-to-the-people-they-manage/
+  - The team that only talks when something breaks | /moments/the-team-that-only-talks-when-something-breaks/
 summary: Back-to-back meetings leave room for agendas but not for the slower conversations where trust is built. Why connection at work depends on time nobody has booked, and how to make some.
 layout: plain
 ---

@@ -15,8 +15,12 @@ human_dividend: Presence: when document requests and milestone updates run relia
 trade_off: Automated updates can feel impersonal; portals are harder for some clients than email; digital documents need secure handling; designing endings takes unbilled effort.
 epistemic_state: HYPOTHESISED: reasoned from research on how experiences are remembered and from South African consumer law, not from measured client satisfaction in South African firms; the Pretoria example is illustrative.
 sources:
-  - https://www.nngroup.com/articles/peak-end-rule/ | https://www.nngroup.com/articles/peak-end-rule/
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
+  - The Peak–End Rule: How Impressions Become Memories | https://www.nngroup.com/articles/peak-end-rule/
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+related:
+  - Why Client Relationships Erode When Follow-Ups Slip | /moments/why-client-relationships-erode-when-follow-ups-slip/
+  - Why Hospitality Depends on Back-Office Calm | /moments/why-hospitality-depends-on-back-office-calm/
+  - The Colleague Who Is Always the Bearer of Bad Data | /moments/the-colleague-who-is-always-the-bearer-of-bad-data/
 summary: Clients rarely recall every step of a service. They remember the worst moment and how it ended. Why the effort a business asks of its clients shapes the relationship long after the job is done.
 layout: plain
 ---

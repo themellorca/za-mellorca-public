@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial controller or finance manager
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals | https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals
-  - https://www.sars.gov.za/businesses-and-employers/record-keeping/ | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+  - Working with general journals to post directly to G/L - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/record-keeping/
+related:
+  - Accrual inputs arrive in a different format from every department | /discovery/accrual-inputs-arrive-in-a-different-format-from-every-department/
+  - Month-end close tasks that live in personal checklists | /discovery/close-tasks-tracked-in-personal-checklists/
+  - Reconciliation exceptions that sit unresolved because nobody owns them | /discovery/reconciliation-exceptions-sit-unresolved-because-nobody-owns-them/
 summary: The journal was approved in the ledger, but the calculation and the email behind it sit in a shared drive. Keep evidence with the approval so audits stop turning into searches.
 layout: plain
 ---

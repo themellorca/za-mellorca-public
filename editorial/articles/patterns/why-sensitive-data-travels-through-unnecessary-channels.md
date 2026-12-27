@@ -14,9 +14,13 @@ observable_condition: Identity documents, bank letters and similar personal info
 primary_identification: Undesigned data routes: no defined intake, storage or sharing path exists for each type of sensitive information, so every handoff improvises and leaves an unmanaged copy.
 commercial_value_dimensions: Privacy and regulatory risk, reputational trust, governance, continuity and administrative cost
 sources:
-  - https://popia.co.za/section-10-minimality/ | https://popia.co.za/section-10-minimality/
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp | https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp
+  - Section 10 Minimality - POPIA | https://popia.co.za/section-10-minimality/
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Learn about data loss prevention | https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp
+related:
+  - Why Offboarding Is a Security Workflow, Not an HR Checklist | /patterns/why-offboarding-is-a-security-workflow-not-an-hr-checklist/
+  - The Pattern Behind Credentials Shared in Chat | /patterns/the-pattern-behind-credentials-shared-in-chat/
+  - The Operational Pattern Behind Shadow IT | /patterns/what-shadow-it-reveals-about-unmet-operational-demand/
 summary: Identity documents and bank letters pass through chat apps, personal phones and forwarded emails before they reach the system that needs them. Each hop leaves a copy nobody manages.
 layout: plain
 ---

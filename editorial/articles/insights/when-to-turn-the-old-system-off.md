@@ -10,10 +10,14 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Systems Implementation
 sources:
-  - https://www.gov.uk/service-manual/agile-delivery/retiring-your-service | https://www.gov.uk/service-manual/agile-delivery/retiring-your-service
-  - https://www.sars.gov.za/client-segments/record-keeping/ | https://www.sars.gov.za/client-segments/record-keeping/
-  - https://popia.co.za/section-14-retention-and-restriction-of-records/ | https://popia.co.za/section-14-retention-and-restriction-of-records/
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-product-specific-ce | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-product-specific-ce
+  - Retiring your service | https://www.gov.uk/service-manual/agile-delivery/retiring-your-service
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/client-segments/record-keeping/
+  - Section 14 Retention and restriction of records - POPIA | https://popia.co.za/section-14-retention-and-restriction-of-records/
+  - Manage data for customer engagement apps - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-product-specific-ce
+related:
+  - How to Measure Whether a New System Is Actually Adopted | /insights/how-to-measure-whether-a-new-system-is-actually-adopted/
+  - How to Prevent Requirements From Growing Without Control | /insights/how-to-prevent-requirements-from-growing-without-control/
+  - What a Successful Systems Handover Looks Like | /insights/what-a-successful-systems-handover-looks-like/
 summary: Switch off a replaced system only when every business cycle has run without it, nobody needs it and required records sit in a readable archive.
 layout: plain
 ---

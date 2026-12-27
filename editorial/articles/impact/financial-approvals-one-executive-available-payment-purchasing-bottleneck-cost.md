@@ -13,8 +13,12 @@ commercial_domain: Finance
 primary_pain: Supplier payments and purchase orders above a small amount can only be approved by one executive, so they wait whenever that person is busy, travelling or on leave
 primary_cost_mechanism: Missed settlement discounts, supplier account holds and work stoppages, premium emergency purchasing, executive time spent on routine approvals and weaker control from rushed approvals
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows
+  - Set up approval users - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-approval-users
+  - Approve or reject documents in workflows - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-approval-workflows
+related:
+  - What Does One Invoice Cost You? The Price of Never Measuring Transaction Processing | /impact/not-measuring-cost-to-process-an-invoice-transaction-processing-cost/
+  - The Customers Who Cost More Than They Pay: The Hidden Price of Cost-to-Serve | /impact/customers-consume-more-service-than-they-pay-invisible-cost-to-serve-profitability/
+  - Busy Teams, Thin Margins: Pricing Services Without Knowing What They Cost to Deliver | /impact/pricing-services-without-true-delivery-cost-hidden-margin-loss/
 summary: When every payment release and larger purchase order waits for the owner or managing director, a single week of travel or leave can stop supplies, cost settlement discounts and leave site teams standing idle.
 layout: plain
 ---

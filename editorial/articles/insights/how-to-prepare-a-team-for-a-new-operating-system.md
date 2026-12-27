@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Change Management
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/implementation-strategy-define-strategy-adoption-change-management | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/implementation-strategy-define-strategy-adoption-change-management
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/training-strategy-process-and-best-practices | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/training-strategy-process-and-best-practices
-  - https://www.prosci.com/methodology/adkar | https://www.prosci.com/methodology/adkar
+  - Define a strategy for adoption and change management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/implementation-strategy-define-strategy-adoption-change-management
+  - Training process and best practices - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/training-strategy-process-and-best-practices
+  - The Prosci ADKAR® Model - Prosci | https://www.prosci.com/methodology/adkar
+related:
+  - How to Track Changes to Business Systems | /insights/how-to-track-changes-to-business-systems/
+  - How Documentation Reduces Change Risk | /insights/how-documentation-reduces-change-risk/
+  - How to Manage Small System Changes Without Creating Chaos | /insights/how-to-manage-small-system-changes-without-creating-chaos/
 summary: Moving a business onto a new platform and way of working changes every role at once. A role-by-role preparation plan covering what changes, rehearsal, cutover rules and support after launch.
 layout: plain
 ---

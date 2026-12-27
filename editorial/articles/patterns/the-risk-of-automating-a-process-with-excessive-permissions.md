@@ -14,9 +14,13 @@ observable_condition: A workflow or integration that handles one narrow task hol
 primary_identification: Excessive automation permissions: access was widened to clear build errors and never narrowed, because permission scoping is treated as a build obstacle rather than a design decision with an owner.
 commercial_value_dimensions: Breach blast radius, financial and reputational risk, governance, resilience and continuity
 sources:
-  - https://csrc.nist.gov/glossary/term/least_privilege | https://csrc.nist.gov/glossary/term/least_privilege
-  - https://learn.microsoft.com/en-us/graph/permissions-overview | https://learn.microsoft.com/en-us/graph/permissions-overview
-  - https://developers.google.com/identity/protocols/oauth2/policies | https://developers.google.com/identity/protocols/oauth2/policies
+  - least privilege - Glossary - CSRC | https://csrc.nist.gov/glossary/term/least_privilege
+  - Overview of Microsoft Graph permissions - Microsoft Graph | https://learn.microsoft.com/en-us/graph/permissions-overview
+  - OAuth 2.0 Policies - Google for Developers | https://developers.google.com/identity/protocols/oauth2/policies
+related:
+  - Why Security Controls Get Bypassed by Bad Processes | /patterns/why-security-controls-get-bypassed-by-bad-processes/
+  - Why Sensitive Data Travels Through Unnecessary Channels | /patterns/why-sensitive-data-travels-through-unnecessary-channels/
+  - When AI agents can act but governance cannot see them | /patterns/when-ai-agents-can-act-but-governance-cannot-see-them/
 summary: To clear permission errors before go-live, workflows and integrations are often handed organisation-wide or administrator rights that nobody narrows afterwards, turning a simple task into a high-value target.
 layout: plain
 ---

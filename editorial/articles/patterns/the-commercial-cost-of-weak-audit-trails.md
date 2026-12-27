@@ -14,9 +14,13 @@ observable_condition: Customer disputes, supplier payment problems and audits ta
 primary_identification: Weak audit trails: shared logins, disabled or short-lived logging and approvals outside the system mean important business actions cannot be proved.
 commercial_value_dimensions: Financial and fraud risk, dispute outcomes, governance, regulatory exposure and reputational risk
 sources:
-  - https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes | https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes
-  - https://learn.microsoft.com/en-us/purview/audit-solutions-overview | https://learn.microsoft.com/en-us/purview/audit-solutions-overview
-  - https://popia.co.za/section-22-notification-of-security-compromises/ | https://popia.co.za/section-22-notification-of-security-compromises/
+  - Introduction to logging for security purposes | https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes
+  - Learn about auditing solutions in Microsoft Purview | https://learn.microsoft.com/en-us/purview/audit-solutions-overview
+  - Section 22 Notification of security compromises - POPIA | https://popia.co.za/section-22-notification-of-security-compromises/
+related:
+  - Why Sensitive Data Travels Through Unnecessary Channels | /patterns/why-sensitive-data-travels-through-unnecessary-channels/
+  - The Pattern Behind Credentials Shared in Chat | /patterns/the-pattern-behind-credentials-shared-in-chat/
+  - The Risk of Automating a Process With Excessive Permissions | /patterns/the-risk-of-automating-a-process-with-excessive-permissions/
 summary: When a price, bank detail or customer record changes and nobody can prove who did it, the business pays in conceded disputes, weaker fraud claims and days of reconstruction.
 layout: plain
 ---

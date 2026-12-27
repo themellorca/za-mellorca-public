@@ -14,8 +14,12 @@ observable_condition: Incidents involve many people and vendors for hours, and m
 primary_identification: Poor observability: systems are checked for up or down but do not produce connected logs, customer-journey measures, change records or traces that explain behaviour.
 commercial_value_dimensions: Uptime, revenue protection, incident duration and senior staff time
 sources:
-  - https://opentelemetry.io/docs/concepts/observability-primer/ | https://opentelemetry.io/docs/concepts/observability-primer/
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Observability primer | https://opentelemetry.io/docs/concepts/observability-primer/
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+related:
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
+  - When Infrastructure Knowledge Lives With One Technical Person | /patterns/when-infrastructure-knowledge-lives-with-one-technical-person/
+  - When Cloud Spend Grows but Reliability Does Not | /patterns/when-cloud-spend-grows-but-reliability-does-not/
 summary: The fix takes ten minutes; finding the cause takes three hours, five people and two vendor tickets. When systems cannot explain themselves, every outage lasts longer than it should.
 layout: plain
 ---

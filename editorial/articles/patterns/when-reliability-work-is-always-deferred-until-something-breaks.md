@@ -14,8 +14,12 @@ observable_condition: A list of known maintenance and reliability tasks stays un
 primary_identification: Permanently deferred reliability work: no reliability target, no reserved capacity and no rule for when prevention outranks features, so reliability only wins after failure.
 commercial_value_dimensions: Uptime, revenue protection, resilience and technical team capacity
 sources:
-  - https://sre.google/workbook/error-budget-policy/ | https://sre.google/workbook/error-budget-policy/
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
+  - Google SRE - Error Budget Policy for Service Reliability | https://sre.google/workbook/error-budget-policy/
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+related:
+  - Why Scaling Infrastructure Without Architecture Creates Complexity | /patterns/why-scaling-infrastructure-without-architecture-creates-complexity/
+  - When Infrastructure Knowledge Lives With One Technical Person | /patterns/when-infrastructure-knowledge-lives-with-one-technical-person/
+  - When your website is up but the business process behind it is down | /patterns/when-your-website-is-up-but-the-business-process-behind-it-is-down/
 summary: Certificate renewals, database upgrades and backup tests wait quarter after quarter behind new features, until one of them takes the portal down on rent day.
 layout: plain
 ---

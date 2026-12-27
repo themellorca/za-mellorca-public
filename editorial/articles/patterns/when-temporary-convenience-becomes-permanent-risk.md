@@ -14,8 +14,12 @@ observable_condition: Sharing links, disabled sign-in checks, supplier firewall 
 primary_identification: Unreversed temporary exceptions: shortcuts are created through informal routes with no owner, record or end date, so removing them depends on memory and rarely happens.
 commercial_value_dimensions: Resilience, financial and fraud risk, reputational risk and accuracy of assurance given to clients and insurers
 sources:
-  - https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off | https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off
-  - https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+  - Manage sharing settings for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off
+  - Identity and access management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+related:
+  - When Nobody Owns Third-Party Access | /patterns/when-nobody-owns-third-party-access/
+  - When everyone has more system access than their job needs | /patterns/when-everyone-has-more-system-access-than-their-job-needs/
+  - Why Offboarding Is a Security Workflow, Not an HR Checklist | /patterns/why-offboarding-is-a-security-workflow-not-an-hr-checklist/
 summary: Open links, switched-off sign-in checks and supplier firewall rules outlive the job they were made for. Why temporary security exceptions linger, and how to give each one an owner and an end date.
 layout: plain
 ---

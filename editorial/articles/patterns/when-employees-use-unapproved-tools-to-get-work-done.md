@@ -14,8 +14,12 @@ observable_condition: Staff use personal file-sharing accounts, free signing or 
 primary_identification: Unmet needs met informally: a gap between what the work requires and what approved tools and request processes provide leads staff to adopt unmanaged tools outside the business's sight.
 commercial_value_dimensions: Legal and reputational risk, continuity, productivity and control of technology spending
 sources:
-  - https://www.ncsc.gov.uk/guidance/shadow-it | https://www.ncsc.gov.uk/guidance/shadow-it
+  - Shadow IT guidance | https://www.ncsc.gov.uk/guidance/shadow-it
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - Why do former employees still have access? | /patterns/why-do-former-employees-still-have-access/
+  - The Operational Pattern Behind Shadow IT | /patterns/what-shadow-it-reveals-about-unmet-operational-demand/
+  - When everyone has more system access than their job needs | /patterns/when-everyone-has-more-system-access-than-their-job-needs/
 summary: Personal file-sharing accounts, free signing apps and public AI chatbots creep into daily work. Why staff adopt them, what it exposes, and how to meet the need safely.
 layout: plain
 ---

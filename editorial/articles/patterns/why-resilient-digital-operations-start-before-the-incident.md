@@ -14,8 +14,12 @@ observable_condition: During outages nobody is clearly in charge, several people
 primary_identification: Reactive-only resilience: no defined incident roles, declaration criteria, prepared communication or practice, so every incident is organised from scratch.
 commercial_value_dimensions: Resilience, uptime, client trust and reputation
 sources:
-  - https://csrc.nist.gov/pubs/sp/800/61/r3/final | https://csrc.nist.gov/pubs/sp/800/61/r3/final
-  - https://sre.google/sre-book/managing-incidents/ | https://sre.google/sre-book/managing-incidents/
+  - SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile - CSRC | https://csrc.nist.gov/pubs/sp/800/61/r3/final
+  - Google SRE - Incident Management: Key to Restore Operations | https://sre.google/sre-book/managing-incidents/
+related:
+  - When nobody knows which services depend on which systems | /patterns/when-nobody-knows-which-services-depend-on-which-systems/
+  - When one unmonitored component can stop a critical service | /patterns/when-one-unmonitored-component-can-stop-a-critical-service/
+  - The Pattern Behind Recurring Outages Nobody Permanently Fixes | /patterns/the-pattern-behind-recurring-outages-nobody-permanently-fixes/
 summary: When nobody knows who leads, who fixes and who tells clients, a four-hour outage becomes a day of chaos. Resilience is decided by preparation, not improvisation.
 layout: plain
 ---

@@ -13,9 +13,13 @@ commercial_domain: Customer Service
 primary_pain: Enquiries received in the evening, at weekends and on public holidays are not seen or acknowledged until the next working day
 primary_cost_mechanism: Lost urgent and high-intent work to competitors who respond first, morning backlog labour, duplicate contacts from unacknowledged customers, and informal unpaid cover that is unsustainable
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/create-operating-hours | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/create-operating-hours
-  - https://support.zendesk.com/hc/en-us/articles/4408842938522-Setting-your-schedule-with-business-hours-and-holidays | https://support.zendesk.com/hc/en-us/articles/4408842938522-Setting-your-schedule-with-business-hours-and-holidays
-  - https://www.westerncape.gov.za/basic-conditions-employment-act | https://www.westerncape.gov.za/basic-conditions-employment-act
+  - Create and manage operating hours | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/create-operating-hours
+  - Setting your schedule with business hours and holidays | https://support.zendesk.com/hc/en-us/articles/4408842938522-Setting-your-schedule-with-business-hours-and-holidays
+  - The Basic Conditions of Employment Act | https://www.westerncape.gov.za/basic-conditions-employment-act
+related:
+  - Customers Who Give Up Waiting: The Revenue Cost of Slow Service Responses | /impact/customer-enquiries-abandoned-slow-response-queue-revenue-cost/
+  - "Just checking on my order": The labour cost of manual progress updates | /impact/manual-customer-progress-updates-status-message-labour-cost/
+  - Trapped in the Menu: The Revenue Cost of Service Automation With No Way Out | /impact/customer-service-automation-no-clear-escalation-to-people-trapped-customer-revenue-cost/
 summary: Evening, weekend and holiday messages often sit unread until the office opens, by which time urgent and ready-to-buy customers have gone elsewhere and the morning starts with an unsorted backlog.
 layout: plain
 ---

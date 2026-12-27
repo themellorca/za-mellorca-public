@@ -15,9 +15,13 @@ human_dividend: Presence: with routine bookings and reminders handled elsewhere 
 trade_off: Online booking does not suit every patient; automated messages carry health information that must be protected; extra cover costs money; quiet hours may not stay quiet.
 epistemic_state: HYPOTHESISED: reasoned from WHO material on patient safety and workplace mental health and from emotional labour research, not from measured outcomes in South African practices; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Emotional_labor | https://en.wikipedia.org/wiki/Emotional_labor
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://www.who.int/news-room/fact-sheets/detail/patient-safety | https://www.who.int/news-room/fact-sheets/detail/patient-safety
+  - Emotional labor - Wikipedia | https://en.wikipedia.org/wiki/Emotional_labor
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Patient safety | https://www.who.int/news-room/fact-sheets/detail/patient-safety
+related:
+  - The Team Ritual That Survives a Good Tool Change | /moments/the-team-ritual-that-survives-a-good-tool-change/
+  - The team that only talks when something breaks | /moments/the-team-that-only-talks-when-something-breaks/
+  - When screens sit between colleagues who sit together | /moments/when-screens-sit-between-colleagues-who-sit-together/
 summary: The phone rings while a patient is mid-sentence, a medical aid query waits on hold and the queue grows. Patients see an overloaded receptionist long before anyone measures it. What that costs, and what relieves it.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Process Design
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution-fit-to-standard-fit-gap-analysis | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution-fit-to-standard-fit-gap-analysis
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution
-  - https://agilemanifesto.org/principles.html | https://agilemanifesto.org/principles.html
+  - Optimize your implementation with a fit-to-standard and fit-gap analysis - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution-fit-to-standard-fit-gap-analysis
+  - Implement a solution based on business processes - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution
+  - Principles behind the Agile Manifesto | https://agilemanifesto.org/principles.html
+related:
+  - How to Design Ownership Into a Process | /insights/how-to-design-ownership-into-a-process/
+  - How to Handle Work That Does Not Fit the Standard Process | /insights/how-to-handle-work-that-does-not-fit-the-standard-process-without-breaking-it/
+  - How to Handle Onboarding Exceptions | /insights/how-to-handle-onboarding-exceptions/
 summary: New systems often copy old habits. Label each legacy step by purpose, start from the platform standard and make every exception earn its place.
 layout: plain
 ---

@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Digital Operations
 sources:
-  - https://docs.pagerduty.com/ops-guides/incident-response-guide/what-is-an-incident | https://docs.pagerduty.com/ops-guides/incident-response-guide/what-is-an-incident
-  - https://docs.pagerduty.com/ops-guides/incident-response-guide/severity-levels | https://docs.pagerduty.com/ops-guides/incident-response-guide/severity-levels
-  - https://sre.google/sre-book/managing-incidents/ | https://sre.google/sre-book/managing-incidents/
+  - What is an Incident? - PagerDuty Docs | https://docs.pagerduty.com/ops-guides/incident-response-guide/what-is-an-incident
+  - Severity Levels - PagerDuty Docs | https://docs.pagerduty.com/ops-guides/incident-response-guide/severity-levels
+  - Google SRE - Incident Management: Key to Restore Operations | https://sre.google/sre-book/managing-incidents/
+related:
+  - What should a CEO understand about digital operations? | /insights/what-should-a-ceo-understand-about-digital-operations/
+  - What happens when the only person who understands the system leaves? | /insights/what-happens-when-the-only-person-who-understands-the-system-leaves/
+  - What process mining can reveal that workshops cannot | /insights/what-process-mining-can-reveal-that-workshops-cannot/
 summary: Mixing broken things with wanted things in one queue slows both. Clear definitions, a short triage test and separate handling paths keep urgent failures fast and good ideas from being lost.
 layout: plain
 ---

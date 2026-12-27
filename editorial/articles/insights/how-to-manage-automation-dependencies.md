@@ -10,8 +10,12 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Automation
 sources:
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
-  - https://12factor.net/config | https://12factor.net/config
+  - Architecture strategies for performing failure mode analysis - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
+  - The Twelve-Factor App | https://12factor.net/config
+related:
+  - When to Retire an Automation | /insights/when-to-retire-an-automation/
+  - How to Document Automations So They Can Survive Staff Turnover | /insights/how-to-document-automations-so-they-can-survive-staff-turnover/
+  - Why automation projects fail after the demo | /insights/why-automations-that-worked-in-the-demo-stop-working-in-production/
 summary: Every automation leans on accounts, connections, data formats and other automations. How to list those dependencies, rank them by strength, and stop one quiet change from breaking several workflows at once.
 layout: plain
 ---

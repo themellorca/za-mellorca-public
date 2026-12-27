@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Finance manager or financial controller
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/power-query/dataflows/overview-dataflows-across-power-platform-dynamics-365 | https://learn.microsoft.com/en-us/power-query/dataflows/overview-dataflows-across-power-platform-dynamics-365
-  - https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-across-workspaces | https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-across-workspaces
+  - An Overview of Dataflows Across Microsoft Power Platform and Dynamics 365 Products - Power Query | https://learn.microsoft.com/en-us/power-query/dataflows/overview-dataflows-across-power-platform-dynamics-365
+  - Introduction to Semantic Models Across Workspaces - Power BI | https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-across-workspaces
+related:
+  - When each system maps the chart of accounts differently | /discovery/chart-of-account-mappings-differ-across-source-systems/
+  - When group companies define the same report lines differently | /discovery/entity-reporting-definitions-differ-between-group-companies/
+  - Month-end close tasks that live in personal checklists | /discovery/close-tasks-tracked-in-personal-checklists/
 summary: Three people pull the same ledger extract and clean it three ways, so management, budget and group reports disagree. Build the transformation once and share it.
 layout: plain
 ---

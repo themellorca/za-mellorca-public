@@ -14,8 +14,12 @@ observable_condition: The business relies on spreadsheet exports in personal sto
 primary_identification: Workarounds as unregistered infrastructure: fixes built for real system gaps were framed as temporary, so they never received ownership, access control or protection, yet the business now depends on them.
 commercial_value_dimensions: Resilience, continuity, governance accuracy, data exposure and reputational risk
 sources:
-  - https://www.ncsc.gov.uk/collection/10-steps/asset-management | https://www.ncsc.gov.uk/collection/10-steps/asset-management
-  - https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-policies-external-email-forwarding | https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-policies-external-email-forwarding
+  - Asset management | https://www.ncsc.gov.uk/collection/10-steps/asset-management
+  - Control external email forwarding and fix 5.7.520 errors - Microsoft Defender for Office 365 | https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-policies-external-email-forwarding
+related:
+  - Why AI adoption creates a new access-control problem | /patterns/why-ai-adoption-creates-a-new-access-control-problem/
+  - Why Security Visibility Must Extend Across Integrations | /patterns/why-security-visibility-must-extend-across-integrations/
+  - Why Sensitive Data Travels Through Unnecessary Channels | /patterns/why-sensitive-data-travels-through-unnecessary-channels/
 summary: Spreadsheet exports, forwarding rules and memory sticks built to cover system gaps become infrastructure the business depends on, holding data that sits outside every inventory and control.
 layout: plain
 ---

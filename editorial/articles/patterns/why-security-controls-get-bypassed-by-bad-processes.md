@@ -14,8 +14,12 @@ observable_condition: Security policies are in place and known, yet staff routin
 primary_identification: Process-driven control bypass: access, verification, reset, exception and approval processes are slow, unowned or single-person dependent, so working around the control is the rational way to get work done.
 commercial_value_dimensions: Financial and fraud risk, governance accuracy, continuity and reputational risk
 sources:
-  - https://www.ncsc.gov.uk/collection/10-steps/engagement-and-training | https://www.ncsc.gov.uk/collection/10-steps/engagement-and-training
-  - https://www.ncsc.gov.uk/guidance/shadow-it | https://www.ncsc.gov.uk/guidance/shadow-it
+  - Engagement and training | https://www.ncsc.gov.uk/collection/10-steps/engagement-and-training
+  - Shadow IT guidance | https://www.ncsc.gov.uk/guidance/shadow-it
+related:
+  - The Risk of Automating a Process With Excessive Permissions | /patterns/the-risk-of-automating-a-process-with-excessive-permissions/
+  - When AI agents can act but governance cannot see them | /patterns/when-ai-agents-can-act-but-governance-cannot-see-them/
+  - The Operational Pattern Behind Shadow IT | /patterns/what-shadow-it-reveals-about-unmet-operational-demand/
 summary: The policy is sound, but access takes a fortnight, resets wait for one administrator and urgent fixes skip approval. When the process around a control is broken, people route around it.
 layout: plain
 ---

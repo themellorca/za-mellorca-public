@@ -15,9 +15,13 @@ human_dividend: Presence and predictability: agreed definitions and one set of o
 trade_off: Founders may feel a loss of authority when their method changes; reconciling past figures takes time and may expose gaps; advisers cost money; strategy and role disagreements remain.
 epistemic_state: HYPOTHESISED: reasoned from information management principles, financial reporting concepts and SARS record-keeping rules, not from measured outcomes in South African family businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Cash_flow_statement | https://en.wikipedia.org/wiki/Cash_flow_statement
-  - https://en.wikipedia.org/wiki/Single_source_of_truth | https://en.wikipedia.org/wiki/Single_source_of_truth
-  - https://www.sars.gov.za/client-segments/record-keeping/ | https://www.sars.gov.za/client-segments/record-keeping/
+  - Cash flow statement - Wikipedia | https://en.wikipedia.org/wiki/Cash_flow_statement
+  - Single source of truth - Wikipedia | https://en.wikipedia.org/wiki/Single_source_of_truth
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/client-segments/record-keeping/
+related:
+  - Why Shared Truth Reduces Workplace Conflict | /moments/why-shared-truth-reduces-workplace-conflict/
+  - The Colleague Who Is Always the Bearer of Bad Data | /moments/the-colleague-who-is-always-the-bearer-of-bad-data/
+  - Why Good Handover Notes Are a Form of Care | /moments/why-a-good-handover-note-is-an-act-of-care-for-colleagues/
 summary: A parent keeps the books one way, a son or daughter tracks sales another, and the numbers never agree. In a family business, a spreadsheet dispute is rarely just about data. How one agreed set of figures eases the tension.
 layout: plain
 ---

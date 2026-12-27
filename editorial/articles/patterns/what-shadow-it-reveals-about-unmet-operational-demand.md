@@ -14,8 +14,12 @@ observable_condition: Teams use free apps and personal accounts for signing, fil
 primary_identification: Missing technology intake: the business has a route for faults but no owned, time-bound process for requests for new capability and no quick path for low-risk tools, so staff meet needs themselves.
 commercial_value_dimensions: Governance, continuity, data risk, duplicate spend and team productivity
 sources:
-  - https://www.ncsc.gov.uk/guidance/shadow-it | https://www.ncsc.gov.uk/guidance/shadow-it
-  - https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-shadow-it | https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-shadow-it
+  - Shadow IT guidance | https://www.ncsc.gov.uk/guidance/shadow-it
+  - Discover and manage Shadow IT - Microsoft Defender for Cloud Apps | https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-shadow-it
+related:
+  - When Employees Use Unapproved Tools to Get Work Done | /patterns/when-employees-use-unapproved-tools-to-get-work-done/
+  - Why AI adoption creates a new access-control problem | /patterns/why-ai-adoption-creates-a-new-access-control-problem/
+  - The Pattern Behind Credentials Shared in Chat | /patterns/the-pattern-behind-credentials-shared-in-chat/
 summary: Unapproved apps usually point to requests that were never answered. How to read shadow IT as a backlog of business needs and build a quick, risk-tiered route for asking for new tools.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Finance
 primary_pain: Debit orders, card subscriptions, retainers and recurring supplier fees run without a named owner or periodic review, so they continue long after their value has lapsed
 primary_cost_mechanism: Ongoing payment for unused or duplicated services, unnoticed price escalations, charges for cancelled or departed-staff services, missed cancellation windows that lock in another term, and bookkeeping time spent on charges nobody can explain
 sources:
-  - https://www.acts.co.za/consumer-protection/14_expiry_and_renewal_of_fixed_term_agreements | https://www.acts.co.za/consumer-protection/14_expiry_and_renewal_of_fixed_term_agreements
-  - https://pasa.org.za/pasa-resources/pasa-debit-orders/ | https://pasa.org.za/pasa-resources/pasa-debit-orders/
+  - Consumer Protection Act, 2008 (Act No. 68 of 2008) - 14. Expiry and renewal of fixed-term agreements - Acts Online | https://www.acts.co.za/consumer-protection/14_expiry_and_renewal_of_fixed_term_agreements
+  - Debit Orders - Payment Association of South Africa (PASA) | https://pasa.org.za/pasa-resources/pasa-debit-orders/
+related:
+  - What Does One Invoice Cost You? The Price of Never Measuring Transaction Processing | /impact/not-measuring-cost-to-process-an-invoice-transaction-processing-cost/
+  - The Customers Who Cost More Than They Pay: The Hidden Price of Cost-to-Serve | /impact/customers-consume-more-service-than-they-pay-invisible-cost-to-serve-profitability/
+  - Committed Before Finance Knows: The Cash-Flow Cost of Late Spending Visibility | /impact/purchase-commitments-made-before-finance-can-see-them-cash-flow-cost/
 summary: Debit orders, card subscriptions and monthly supplier fees keep running long after anyone decided they were needed. Each one is small, so none gets questioned, and together they become a fixed cost the business never chose.
 layout: plain
 ---

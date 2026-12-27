@@ -10,8 +10,12 @@ published_date: 2026-12-27
 updated_date: 2026-12-27
 eyebrow: Digital Operations
 sources:
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center | https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+  - Prepare for Microsoft 365 updates with Message center | https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center
+related:
+  - Why business systems need ongoing stewardship | /insights/why-business-systems-need-ongoing-stewardship/
+  - What to do with a software stack nobody fully understands | /insights/what-to-do-with-a-software-stack-nobody-fully-understands/
+  - Why uncontrolled configuration changes create operational risk | /insights/why-uncontrolled-configuration-changes-create-operational-risk/
 summary: A one-hour monthly meeting that looks back at incidents and changes, forward at vendor deadlines and renewals, and decides what to improve next. Agenda, inputs, attendees and outputs.
 layout: plain
 ---

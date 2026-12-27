@@ -13,9 +13,13 @@ commercial_domain: Finance
 primary_pain: Small billing errors such as missed escalations, omitted fees and outdated prices are tolerated because each looks insignificant, so nobody totals them or fixes their causes
 primary_cost_mechanism: Cumulative revenue leakage from under-billing that repeats every month, margin lost on work already delivered, compounding loss from escalations applied to the wrong base and informal write-offs that never reach management reports
 sources:
-  - https://www.bcg.com/en-pt/capabilities/pricing-revenue-management/achieving-rapid-topline-growth-with-revenue-assurance | https://www.bcg.com/en-pt/capabilities/pricing-revenue-management/achieving-rapid-topline-growth-with-revenue-assurance
-  - https://www.deltek.com/resources/articles/revenue-leakage-in-consulting-firms/ | https://www.deltek.com/resources/articles/revenue-leakage-in-consulting-firms/
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-record-sales-price-discount-payment-agreements | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-record-sales-price-discount-payment-agreements
+  - Achieving Rapid Topline Growth with Revenue Assurance | https://www.bcg.com/en-pt/capabilities/pricing-revenue-management/achieving-rapid-topline-growth-with-revenue-assurance
+  - Revenue Leakage in Consulting Firms: How to Measure | https://www.deltek.com/resources/articles/revenue-leakage-in-consulting-firms/
+  - Record special sales prices and discounts - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-record-sales-price-discount-payment-agreements
+related:
+  - Selling Price Set on Yesterday's Cost: The Margin Lost to Weak Product Cost Data | /impact/pricing-decisions-without-accurate-product-cost-data-landed-cost-margin-loss/
+  - What Does One Invoice Cost You? The Price of Never Measuring Transaction Processing | /impact/not-measuring-cost-to-process-an-invoice-transaction-processing-cost/
+  - Reconciling Bank Accounts by Hand: The Labour Cost of Matchable Lines | /impact/bank-accounts-reconciled-by-hand-matchable-transactions-finance-labour-cost/
 summary: A missed escalation, an omitted call-out fee or an outdated price is easy to shrug off on one invoice. Repeated across hundreds of invoices and many months, these small slips quietly remove margin the business has already earned.
 layout: plain
 ---

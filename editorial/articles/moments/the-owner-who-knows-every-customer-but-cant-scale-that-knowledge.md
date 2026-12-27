@@ -15,10 +15,14 @@ human_dividend: Optionality and presence: a shared customer record lets staff se
 trade_off: Tone, trust and judgement cannot be written down; customers may resist new contacts; personal records bring privacy duties; the owner may feel a loss of identity.
 epistemic_state: HYPOTHESISED: reasoned from research concepts on social limits and key person dependency, CRM practice and POPIA, not from measured outcomes in South African owner-managed businesses; the East London example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Dunbar%27s_number | https://en.wikipedia.org/wiki/Dunbar%27s_number
-  - https://en.wikipedia.org/wiki/Bus_factor | https://en.wikipedia.org/wiki/Bus_factor
-  - https://en.wikipedia.org/wiki/Customer_relationship_management | https://en.wikipedia.org/wiki/Customer_relationship_management
+  - Dunbar's number - Wikipedia | https://en.wikipedia.org/wiki/Dunbar%27s_number
+  - Bus factor - Wikipedia | https://en.wikipedia.org/wiki/Bus_factor
+  - Customer relationship management - Wikipedia | https://en.wikipedia.org/wiki/Customer_relationship_management
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - When Leaders Hear About Problems Only From Customers | /moments/when-leaders-hear-about-problems-only-from-customers/
+  - The Owner Who Finally Has Time for the Team | /moments/the-owner-who-finally-has-time-for-the-team/
+  - When Sunday Lunch Is Interrupted by a Supplier Crisis | /moments/when-sunday-lunch-is-interrupted-by-a-supplier-crisis/
 summary: Remembering which builder pays late and which farmer always needs delivery before planting season is a real asset. Held only in one person's memory, it also caps how far the business can grow.
 layout: plain
 ---

@@ -11,7 +11,11 @@ updated_date: 2026-12-26
 eyebrow: Systems Implementation
 sources:
   - https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36299.pdf | https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36299.pdf
-  - https://www.gov.uk/service-manual/measuring-success/measuring-digital-take-up | https://www.gov.uk/service-manual/measuring-success/measuring-digital-take-up
+  - Measuring digital take-up | https://www.gov.uk/service-manual/measuring-success/measuring-digital-take-up
+related:
+  - How to Measure System Adoption | /insights/how-to-measure-system-adoption/
+  - When to Turn the Old System Off | /insights/when-to-turn-the-old-system-off/
+  - What to Do When a New Platform Is Already Underperforming | /insights/what-to-do-when-a-new-platform-is-already-underperforming/
 summary: Logins and licence counts cannot show whether a new system has replaced the old way of working. Use share of work, retention over months and the switch-off test instead.
 layout: plain
 ---

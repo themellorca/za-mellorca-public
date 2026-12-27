@@ -13,8 +13,12 @@ commercial_domain: Finance
 primary_pain: Billing errors made in quoting, order capture, pricing and delivery reach accounting, where finance staff spend hours issuing credit notes and corrected invoices
 primary_cost_mechanism: Finance labour spent on corrections, disputed invoices delaying cash collection, upstream staff time spent explaining errors, VAT exposure from incomplete credit notes and customer trust and margin lost to repeated wrong invoices
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice
-  - https://bdo.co.za/en-za/insights/2022/tax/credit-notes-the-unseen-danger-953e7fe53ad5a9a3426513277d83f32f | https://bdo.co.za/en-za/insights/2022/tax/credit-notes-the-unseen-danger-953e7fe53ad5a9a3426513277d83f32f
+  - Correct or cancel a posted sales invoice - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice
+  - Credit Notes: The Unseen Danger | https://bdo.co.za/en-za/insights/2022/tax/credit-notes-the-unseen-danger-953e7fe53ad5a9a3426513277d83f32f
+related:
+  - Committed Before Finance Knows: The Cash-Flow Cost of Late Spending Visibility | /impact/purchase-commitments-made-before-finance-can-see-them-cash-flow-cost/
+  - One Customer, Three Account Numbers: The Cost of Duplicate Customer Records | /impact/multiple-customer-numbers-same-customer-duplicate-records-reporting-cost/
+  - Reconciling Bank Accounts by Hand: The Labour Cost of Matchable Lines | /impact/bank-accounts-reconciled-by-hand-matchable-transactions-finance-labour-cost/
 summary: Wrong prices, short deliveries and duplicate orders all end up as credit notes on the accounts desk. Finance absorbs the correction work, while the processes that caused the errors stay unchanged.
 layout: plain
 ---

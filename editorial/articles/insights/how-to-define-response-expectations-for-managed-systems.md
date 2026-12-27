@@ -10,8 +10,12 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Digital Operations
 sources:
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+related:
+  - Why your reports cannot agree on the same number | /insights/why-your-reports-cannot-agree-on-the-same-number/
+  - Why recurring systems maintenance is cheaper than emergency repair | /insights/why-recurring-systems-maintenance-is-cheaper-than-emergency-repair/
+  - Why chasing people for updates is a systems failure | /insights/why-chasing-people-for-updates-is-a-systems-failure/
 summary: Response times only help if both sides agree what they mean. A practical way to set detection, response and restore expectations per system, tied to business impact rather than habit.
 layout: plain
 ---

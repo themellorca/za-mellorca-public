@@ -15,9 +15,13 @@ human_dividend: Presence: visible shared processes and occasional cross-team con
 trade_off: Cross-team time takes people from work; shifts make it hard; informal contact must stay voluntary; visible records can expose delays; talking does not fix a broken process on its own.
 epistemic_state: HYPOTHESISED: reasoned from social network research and workplace health guidance, not from measured cross-team communication in South African businesses; the Germiston example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Interpersonal_ties | https://en.wikipedia.org/wiki/Interpersonal_ties
-  - https://www.hse.gov.uk/stress/standards/relationships.htm | https://www.hse.gov.uk/stress/standards/relationships.htm
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Interpersonal ties - Wikipedia | https://en.wikipedia.org/wiki/Interpersonal_ties
+  - Management Standards - Relationships - HSE | https://www.hse.gov.uk/stress/standards/relationships.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - When Teams Across Sites Stop Feeling Like One Team | /moments/when-teams-across-sites-stop-feeling-like-one-team/
+  - The team that only talks when something breaks | /moments/the-team-that-only-talks-when-something-breaks/
+  - Why Field Staff and Office Staff Need One Shared Picture | /moments/why-field-staff-and-office-staff-need-one-shared-picture/
 summary: At the year-end function, the dispatch team and the accounts team discover how much they have in common and how many problems they could have solved in March. Why informal contact across teams needs more than one evening a year.
 layout: plain
 ---

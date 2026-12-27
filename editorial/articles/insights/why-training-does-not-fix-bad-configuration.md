@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Systems Implementation
 sources:
-  - https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-create-business-rule | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-create-business-rule
-  - https://learn.microsoft.com/en-us/power-platform/admin/security-roles-privileges | https://learn.microsoft.com/en-us/power-platform/admin/security-roles-privileges
-  - https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-278a | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-278a
+  - Create a business rule in Microsoft Dataverse - Power Apps | https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-create-business-rule
+  - Security roles and privileges for Dataverse - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/security-roles-privileges
+  - NSA and CISA Red and Blue Teams Share Top Ten Cybersecurity Misconfigurations - CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-278a
+related:
+  - Why Post-Launch Improvement Should Be Part of Implementation | /insights/why-post-launch-improvement-should-be-part-of-implementation/
+  - What to Test Before a New System Goes Live | /insights/what-to-test-before-a-new-system-goes-live/
+  - What to Do When a New Platform Is Already Underperforming | /insights/what-to-do-when-a-new-platform-is-already-underperforming/
 summary: After a software rollout, missing data and workarounds are often blamed on users when the real fault is in fields, rules, permissions or automations. How to find and fix configuration defects.
 layout: plain
 ---

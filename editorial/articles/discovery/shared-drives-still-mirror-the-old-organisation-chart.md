@@ -13,8 +13,12 @@ problem_domain: Knowledge & Document Operations
 problem_owner: Operations manager or information management lead
 budget_owner: Chief operating officer or managing director
 sources:
-  - https://learn.microsoft.com/en-us/sharepoint/information-architecture-modern-experience | https://learn.microsoft.com/en-us/sharepoint/information-architecture-modern-experience
-  - https://support.google.com/a/answer/7212025 | https://support.google.com/a/answer/7212025
+  - Introduction to SharePoint information architecture - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/information-architecture-modern-experience
+  - What are shared drives? - Google Workspace Learning Center | https://support.google.com/a/answer/7212025
+related:
+  - Project documents that are kept long after anyone needs them | /discovery/project-documents-kept-long-after-anyone-needs-them/
+  - Staff cannot tell which version of a procedure is current | /discovery/employees-cannot-tell-which-version-of-a-procedure-is-current/
+  - Customer documents stored in one place, customer records in another | /discovery/customer-documents-stored-apart-from-the-customer-record/
 summary: Folder trees built around departments and managers stop making sense after every restructure. How to reorganise around stable information types, role owners and group access.
 layout: plain
 ---

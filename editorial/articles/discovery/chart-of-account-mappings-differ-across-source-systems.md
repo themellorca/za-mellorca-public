@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial controller or group accountant
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting-setup | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting-setup
+  - Consolidate data from multiple companies - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting
+  - Set up company consolidation - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-consolidated-company-reporting-setup
+related:
+  - When group companies define the same report lines differently | /discovery/entity-reporting-definitions-differ-between-group-companies/
+  - Several finance analysts export and reshape the same ledger data every month | /discovery/finance-analysts-export-and-transform-the-same-data-separately/
+  - Accrual inputs arrive in a different format from every department | /discovery/accrual-inputs-arrive-in-a-different-format-from-every-department/
 summary: Payroll, the POS and each subsidiary ledger code the same costs to different accounts, so group reports need hand-made fixes. How to own one mapping and test it every close.
 layout: plain
 ---

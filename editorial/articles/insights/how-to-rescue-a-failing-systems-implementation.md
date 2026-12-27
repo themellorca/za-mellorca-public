@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Implementation Planning
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/project-governance-case-study | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/project-governance-case-study
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/project-governance-checklist | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/project-governance-checklist
-  - https://agilemanifesto.org/principles.html | https://agilemanifesto.org/principles.html
+  - Case study in project governance for implementation projects - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/project-governance-case-study
+  - Checklist for project governance and approach - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/project-governance-checklist
+  - Principles behind the Agile Manifesto | https://agilemanifesto.org/principles.html
+related:
+  - How to Prepare Digital Systems Before a Growth Push | /insights/how-to-prepare-digital-systems-before-a-growth-push/
+  - How to Decide What Goes Into Phase One | /insights/how-to-decide-what-goes-into-phase-one-of-a-systems-project/
+  - How to Reduce Dependency on External Contractors | /insights/how-to-reduce-dependency-on-external-contractors/
 summary: A troubled implementation recovers through a short pause, an honest status check, a scope cut to day-one essentials and firmer decision-making.
 layout: plain
 ---

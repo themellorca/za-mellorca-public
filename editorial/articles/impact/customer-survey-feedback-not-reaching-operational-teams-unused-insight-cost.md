@@ -13,8 +13,12 @@ commercial_domain: Customer Service
 primary_pain: Customer survey responses are collected and reported as averages but never routed to the operational teams who could fix the problems they describe
 primary_cost_mechanism: Lost gross profit from customers who complained before leaving, repeated handling costs of unresolved root causes, survey spend with no return and improvement budgets spent on the wrong problems
 sources:
-  - https://www.bain.com/insights/the-net-promoter-systems-outer-loop/ | https://www.bain.com/insights/the-net-promoter-systems-outer-loop/
-  - https://learn.microsoft.com/en-us/training/modules/work-customer-voice-projects/ | https://learn.microsoft.com/en-us/training/modules/work-customer-voice-projects/
+  - The Net Promoter System®'s "Outer Loop" | https://www.bain.com/insights/the-net-promoter-systems-outer-loop/
+  - Capture customer feedback with Dynamics 365 Customer Voice - Training | https://learn.microsoft.com/en-us/training/modules/work-customer-voice-projects/
+related:
+  - Complaints Logged but Never Analysed: Paying Repeatedly for One Failure | /impact/complaints-recorded-not-analysed-recurring-causes-repeat-failure-cost/
+  - When Service Can't See the Customer's History: The Cost of Inconsistent Support | /impact/service-teams-cannot-see-customer-full-history-inconsistent-support-cost/
+  - Trapped in the Menu: The Revenue Cost of Service Automation With No Way Out | /impact/customer-service-automation-no-clear-escalation-to-people-trapped-customer-revenue-cost/
 summary: Many businesses collect customer surveys faithfully and then file the results. When complaints about late deliveries or wrong orders never reach the teams who cause them, the same faults repeat and the survey becomes a cost with no return.
 layout: plain
 ---

@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial controller or finance manager
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-period-close-workspace | https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-period-close-workspace
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/year-close-years-periods | https://learn.microsoft.com/en-us/dynamics365/business-central/year-close-years-periods
+  - Financial period close workspace - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-period-close-workspace
+  - Close Years and Periods - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/year-close-years-periods
+related:
+  - Month-end close tasks that live in personal checklists | /discovery/close-tasks-tracked-in-personal-checklists/
+  - Finance waits for operational teams to email the final numbers | /discovery/finance-waits-for-operations-to-email-the-final-numbers/
+  - Reconciliation exceptions that sit unresolved because nobody owns them | /discovery/reconciliation-exceptions-sit-unresolved-because-nobody-owns-them/
 summary: The management pack is late again, and nobody can say which step is holding it up until the day it is due. Map close dependencies so blocked work shows early.
 layout: plain
 ---

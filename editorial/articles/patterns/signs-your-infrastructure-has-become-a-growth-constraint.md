@@ -14,8 +14,12 @@ observable_condition: Growth initiatives such as new sites, online channels and 
 primary_identification: Infrastructure as a growth constraint: estate built for an earlier business shape, with manual site set-up, batch data and no partner interfaces, so each initiative needs custom technical work.
 commercial_value_dimensions: Scalability, revenue growth, time to market and peak-period resilience
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/welcome.html | https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/welcome.html
-  - https://sre.google/sre-book/handling-overload/ | https://sre.google/sre-book/handling-overload/
+  - Performance Efficiency Pillar - AWS Well-Architected Framework - Performance Efficiency Pillar | https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/welcome.html
+  - Google SRE: Load Balancing with Client Side Throttling | https://sre.google/sre-book/handling-overload/
+related:
+  - The Cost of Environments That Drift Apart | /patterns/the-cost-of-environments-that-drift-apart/
+  - Why Scaling Infrastructure Without Architecture Creates Complexity | /patterns/why-scaling-infrastructure-without-architecture-creates-complexity/
+  - When Reliability Work Is Always Deferred Until Something Breaks | /patterns/when-reliability-work-is-always-deferred-until-something-breaks/
 summary: New outlets wait for manual set-up, online ordering waits for live data, and partner deals wait for an upgrade with no date. The infrastructure is now setting the pace of growth.
 layout: plain
 ---

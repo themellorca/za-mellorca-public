@@ -13,8 +13,12 @@ commercial_domain: Customer Service
 primary_pain: Customers using phone menus, messaging bots, auto-replies and portals cannot reach a person when automation cannot solve their problem
 primary_cost_mechanism: Cancelled orders and lost margin from unresolved contacts, trade accounts that reduce or move their business, costlier recovery of escalated complaints and automation savings overstated by ignoring trapped customers
 sources:
-  - https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/ | https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/voice-channel-contextual-transfer-external-ivr | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/voice-channel-contextual-transfer-external-ivr
+  - Chatbots in consumer finance - Consumer Financial Protection Bureau | https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/
+  - Integrate a non-Microsoft IVR system with voice channel | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/voice-channel-contextual-transfer-external-ivr
+related:
+  - Complaints Logged but Never Analysed: Paying Repeatedly for One Failure | /impact/complaints-recorded-not-analysed-recurring-causes-repeat-failure-cost/
+  - When Service Can't See the Customer's History: The Cost of Inconsistent Support | /impact/service-teams-cannot-see-customer-full-history-inconsistent-support-cost/
+  - Enquiries That Wait Overnight: The Revenue Cost of After-Hours Silence | /impact/after-hours-customer-enquiries-untouched-until-next-working-day-revenue-cost/
 summary: Phone menus, WhatsApp bots, auto-replies and self-service portals save staff time until a customer needs a person and cannot reach one. The cost shows up in cancelled orders, lost accounts and complaints that grow while they wait.
 layout: plain
 ---

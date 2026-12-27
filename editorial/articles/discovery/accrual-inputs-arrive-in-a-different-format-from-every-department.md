@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial controller or finance manager
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals | https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals
-  - https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249 | https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249
+  - Working with general journals to post directly to G/L - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals
+  - Apply data validation to cells - Microsoft Support | https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249
+related:
+  - When each system maps the chart of accounts differently | /discovery/chart-of-account-mappings-differ-across-source-systems/
+  - Month-end close tasks that live in personal checklists | /discovery/close-tasks-tracked-in-personal-checklists/
+  - Journal approvals in one place, supporting evidence somewhere else | /discovery/journal-supporting-evidence-stored-separately-from-approvals/
 summary: Site managers send accrual information as WhatsApp photos, emailed quotes and their own spreadsheets. Why one accrual request format and a recurring journal shorten the close.
 layout: plain
 ---

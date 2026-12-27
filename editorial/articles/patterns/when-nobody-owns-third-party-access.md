@@ -14,9 +14,13 @@ observable_condition: Several outside parties can sign in to systems or receive 
 primary_identification: Unowned third-party access: accountability is split between the requesting manager, IT and the contract holder, so no one is responsible for scope, review and removal across the relationship lifecycle.
 commercial_value_dimensions: Resilience, governance, continuity, financial and reputational risk, and sales cycle speed
 sources:
-  - https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/understand-the-risks | https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/understand-the-risks
-  - https://www.ncsc.gov.uk/collection/10-steps/supply-chain-security | https://www.ncsc.gov.uk/collection/10-steps/supply-chain-security
-  - https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/ | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
+  - I. Understand the risks | https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/understand-the-risks
+  - Supply chain security | https://www.ncsc.gov.uk/collection/10-steps/supply-chain-security
+  - Section 21 Security measures regarding information processed by operator - POPIA | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
+related:
+  - When Convenience Creates Persistent Risk | /patterns/when-temporary-convenience-becomes-permanent-risk/
+  - Why Offboarding Is a Security Workflow, Not an HR Checklist | /patterns/why-offboarding-is-a-security-workflow-not-an-hr-checklist/
+  - Why Security Visibility Must Extend Across Integrations | /patterns/why-security-visibility-must-extend-across-integrations/
 summary: Accountants, developers, vendors and agencies can reach company systems, yet responsibility is split between the requester, IT and whoever signed the contract. Naming one owner per supplier closes the gap.
 layout: plain
 ---

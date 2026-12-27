@@ -13,9 +13,13 @@ commercial_domain: Finance
 primary_pain: The business never measures how much it costs to receive, capture, match, approve and pay an invoice, so inefficient manual processing stays invisible inside salaries
 primary_cost_mechanism: Labour cost of manual capture, matching and exception handling, unrecorded manager approval time, scaling cost as invoice volumes grow and automation decisions made without a baseline
 sources:
-  - https://www.corpay.com/resources/blog/ap-team-productivity-benchmarks | https://www.corpay.com/resources/blog/ap-team-productivity-benchmarks
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-income-documents | https://learn.microsoft.com/en-us/dynamics365/business-central/across-income-documents
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-ocr-pdf-images-files | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-ocr-pdf-images-files
+  - AP Team Productivity: Benchmarks and How Automation Moves Them | https://www.corpay.com/resources/blog/ap-team-productivity-benchmarks
+  - Incoming Documents - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-income-documents
+  - Use OCR to turn PDF into e-invoices - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-ocr-pdf-images-files
+related:
+  - The Customers Who Cost More Than They Pay: The Hidden Price of Cost-to-Serve | /impact/customers-consume-more-service-than-they-pay-invisible-cost-to-serve-profitability/
+  - One Executive, Every Approval: The Cost of Payment and Purchasing Bottlenecks | /impact/financial-approvals-one-executive-available-payment-purchasing-bottleneck-cost/
+  - Selling Price Set on Yesterday's Cost: The Margin Lost to Weak Product Cost Data | /impact/pricing-decisions-without-accurate-product-cost-data-landed-cost-margin-loss/
 summary: Most businesses know their revenue to the rand but have no idea what it costs to receive, check, approve and pay a single supplier invoice. Without that unit cost, inefficient processing hides inside salaries and grows with every new supplier.
 layout: plain
 ---

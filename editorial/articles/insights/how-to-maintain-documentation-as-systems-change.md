@@ -10,9 +10,13 @@ published_date: 2026-12-27
 updated_date: 2026-12-27
 eyebrow: Process Documentation
 sources:
-  - https://www.writethedocs.org/guide/docs-as-code/ | https://www.writethedocs.org/guide/docs-as-code/
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
+  - Docs as code | https://www.writethedocs.org/guide/docs-as-code/
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+related:
+  - Why Process Documentation Goes Out of Date | /insights/why-process-documentation-goes-out-of-date/
+  - How to Document the Reason Behind a System Decision | /insights/how-to-document-the-reason-behind-a-system-decision/
+  - What a System Runbook Should Contain | /insights/what-a-system-runbook-should-contain/
 summary: Documentation goes stale because updating it is a separate job. Tie updates to the change process, keep pages small and owned, and check them on a schedule so the record matches the system.
 layout: plain
 ---

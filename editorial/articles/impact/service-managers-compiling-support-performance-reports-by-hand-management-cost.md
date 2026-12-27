@@ -13,9 +13,13 @@ commercial_domain: Data and Information
 primary_pain: Service managers spend hours each week exporting and combining helpdesk, call, messaging and survey data into manual performance reports
 primary_cost_mechanism: Senior management time lost to compilation, reduced coaching and supervision, late detection of backlogs and service failures, and decisions based on error-prone manual numbers
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/customer-service-analytics-insights-csh | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/customer-service-analytics-insights-csh
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/agent-dashboard-cs | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/agent-dashboard-cs
-  - https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-subscribe | https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-subscribe
+  - Customer Service dashboards | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/customer-service-analytics-insights-csh
+  - Agent dashboard | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/agent-dashboard-cs
+  - Email Subscriptions for Reports and Dashboards in the Power BI Service - Power BI | https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-subscribe
+related:
+  - Dashboards Nobody Acts On: The Cost of Reporting Without Accountability | /impact/dashboards-full-of-numbers-nobody-acts-on-reporting-without-accountability-cost/
+  - When Reports Do Not Answer the Question: The Cost of Private Analysis Spreadsheets | /impact/employees-private-spreadsheets-official-reports-unanswered-questions-duplicated-reporting-cost/
+  - Month-End Surprises: The Cost of Seeing Performance Only After the Month Closes | /impact/reporting-performance-only-after-month-end-late-problem-discovery-cost/
 summary: Service managers who export helpdesk, call and messaging data into spreadsheets every week lose hours they should spend managing, and see backlogs and failures only after the moment to act has passed.
 layout: plain
 ---

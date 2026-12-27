@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Systems Implementation
 sources:
-  - https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works | https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations
-  - https://agilemanifesto.org/principles.html | https://agilemanifesto.org/principles.html
+  - How the live phase works | https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works
+  - Plan your support operations to provide effective support - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations
+  - Principles behind the Agile Manifesto | https://agilemanifesto.org/principles.html
+related:
+  - What Belongs in an Implementation Plan | /insights/the-parts-of-a-sound-systems-implementation-plan/
+  - Why Training Does Not Fix Bad Configuration | /insights/why-training-does-not-fix-bad-configuration/
+  - Why Big-Bang System Replacements Are Risky | /insights/why-big-bang-system-replacements-are-risky/
 summary: Real use reveals what design workshops missed. Fund and staff an improvement window after go-live so early lessons become fixes, not workarounds.
 layout: plain
 ---

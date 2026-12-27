@@ -15,9 +15,13 @@ human_dividend: Presence and attention: a short channel guide and one home for d
 trade_off: Consolidation disrupts work for a while; some clients insist on their channels; a guide needs everyone to follow it; fewer notifications can mean slower replies.
 epistemic_state: HYPOTHESISED: reasoned from information overload research and data design principles, not from measured tool use in South African firms; the Cape Town agency example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Information_overload | https://en.wikipedia.org/wiki/Information_overload
-  - https://en.wikipedia.org/wiki/Single_source_of_truth | https://en.wikipedia.org/wiki/Single_source_of_truth
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Information overload - Wikipedia | https://en.wikipedia.org/wiki/Information_overload
+  - Single source of truth - Wikipedia | https://en.wikipedia.org/wiki/Single_source_of_truth
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+related:
+  - When Customer History Lets Staff Be Human Again | /moments/when-customer-history-lets-staff-be-human-again/
+  - When screens sit between colleagues who sit together | /moments/when-screens-sit-between-colleagues-who-sit-together/
+  - The Team Ritual That Survives a Good Tool Change | /moments/the-team-ritual-that-survives-a-good-tool-change/
 summary: A chat app for quick questions, another for clients, a project board, shared drives and email on top. Each tool was meant to bring people together. Together they can pull attention apart.
 layout: plain
 ---

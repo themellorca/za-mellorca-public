@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Systems Implementation
 sources:
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_const_orr.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_const_orr.html
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_personnel_capability.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_personnel_capability.html
-  - https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works | https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works
+  - OPS07-BP02 Ensure a consistent review of operational readiness - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_const_orr.html
+  - OPS07-BP01 Ensure personnel capability - Operational Excellence Pillar | https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_personnel_capability.html
+  - How the live phase works | https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works
+related:
+  - How to Handover a Business System Properly | /insights/how-to-handover-a-business-system-properly/
+  - How to Measure System Adoption | /insights/how-to-measure-system-adoption/
+  - How to Measure Whether a New System Is Actually Adopted | /insights/how-to-measure-whether-a-new-system-is-actually-adopted/
 summary: Eight signs that a system has truly changed hands, with a test for each, plus warning signs that the old owner is still quietly holding things together.
 layout: plain
 ---

@@ -15,9 +15,13 @@ human_dividend: Presence and attention: when information is prepared beforehand 
 trade_off: Preparation takes time and does not help walk-ins; combining records may need software and clean-up; notes written afterwards risk gaps; some customers prefer speed.
 epistemic_state: HYPOTHESISED: reasoned from information overload research, CRM practice and South African consumer law, not from measured attention or outcomes in South African practices; the Rustenburg example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Information_overload | https://en.wikipedia.org/wiki/Information_overload
-  - https://en.wikipedia.org/wiki/Customer_relationship_management | https://en.wikipedia.org/wiki/Customer_relationship_management
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
+  - Information overload - Wikipedia | https://en.wikipedia.org/wiki/Information_overload
+  - Customer relationship management - Wikipedia | https://en.wikipedia.org/wiki/Customer_relationship_management
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+related:
+  - The Front Desk That Has Time to Look Up | /moments/the-front-desk-that-has-time-to-look-up/
+  - Why Field Staff and Office Staff Need One Shared Picture | /moments/why-field-staff-and-office-staff-need-one-shared-picture/
+  - The Mentor Without Time to Mentor | /moments/the-mentor-without-time-to-mentor/
 summary: A customer explains a worry while the person helping them types, searches and switches screens. Both are trying. Why full attention during the conversation itself is rare, and how to give staff the room for it.
 layout: plain
 ---

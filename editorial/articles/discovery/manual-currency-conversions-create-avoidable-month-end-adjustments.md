@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial manager or financial controller
 budget_owner: CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-update-currencies | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-update-currencies
-  - https://www.ifrs.org/issued-standards/list-of-standards/ias-21-the-effects-of-changes-in-foreign-exchange-rates/ | https://www.ifrs.org/issued-standards/list-of-standards/ias-21-the-effects-of-changes-in-foreign-exchange-rates/
+  - Update currency exchange rates - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-update-currencies
+  - IFRS - IAS 21 The Effects of Changes in Foreign Exchange Rates | https://www.ifrs.org/issued-standards/list-of-standards/ias-21-the-effects-of-changes-in-foreign-exchange-rates/
+related:
+  - Month-end close depends on dozens of manual spreadsheet reconciliations | /discovery/month-end-close-depends-on-manual-spreadsheet-reconciliations/
+  - Month-end close tasks that live in personal checklists | /discovery/close-tasks-tracked-in-personal-checklists/
+  - Fixed-asset purchases that never flow from procurement to the register | /discovery/fixed-asset-additions-that-never-flow-from-procurement-to-the-asset-register/
 summary: Foreign invoices converted to rand in a spreadsheet leave the ledger unable to revalue balances or explain exchange differences. How to set up currencies, rates and revaluation properly.
 layout: plain
 ---

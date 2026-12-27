@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Systems Implementation
 sources:
-  - https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution-implementation-lifecycle | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution-implementation-lifecycle
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations
+  - How to set performance metrics for your service | https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+  - Base the implementation lifecycle on processes - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/process-focused-solution-implementation-lifecycle
+  - Plan your support operations to provide effective support - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations
+related:
+  - How to Measure System Adoption | /insights/how-to-measure-system-adoption/
+  - What to Test Before a New System Goes Live | /insights/what-to-test-before-a-new-system-goes-live/
+  - How to Measure Whether a New System Is Actually Adopted | /insights/how-to-measure-whether-a-new-system-is-actually-adopted/
 summary: A live platform that disappoints usually has fixable causes. Measure the shortfall, find where work stalls and fix the biggest causes before replacing anything.
 layout: plain
 ---

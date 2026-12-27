@@ -15,10 +15,14 @@ human_dividend: Presence and time: when marks are captured once and parent messa
 trade_off: Digital capture needs devices and training; a shared parent channel feels less personal; established teachers may resist a new mark book; some evening work remains part of teaching.
 epistemic_state: HYPOTHESISED: reasoned from workplace health guidance and South African employment law, not from measured teacher workloads; the Polokwane school example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-  - https://www.gov.za/documents/employment-educators-act | https://www.gov.za/documents/employment-educators-act
-  - https://www.gov.za/documents/basic-conditions-employment-act | https://www.gov.za/documents/basic-conditions-employment-act
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Employment of Educators Act 76 of 1998 - South African Government | https://www.gov.za/documents/employment-educators-act
+  - Basic Conditions of Employment Act 75 of 1997 - South African Government | https://www.gov.za/documents/basic-conditions-employment-act
+related:
+  - When Weekend Messages Strain Friendships Outside Work | /moments/when-weekend-messages-strain-friendships-outside-work/
+  - The Team Ritual That Survives a Good Tool Change | /moments/the-team-ritual-that-survives-a-good-tool-change/
+  - The family dinner that competes with a group chat | /moments/the-family-dinner-that-competes-with-a-group-chat/
 summary: Mark capture, attendance returns and parent messages fill the evening hours that used to go into planning tomorrow's lessons. What that swap costs teachers and learners, and what schools can change.
 layout: plain
 ---

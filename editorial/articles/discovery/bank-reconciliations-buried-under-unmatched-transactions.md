@@ -13,9 +13,13 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial manager or financial controller
 budget_owner: CFO or owner-manager
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately | https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-set-up-payment-application-rules | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-set-up-payment-application-rules
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-map-text-recurring-payments-accounts-auto-reconcilliation | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-map-text-recurring-payments-accounts-auto-reconcilliation
+  - Reconcile bank accounts - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately
+  - Rules for automatic application of payments - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-set-up-payment-application-rules
+  - Setting up Text-to-Account mapping for recurring payments - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-map-text-recurring-payments-accounts-auto-reconcilliation
+related:
+  - Reconciliation exceptions that sit unresolved because nobody owns them | /discovery/reconciliation-exceptions-sit-unresolved-because-nobody-owns-them/
+  - When journal entries are prepared in spreadsheets nobody controls | /discovery/when-journal-entries-are-prepared-in-spreadsheets-nobody-controls/
+  - Payment gateway payouts that finance still matches by hand | /discovery/payment-gateway-payouts-that-finance-matches-by-hand/
 summary: As branches, accounts and payment channels multiply, unmatched bank lines end up in a suspense account nobody can explain. How to raise the automatic match rate and control what is left.
 layout: plain
 ---

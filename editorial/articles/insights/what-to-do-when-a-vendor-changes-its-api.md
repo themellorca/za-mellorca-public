@@ -10,10 +10,14 @@ published_date: 2026-12-27
 updated_date: 2026-12-27
 eyebrow: Systems Integration
 sources:
-  - https://docs.github.com/en/rest/about-the-rest-api/api-versions | https://docs.github.com/en/rest/about-the-rest-api/api-versions
-  - https://learn.microsoft.com/en-us/graph/versioning-and-support | https://learn.microsoft.com/en-us/graph/versioning-and-support
-  - https://docs.stripe.com/upgrades | https://docs.stripe.com/upgrades
-  - https://docs.stripe.com/api/versioning | https://docs.stripe.com/api/versioning
+  - API Versions - GitHub Docs | https://docs.github.com/en/rest/about-the-rest-api/api-versions
+  - Versioning, support, and breaking change policies for Microsoft Graph - Microsoft Graph | https://learn.microsoft.com/en-us/graph/versioning-and-support
+  - Upgrade your integration | https://docs.stripe.com/upgrades
+  - Versioning - Stripe API Reference | https://docs.stripe.com/api/versioning
+related:
+  - How to design integrations for change, not just for launch | /insights/how-to-design-integrations-that-survive-supplier-and-business-change/
+  - How to handle failed integrations without losing work | /insights/how-to-handle-failed-integrations-without-losing-the-work-in-flight/
+  - How to Review External Platform Changes Before They Break Workflows | /insights/how-to-review-external-platform-changes-before-they-break-workflows/
 summary: An API change notice is a deadline, not a crisis, if you handle it in order: understand the change, find what uses it, test in a sandbox, run old and new side by side, then cut over.
 layout: plain
 ---

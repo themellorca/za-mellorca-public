@@ -13,8 +13,12 @@ commercial_domain: Finance
 primary_pain: Finance is run as a record-keeping function focused on accurate books and month-end reports, so operational problems are visible in the data but reported weeks after they could have been stopped
 primary_cost_mechanism: Margin erosion that runs for weeks, budget overspending found after it is committed, credit losses on customers who should have been stopped and pricing, stock and investment decisions made on stale figures
 sources:
-  - https://www.icaew.com/insights/viewpoints-on-the-news/2024/feb-2024/cfo-confidence-in-cashflow-data-remains-low | https://www.icaew.com/insights/viewpoints-on-the-news/2024/feb-2024/cfo-confidence-in-cashflow-data-remains-low
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-powerbi-app | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-powerbi-app
+  - CFO confidence in cash-flow data remains low | https://www.icaew.com/insights/viewpoints-on-the-news/2024/feb-2024/cfo-confidence-in-cashflow-data-remains-low
+  - Finance Power BI app - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-powerbi-app
+related:
+  - Profit You See Weeks Too Late: When Finance and Operations Data Live Apart | /impact/finance-data-separated-from-operational-data-profit-understood-too-late-cost/
+  - Cash Trouble You See Too Late: What Delayed Warning Costs | /impact/not-seeing-cash-flow-problems-until-urgent-cost-of-delayed-financial-warning/
+  - Reconciling Bank Accounts by Hand: The Labour Cost of Matchable Lines | /impact/bank-accounts-reconciled-by-hand-matchable-transactions-finance-labour-cost/
 summary: A finance team can produce flawless accounts and still tell the business about a loss-making product or overspent budget weeks after it could have been stopped. The gap is not accuracy but timing and ownership.
 layout: plain
 ---

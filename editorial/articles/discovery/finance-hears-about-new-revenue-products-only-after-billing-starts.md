@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial manager or financial controller
 budget_owner: CFO
 sources:
-  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/revenue-recognition-so-basics | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/revenue-recognition-so-basics
+  - IFRS - IFRS 15 Revenue from Contracts with Customers | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - Revenue recognition on sales orders - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/revenue-recognition-so-basics
+related:
+  - When group companies define the same report lines differently | /discovery/entity-reporting-definitions-differ-between-group-companies/
+  - Fixed-asset purchases that never flow from procurement to the register | /discovery/fixed-asset-additions-that-never-flow-from-procurement-to-the-asset-register/
+  - Journal approvals in one place, supporting evidence somewhere else | /discovery/journal-supporting-evidence-stored-separately-from-approvals/
 summary: New bundles and service plans reach the ledger before anyone decides how their revenue is recognised, coded or taxed. How a short finance gate in the launch process prevents the rework.
 layout: plain
 ---

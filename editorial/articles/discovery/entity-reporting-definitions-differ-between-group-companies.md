@@ -13,9 +13,13 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Group financial manager or group financial controller
 budget_owner: CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/plan-local-chart-of-accounts | https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/plan-local-chart-of-accounts
-  - https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/consolidation-account-groups-consolidation-accounts | https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/consolidation-account-groups-consolidation-accounts
-  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-10-consolidated-financial-statements/ | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-10-consolidated-financial-statements/
+  - Plan your local chart of accounts - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/plan-local-chart-of-accounts
+  - Consolidation account groups and additional consolidation accounts - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/consolidation-account-groups-consolidation-accounts
+  - IFRS - IFRS 10 Consolidated Financial Statements | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-10-consolidated-financial-statements/
+related:
+  - When each system maps the chart of accounts differently | /discovery/chart-of-account-mappings-differ-across-source-systems/
+  - Several finance analysts export and reshape the same ledger data every month | /discovery/finance-analysts-export-and-transform-the-same-data-separately/
+  - Month-end close depends on dozens of manual spreadsheet reconciliations | /discovery/month-end-close-depends-on-manual-spreadsheet-reconciliations/
 summary: Margin, revenue and headcount mean something different in every subsidiary, so group packs need days of manual adjustment. How to write a reporting dictionary and map each ledger to it.
 layout: plain
 ---

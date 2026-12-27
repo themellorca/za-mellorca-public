@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Systems Implementation
 sources:
-  - https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/ | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
-  - https://popia.co.za/section-20-information-processed-by-operator-or-person-acting-under-authority/ | https://popia.co.za/section-20-information-processed-by-operator-or-person-acting-under-authority/
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
+  - Section 21 Security measures regarding information processed by operator - POPIA | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
+  - Section 20 Information processed by operator or person acting under authority - POPIA | https://popia.co.za/section-20-information-processed-by-operator-or-person-acting-under-authority/
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+related:
+  - How to scope a systems implementation properly | /insights/how-to-scope-a-systems-implementation-properly-before-you-sign/
+  - What Belongs in an Implementation Plan | /insights/the-parts-of-a-sound-systems-implementation-plan/
+  - How to Prevent Requirements From Growing Without Control | /insights/how-to-prevent-requirements-from-growing-without-control/
 summary: A checklist of the sections a managed operations contract needs: named scope, responsibilities, measurable service levels, change control, credential ownership, POPIA operator terms and a clean exit.
 layout: plain
 ---

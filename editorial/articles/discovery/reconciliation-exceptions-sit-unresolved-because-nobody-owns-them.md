@@ -13,8 +13,12 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Finance manager or financial controller
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-set-up-payment-application-rules | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-set-up-payment-application-rules
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application
+  - Rules for automatic application of payments - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-set-up-payment-application-rules
+  - Reconcile payments using automatic application - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-reconcile-payments-auto-application
+related:
+  - Bank reconciliations buried under hundreds of unmatched transactions | /discovery/bank-reconciliations-buried-under-unmatched-transactions/
+  - Month-end close tasks that live in personal checklists | /discovery/close-tasks-tracked-in-personal-checklists/
+  - Accrual inputs arrive in a different format from every department | /discovery/accrual-inputs-arrive-in-a-different-format-from-every-department/
 summary: Unmatched bank lines and suspense balances roll from month to month because no one is assigned to clear them. How to give every exception a type, an owner and an age limit.
 layout: plain
 ---

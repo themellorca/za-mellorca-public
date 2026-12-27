@@ -13,9 +13,13 @@ problem_domain: Finance Close & Reconciliation
 problem_owner: Financial controller or financial manager
 budget_owner: CFO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/fixed-assets/acquire-assets-procurement | https://learn.microsoft.com/en-us/dynamics365/finance/fixed-assets/acquire-assets-procurement
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/fa-how-acquire | https://learn.microsoft.com/en-us/dynamics365/business-central/fa-how-acquire
+  - Acquire assets through procurement - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/fixed-assets/acquire-assets-procurement
+  - Acquire fixed assets - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/fa-how-acquire
   - https://www.sars.gov.za/lapd-intr-in-2012-47-wear-and-tear-depreciation-allowance | https://www.sars.gov.za/lapd-intr-in-2012-47-wear-and-tear-depreciation-allowance
+related:
+  - Manual currency conversions that create avoidable month-end adjustments | /discovery/manual-currency-conversions-create-avoidable-month-end-adjustments/
+  - Accrual inputs arrive in a different format from every department | /discovery/accrual-inputs-arrive-in-a-different-format-from-every-department/
+  - Finance waits for operational teams to email the final numbers | /discovery/finance-waits-for-operations-to-email-the-final-numbers/
 summary: Assets bought through purchasing reach the register months later, rebuilt from invoices and guesses. How to flag assets on the request and let the order create the asset record.
 layout: plain
 ---

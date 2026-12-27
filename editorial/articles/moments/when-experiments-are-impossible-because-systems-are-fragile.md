@@ -15,8 +15,12 @@ human_dividend: Optionality: a safe copy to test in, checked backups and an agre
 trade_off: Test environments cost money and setup time and can drift from the live system; some experiments will still fail; more freedom to change needs clear limits and someone accountable; not every idea is worth testing.
 epistemic_state: HYPOTHESISED: reasoned from published reliability engineering practice and vendor documentation on environments, not from measured outcomes in South African small businesses; the worked example is illustrative.
 sources:
-  - https://sre.google/sre-book/embracing-risk/ | https://sre.google/sre-book/embracing-risk/
-  - https://learn.microsoft.com/en-us/power-platform/admin/environments-overview | https://learn.microsoft.com/en-us/power-platform/admin/environments-overview
+  - Google SRE - Embracing risk and reliability engineering book | https://sre.google/sre-book/embracing-risk/
+  - Power Platform environments overview - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/environments-overview
+related:
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
+  - When Curiosity Is Squeezed Out by Busywork | /moments/when-curiosity-is-squeezed-out-by-busywork/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
 summary: If one wrong click could break invoicing for a week, nobody tries anything new. How a safe place to test, reliable backups and a modest tolerance for failure give small teams room to learn.
 layout: plain
 ---

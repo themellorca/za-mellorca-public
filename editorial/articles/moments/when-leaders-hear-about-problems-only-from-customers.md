@@ -15,10 +15,14 @@ human_dividend: Predictability: a simple route for frontline observations and a 
 trade_off: A visible issues log can feel like a record of blame; reviews take time; leaders hear more bad news and must respond calmly; not every report warrants action.
 epistemic_state: HYPOTHESISED: reasoned from research concepts on speaking up and workplace support guidance, not from measured reporting behaviour in South African businesses; the Pietermaritzburg example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Shooting_the_messenger | https://en.wikipedia.org/wiki/Shooting_the_messenger
-  - https://en.wikipedia.org/wiki/Psychological_safety | https://en.wikipedia.org/wiki/Psychological_safety
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
+  - Shooting the messenger - Wikipedia | https://en.wikipedia.org/wiki/Shooting_the_messenger
+  - Psychological safety - Wikipedia | https://en.wikipedia.org/wiki/Psychological_safety
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+related:
+  - The Owner Who Knows Every Customer but Can't Scale That Knowledge | /moments/the-owner-who-knows-every-customer-but-cant-scale-that-knowledge/
+  - Why Field Staff and Office Staff Need One Shared Picture | /moments/why-field-staff-and-office-staff-need-one-shared-picture/
+  - Why Celebrating Wins Requires Seeing Them | /moments/why-celebrating-wins-requires-seeing-them/
 summary: If the first warning of a late delivery or a faulty batch comes from an angry customer, the business has an information problem as well as a service one. Why bad news travels outward first, and how to bring it inside.
 layout: plain
 ---

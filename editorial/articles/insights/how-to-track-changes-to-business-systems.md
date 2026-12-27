@@ -10,10 +10,14 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Change Management
 sources:
-  - https://csrc.nist.gov/pubs/sp/800/128/upd1/final | https://csrc.nist.gov/pubs/sp/800/128/upd1/final
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center | https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center
-  - https://help.zapier.com/hc/en-us/articles/8496291148685-View-and-manage-your-Zap-history | https://help.zapier.com/hc/en-us/articles/8496291148685-View-and-manage-your-Zap-history
+  - SP 800-128, Guide for Security-Focused Configuration Management of Information Systems - CSRC | https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Prepare for Microsoft 365 updates with Message center | https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center
+  - View and manage your Zap history | https://help.zapier.com/hc/en-us/articles/8496291148685-View-and-manage-your-Zap-history
+related:
+  - How Documentation Reduces Change Risk | /insights/how-documentation-reduces-change-risk/
+  - How to Manage Small System Changes Without Creating Chaos | /insights/how-to-manage-small-system-changes-without-creating-chaos/
+  - How to Prepare a Team for a New Operating System | /insights/how-to-prepare-a-team-for-a-new-operating-system/
 summary: When something breaks, the first useful question is what changed. A lightweight change log, a few rules about who records what, and how to capture vendor and configuration changes too.
 layout: plain
 ---

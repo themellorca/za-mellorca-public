@@ -10,10 +10,14 @@ published_date: 2026-12-27
 updated_date: 2026-12-27
 eyebrow: Reporting and Decision-Making
 sources:
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://dora.dev/guides/dora-metrics/ | https://dora.dev/guides/dora-metrics/
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - DORA - DORA’s software delivery performance metrics | https://dora.dev/guides/dora-metrics/
+related:
+  - How to Design Leading Indicators Instead of Only Lagging Reports | /insights/how-to-design-leading-indicators-instead-of-only-lagging-reports/
+  - How to Turn Operational Data Into Management Decisions | /insights/how-to-turn-operational-data-into-management-decisions/
+  - Why Exception Reporting Is Often More Useful Than Another Dashboard | /insights/why-exception-reporting-is-often-more-useful-than-another-dashboard/
 summary: A short set of measures that tells you whether your systems and automations are doing their job: outcomes delivered, failures and how fast they are caught, time spent firefighting, and how safely things change.
 layout: plain
 ---

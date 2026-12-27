@@ -15,8 +15,12 @@ human_dividend: Time: stage-by-stage updates and visible job status remove most 
 trade_off: Automated messages can feel impersonal or mistimed; contact details are personal information to protect; accurate status needs workshop updates; some customers still want to talk.
 epistemic_state: HYPOTHESISED: reasoned from customer relationship management practice and the stated aims of the Consumer Protection Act, not from measured call volumes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Customer_relationship_management | https://en.wikipedia.org/wiki/Customer_relationship_management
-  - https://www.gov.za/documents/consumer-protection-act | https://www.gov.za/documents/consumer-protection-act
+  - Customer relationship management - Wikipedia | https://en.wikipedia.org/wiki/Customer_relationship_management
+  - Consumer Protection Act 68 of 2008 - South African Government | https://www.gov.za/documents/consumer-protection-act
+related:
+  - Why Field Staff and Office Staff Need One Shared Picture | /moments/why-field-staff-and-office-staff-need-one-shared-picture/
+  - Why Connection Needs Unhurried Time | /moments/why-connection-needs-unhurried-time/
+  - The team that only talks when something breaks | /moments/the-team-that-only-talks-when-something-breaks/
 summary: Is my order ready? Did you get my payment? When customers have to phone to find out what a business already knows, both sides lose time. Why these calls happen, and how proactive updates make them rare.
 layout: plain
 ---

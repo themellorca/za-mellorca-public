@@ -13,9 +13,13 @@ problem_domain: Knowledge & Document Operations
 problem_owner: Operations manager or information management lead
 budget_owner: COO or CIO
 sources:
-  - https://learn.microsoft.com/en-us/purview/event-driven-retention | https://learn.microsoft.com/en-us/purview/event-driven-retention
-  - https://learn.microsoft.com/en-us/purview/retention | https://learn.microsoft.com/en-us/purview/retention
+  - Start retention when an event occurs | https://learn.microsoft.com/en-us/purview/event-driven-retention
+  - Learn about retention policies & labels to retain or delete | https://learn.microsoft.com/en-us/purview/retention
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf
+related:
+  - Operational knowledge kept in personal folders | /discovery/operational-knowledge-kept-in-personal-folders/
+  - Shared drives still mirror the organisation chart from years ago | /discovery/shared-drives-still-mirror-the-old-organisation-chart/
+  - Why teams recreate documents that already exist somewhere in the business | /discovery/why-teams-recreate-documents-that-already-exist-somewhere-in-the-business/
 summary: Closed projects leave folders, chat channels and personal data behind for years. How to set a retention clock that starts when a project ends, not when a file was created.
 layout: plain
 ---

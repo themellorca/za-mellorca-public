@@ -14,8 +14,12 @@ observable_condition: Security monitoring and provider reports cover user sign-i
 primary_identification: Integration visibility gap: monitoring was scoped for people and devices before integrations multiplied, so connected apps, API keys and service accounts operate outside inventory and oversight.
 commercial_value_dimensions: Data exposure, incident response time, governance accuracy, resilience and reputational risk
 sources:
-  - https://api-security.owasp.org/editions/2023/en/0xa9-improper-inventory-management | https://api-security.owasp.org/editions/2023/en/0xa9-improper-inventory-management
-  - https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins | https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins
+  - API9:2023 Improper Inventory Management - OWASP API Security Top 10 | https://api-security.owasp.org/editions/2023/en/0xa9-improper-inventory-management
+  - Sign-in logs in Microsoft Entra ID - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins
+related:
+  - Why AI adoption creates a new access-control problem | /patterns/why-ai-adoption-creates-a-new-access-control-problem/
+  - Why do former employees still have access? | /patterns/why-do-former-employees-still-have-access/
+  - When Operational Workarounds Create Security Exposure | /patterns/when-operational-workarounds-create-security-exposure/
 summary: Sign-ins, email and laptops are watched closely, but connected apps, API keys and service accounts moving data between systems sit outside the monitoring, so misuse can go unseen.
 layout: plain
 ---

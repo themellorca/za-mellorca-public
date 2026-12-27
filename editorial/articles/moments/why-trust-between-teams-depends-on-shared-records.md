@@ -15,9 +15,13 @@ human_dividend: Presence and predictability: one shared order record with histor
 trade_off: Shared records need discipline from both teams; visible history can feel like surveillance; teams may resist giving up their own spreadsheets; deeper disagreements about priorities remain.
 epistemic_state: HYPOTHESISED: reasoned from workplace relationship guidance, knowledge-sharing research summaries and incident review practice, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Knowledge_transfer | https://en.wikipedia.org/wiki/Knowledge_transfer
-  - https://www.hse.gov.uk/stress/standards/relationships.htm | https://www.hse.gov.uk/stress/standards/relationships.htm
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
+  - Knowledge transfer - Wikipedia | https://en.wikipedia.org/wiki/Knowledge_transfer
+  - Management Standards - Relationships - HSE | https://www.hse.gov.uk/stress/standards/relationships.htm
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+related:
+  - Why Field Staff and Office Staff Need One Shared Picture | /moments/why-field-staff-and-office-staff-need-one-shared-picture/
+  - When Remote Work Means Missing the Quiet Conversations | /moments/when-remote-work-means-missing-the-quiet-conversations/
+  - Why Shared Truth Reduces Workplace Conflict | /moments/why-shared-truth-reduces-workplace-conflict/
 summary: Sales says the order was confirmed, production says it never arrived, and both have the email to prove it. When teams keep separate records, trust wears thin. How a shared record turns arguments into fixes.
 layout: plain
 ---

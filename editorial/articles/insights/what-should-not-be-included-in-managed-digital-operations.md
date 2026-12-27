@@ -10,9 +10,13 @@ published_date: 2026-12-26
 updated_date: 2026-12-26
 eyebrow: Digital Operations
 sources:
-  - https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility | https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility
-  - https://popia.co.za/section-8-responsible-party-to-ensure-conditions-for-lawful-processing/ | https://popia.co.za/section-8-responsible-party-to-ensure-conditions-for-lawful-processing/
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations
+  - Shared responsibility in the cloud - Microsoft Azure | https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility
+  - Section 8 Responsible party to ensure conditions for lawful processing - POPIA | https://popia.co.za/section-8-responsible-party-to-ensure-conditions-for-lawful-processing/
+  - Plan your support operations to provide effective support - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support-operations
+related:
+  - Why technology implementations fail after go-live | /insights/why-technology-implementations-fail-after-go-live/
+  - What a digital systems audit should actually tell you | /insights/what-a-digital-systems-audit-should-actually-tell-you/
+  - Why business systems need ongoing stewardship | /insights/why-business-systems-need-ongoing-stewardship/
 summary: Ownership, POPIA accountability, process decisions, vendor platforms, device support and new projects belong outside a managed operations fee.
 layout: plain
 ---

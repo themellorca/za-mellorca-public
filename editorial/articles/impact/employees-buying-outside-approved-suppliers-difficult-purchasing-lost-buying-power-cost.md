@@ -13,8 +13,12 @@ commercial_domain: Operations
 primary_pain: Employees buy from unapproved suppliers because the approved purchasing route is slow and difficult
 primary_cost_mechanism: Prices paid above negotiated terms, lost volume discounts and rebates, extra processing of many small supplier transactions, and quality, safety and VAT risk from ad hoc purchases
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchase-price-discount-payment-agreements | https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchase-price-discount-payment-agreements
+  - Procurement catalogs overview - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-catalogs
+  - Record special purchase prices and discounts - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchase-price-discount-payment-agreements
+related:
+  - Growth on Unconnected Systems: Why Integration Problems Get Pricier With Scale | /impact/business-growth-on-systems-not-designed-to-work-together-integration-scaling-cost/
+  - New Branches, Old Habits: The Cost of Copying Inconsistent Processes as You Expand | /impact/opening-new-branches-copying-inconsistent-processes-scaling-bad-operations-cost/
+  - Growth That Adds Admin Faster Than Output: The Margin Cost of Complexity | /impact/business-growth-administration-outpacing-productive-capacity-margin-cost/
 summary: When ordering from approved suppliers takes forms, quotes and waiting, staff buy wherever is quickest. Spending scatters across dozens of vendors, negotiated discounts go unused and the business loses the volume that gave it bargaining power.
 layout: plain
 ---

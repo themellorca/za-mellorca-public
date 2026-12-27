@@ -13,8 +13,12 @@ commercial_domain: Finance
 primary_pain: Financial and operational data are held in separate systems with no shared references, so profit by job, site or product line is understood only after the fact
 primary_cost_mechanism: Losses on unprofitable work repeated for months, under-priced new work, senior time spent reconstructing profitability by hand and delayed decisions to reprice, re-staff or exit
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-dimensions | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-dimensions
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/bi-how-analyze-data-dimension | https://learn.microsoft.com/en-us/dynamics365/business-central/bi-how-analyze-data-dimension
+  - Work with dimensions to track and analyze data - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-dimensions
+  - Analyze data by dimensions - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/bi-how-analyze-data-dimension
+related:
+  - Books Balanced, Problem Missed: The Cost of Finance That Only Keeps Records | /impact/finance-record-keeping-not-operational-control-delayed-insight-cost/
+  - Cash Trouble You See Too Late: What Delayed Warning Costs | /impact/not-seeing-cash-flow-problems-until-urgent-cost-of-delayed-financial-warning/
+  - Selling Price Set on Yesterday's Cost: The Margin Lost to Weak Product Cost Data | /impact/pricing-decisions-without-accurate-product-cost-data-landed-cost-margin-loss/
 summary: When the accounting system knows totals and the operational systems know jobs, routes and sites, nobody can see which work makes money until weeks after it is done. By then the loss-making work has already been repeated.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Knowledge & Document Operations
 problem_owner: Operations manager or customer operations lead
 budget_owner: COO or CIO
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/admin/manage-documents-using-sharepoint | https://learn.microsoft.com/en-us/power-platform/admin/manage-documents-using-sharepoint
-  - https://learn.microsoft.com/en-us/power-platform/admin/set-up-dynamics-365-online-to-use-sharepoint-online | https://learn.microsoft.com/en-us/power-platform/admin/set-up-dynamics-365-online-to-use-sharepoint-online
+  - Use SharePoint and Dynamics 365 apps to manage your documents - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/manage-documents-using-sharepoint
+  - Set up customer engagement apps to use SharePoint Online - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/set-up-dynamics-365-online-to-use-sharepoint-online
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf
+related:
+  - Staff cannot tell which version of a procedure is current | /discovery/employees-cannot-tell-which-version-of-a-procedure-is-current/
+  - Why teams recreate documents that already exist somewhere in the business | /discovery/why-teams-recreate-documents-that-already-exist-somewhere-in-the-business/
+  - Project documents that are kept long after anyone needs them | /discovery/project-documents-kept-long-after-anyone-needs-them/
 summary: Signed quotes, ID copies and site reports sit in drives and inboxes while the CRM holds the account. Why the split costs time and compliance, and how to link documents to the record.
 layout: plain
 ---

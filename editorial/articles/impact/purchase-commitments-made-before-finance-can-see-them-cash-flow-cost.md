@@ -13,8 +13,12 @@ commercial_domain: Finance
 primary_pain: Purchase commitments are made by phone, email or on site and finance sees them only when supplier invoices arrive
 primary_cost_mechanism: Unplanned overdraft and bridging costs, lost settlement discounts and late-payment penalties, investment decisions made on an incomplete cash picture and budget overruns discovered after the money is committed
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration | https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-analyze-cash-flow | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-analyze-cash-flow
+  - Budget control overview - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration
+  - Analyze cash flows - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-analyze-cash-flow
+related:
+  - Fixing Mistakes Made Elsewhere: The Finance Cost of Credit Notes and Corrections | /impact/credit-notes-billing-corrections-upstream-errors-finance-time-cost/
+  - Recurring Charges Nobody Reviews: The Cost of Passive Business Spending | /impact/recurring-supplier-charges-debit-orders-subscriptions-not-reviewed-passive-expenditure-cost/
+  - Cash Trouble You See Too Late: What Delayed Warning Costs | /impact/not-seeing-cash-flow-problems-until-urgent-cost-of-delayed-financial-warning/
 summary: Orders placed by phone, quotes accepted by email and subcontractors instructed on site all commit cash long before an invoice arrives. When finance learns about them only at invoice stage, the cash-flow forecast is wrong exactly when it matters.
 layout: plain
 ---

@@ -13,8 +13,12 @@ commercial_domain: Customer Service
 primary_pain: Customer service technology is budgeted and judged only as an overhead to minimise, never as a system that keeps customers
 primary_cost_mechanism: Lost contract and repeat-order revenue, the sales cost of replacing lost customers, repeat contacts and return visits caused by missing service history, and senior time spent rescuing relationships
 sources:
-  - https://www.bain.com/insights/prescription-for-cutting-costs-bain-brief/ | https://www.bain.com/insights/prescription-for-cutting-costs-bain-brief/
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/summary-dashboard-cs | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/summary-dashboard-cs
+  - Prescription for Cutting Costs | https://www.bain.com/insights/prescription-for-cutting-costs-bain-brief/
+  - Summary dashboard | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/summary-dashboard-cs
+related:
+  - Closed Is Not Resolved: The Cost of Measuring Ticket Closure Instead of Outcomes | /impact/service-metrics-ticket-closure-not-actual-resolution-wrong-outcome-cost/
+  - Phone calls recorded on notepads: The cost of incomplete customer records | /impact/phone-call-notes-not-recorded-in-shared-system-cost/
+  - What Sales Promised: The Cost of Support Working Blind | /impact/support-cannot-see-sales-promises-handover-gaps-service-failure-cost/
 summary: When service systems are budgeted only as overhead to be minimised, businesses cut the tools that keep customers and then pay for it in lost accounts, repeat contacts and expensive replacement sales.
 layout: plain
 ---
