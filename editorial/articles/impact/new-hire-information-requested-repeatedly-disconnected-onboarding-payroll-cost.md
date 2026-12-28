@@ -13,8 +13,12 @@ commercial_domain: Human Resources
 primary_pain: New employees give the same personal, tax, banking and emergency details separately to recruitment, HR, payroll, IT and site offices
 primary_cost_mechanism: Paid new-hire and administrative time spent repeating and recapturing data, errors that delay first salaries and benefits, slower day-one productivity and privacy exposure from multiple copies of personal information
 sources:
-  - https://www.acts.co.za/protection-of-personal-information-/10__minimality | https://www.acts.co.za/protection-of-personal-information-/10__minimality
-  - https://learn.microsoft.com/en-us/entra/identity/app-provisioning/what-is-hr-driven-provisioning | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/what-is-hr-driven-provisioning
+  - Protection of Personal Information Act, 2013 (Act No. 4 of 2013) - 10. Minimality - Acts Online | https://www.acts.co.za/protection-of-personal-information-/10__minimality
+  - What is HR-driven provisioning with Microsoft Entra ID? - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/app-provisioning/what-is-hr-driven-provisioning
+related:
+  - Three Systems, One Employee: The Cost of Records That Disagree | /impact/employee-records-held-separately-payroll-hr-access-inconsistent-record-cost/
+  - Typing the Same Employment Letter Again: The Payroll Cost of Manual HR Documents | /impact/hr-manually-producing-standard-employment-letters-documents-payroll-cost/
+  - Forty HR Questions a Day: The Payroll Cost of Policies Employees Cannot Reach | /impact/routine-employee-questions-consuming-hr-time-inaccessible-policies-self-service-payroll-cost/
 summary: A new employee gives their ID number, bank details and address to the recruiter, then to HR, then to payroll, then again to IT and the site office. Each request costs paid time, introduces errors and tells the new starter that the business does not talk to itself.
 layout: plain
 ---

@@ -15,8 +15,12 @@ human_dividend: Predictability: involvement, task maps and planned slower weeks 
 trade_off: More time and possible go-live delay; reduced workload has a cost; some will still prefer the old system; task maps need maintaining.
 epistemic_state: HYPOTHESISED: reasoned from workplace change guidance and technology acceptance research, not from measured migration outcomes in South African businesses; the distributor example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/change.htm | https://www.hse.gov.uk/stress/standards/change.htm
-  - https://en.wikipedia.org/wiki/Technology_acceptance_model | https://en.wikipedia.org/wiki/Technology_acceptance_model
+  - Management Standards - Change - HSE | https://www.hse.gov.uk/stress/standards/change.htm
+  - Technology acceptance model - Wikipedia | https://en.wikipedia.org/wiki/Technology_acceptance_model
+related:
+  - Why Knowledge Leaves With the Person Who Leaves | /moments/why-knowledge-leaves-with-the-person-who-leaves/
+  - When Upskilling Means Doing Two Jobs at Once | /moments/when-upskilling-means-doing-two-jobs-at-once/
+  - The apprentice who learns workarounds instead of craft | /moments/the-apprentice-who-learns-workarounds-instead-of-craft/
 summary: Years of fluency in the old software vanish on go-live day, and experienced staff suddenly feel like beginners. Why a system change shakes confidence, and how to plan the change so people keep their footing.
 layout: plain
 ---

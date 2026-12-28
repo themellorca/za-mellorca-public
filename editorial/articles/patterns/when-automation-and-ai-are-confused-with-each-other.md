@@ -14,9 +14,13 @@ observable_condition: The business pays for AI tools to perform fixed tasks such
 primary_identification: Confusing automation with AI: processes are not split into fixed steps and judgement steps, so tools are chosen by label rather than by whether the work requires inference.
 commercial_value_dimensions: Cost, customer communication risk, customer experience and process reliability
 sources:
-  - https://oecd.ai/en/ai-principles | https://oecd.ai/en/ai-principles
-  - https://learn.microsoft.com/en-us/power-automate/overview-cloud | https://learn.microsoft.com/en-us/power-automate/overview-cloud
-  - https://learn.microsoft.com/en-us/ai-builder/overview | https://learn.microsoft.com/en-us/ai-builder/overview
+  - AI Principles Overview - OECD.AI | https://oecd.ai/en/ai-principles
+  - Overview of cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+  - Overview of AI Builder | https://learn.microsoft.com/en-us/ai-builder/overview
+related:
+  - When Nobody Knows Who Is Accountable for AI-Executed Work | /patterns/when-nobody-knows-who-is-accountable-for-ai-executed-work/
+  - Why buying AI does not automatically create business value | /patterns/why-buying-ai-does-not-automatically-create-business-value/
+  - The Cost of Giving AI Access Without Observability | /patterns/the-cost-of-giving-ai-access-without-observability/
 summary: Payment reminders written fresh by AI each time, complaints routed by a single keyword rule. Why mixing up fixed rules and judgement adds cost and misroutes work.
 layout: plain
 ---

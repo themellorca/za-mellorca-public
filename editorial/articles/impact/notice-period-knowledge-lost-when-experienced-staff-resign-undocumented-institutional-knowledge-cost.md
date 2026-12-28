@@ -13,8 +13,12 @@ commercial_domain: Business Continuity
 primary_pain: Experienced employees resign with customer context, pricing rules, exceptions and personal tools that were never documented, and the short notice period is spent finishing live work
 primary_cost_mechanism: Slower productivity for replacements, quoting and service errors, hours spent reconstructing lost information, consultancy fees to former staff and customer relationship damage
 sources:
-  - https://www.acts.co.za/basic/bcoe97_37__notice_of_termination_of_employment | https://www.acts.co.za/basic/bcoe97_37__notice_of_termination_of_employment
-  - https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion | https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 37. Notice of termination of employment - Acts Online | https://www.acts.co.za/basic/bcoe97_37__notice_of_termination_of_employment
+  - OneDrive retention and deletion - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion
+related:
+  - How long until we are back? The cost of not knowing your recovery time | /impact/not-knowing-recovery-time-after-major-outage-unplanned-downtime-cost/
+  - Backups That Forget Too Soon: The Cost of Short Retention Periods | /impact/backup-retention-too-short-slowly-discovered-problems-recovery-cost/
+  - Backups in the same place as the data: The risk of losing both | /impact/backups-same-environment-losing-both-copies-risk/
 summary: A resignation gives the business a few weeks to capture years of experience, and most of that time is spent finishing live work. What is not captured shows up later as slow replacements, lost tenders and rework.
 layout: plain
 ---

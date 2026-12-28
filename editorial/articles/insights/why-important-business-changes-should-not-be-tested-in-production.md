@@ -10,9 +10,13 @@ published_date: 2026-12-28
 updated_date: 2026-12-28
 eyebrow: Systems Implementation
 sources:
-  - https://www.gov.uk/service-manual/technology/deploying-software-regularly | https://www.gov.uk/service-manual/technology/deploying-software-regularly
-  - https://sre.google/sre-book/testing-reliability/ | https://sre.google/sre-book/testing-reliability/
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Deploying software regularly | https://www.gov.uk/service-manual/technology/deploying-software-regularly
+  - Google SRE - Stress Testing: Build Confidence in System | https://sre.google/sre-book/testing-reliability/
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - How to Think About Environments, Production and Testing | /insights/how-to-think-about-environments-production-and-testing/
+  - What to Test Before a New System Goes Live | /insights/what-to-test-before-a-new-system-goes-live/
+  - What Belongs in an Implementation Plan | /insights/the-parts-of-a-sound-systems-implementation-plan/
 summary: Trying changes on live systems puts customers, money and data in the blast radius. The specific harms, why the usual shortcuts fail, and safer ways to test on a small-business budget.
 layout: plain
 ---

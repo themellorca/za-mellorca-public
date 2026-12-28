@@ -14,9 +14,13 @@ observable_condition: An AI assistant gives confident answers from old price lis
 primary_identification: AI value bounded by data reach and data fitness: authoritative records are unreachable or unreadable while stale copies are easy to reach, and no one owns which source is authoritative.
 commercial_value_dimensions: Revenue, margin, speed, data protection risk and return on AI investment
 sources:
-  - https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy | https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy
-  - https://learn.microsoft.com/en-us/graph/connecting-external-content-connectors-overview | https://learn.microsoft.com/en-us/graph/connecting-external-content-connectors-overview
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
+  - Data, Privacy, and Security for Microsoft Copilot | https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy
+  - Microsoft 365 Copilot connectors overview | https://learn.microsoft.com/en-us/graph/connecting-external-content-connectors-overview
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+related:
+  - Why AI Cannot Fix Fragmented Systems by Itself | /patterns/why-ai-cannot-fix-fragmented-systems-by-itself/
+  - Why buying AI does not automatically create business value | /patterns/why-buying-ai-does-not-automatically-create-business-value/
+  - The Cost of Giving AI Access Without Observability | /patterns/the-cost-of-giving-ai-access-without-observability/
 summary: An assistant that cannot reach the ERP but can reach an old price list will quote from the price list. Why what AI can see, and how current it is, sets the value it delivers.
 layout: plain
 ---

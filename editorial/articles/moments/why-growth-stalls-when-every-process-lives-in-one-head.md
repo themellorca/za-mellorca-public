@@ -15,9 +15,13 @@ human_dividend: Optionality: once processes live in shared rules, tools and othe
 trade_off: Documentation takes founder time when busiest; nuance can be lost; staff will decide differently; letting go is hard; over-documenting can slow a small firm.
 epistemic_state: HYPOTHESISED: reasoned from established concepts of standard procedures and knowledge transfer and from workplace role guidance, not from measured growth outcomes in South African businesses; the solar installer example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Standard_operating_procedure | https://en.wikipedia.org/wiki/Standard_operating_procedure
-  - https://en.wikipedia.org/wiki/Knowledge_transfer | https://en.wikipedia.org/wiki/Knowledge_transfer
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
+  - Standard operating procedure - Wikipedia | https://en.wikipedia.org/wiki/Standard_operating_procedure
+  - Knowledge transfer - Wikipedia | https://en.wikipedia.org/wiki/Knowledge_transfer
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+related:
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
+  - Why Knowledge Leaves With the Person Who Leaves | /moments/why-knowledge-leaves-with-the-person-who-leaves/
+  - Why Small Businesses Struggle to Grow Their People | /moments/why-small-businesses-struggle-to-grow-their-people/
 summary: The founder knows how to price, schedule, order and fix almost everything, which is exactly why the business cannot get bigger. How undocumented processes cap growth, and how to move them out of one person's memory step by step.
 layout: plain
 ---

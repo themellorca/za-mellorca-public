@@ -14,9 +14,13 @@ observable_condition: AI tools are connected to shared mailboxes, files and cust
 primary_identification: AI access without observability: access is granted for convenience while logging, retention, attribution to individual users and review are never decided, leaving no evidence trail.
 commercial_value_dimensions: Regulatory and data protection risk, investigation cost, customer trust and continuity of AI adoption
 sources:
-  - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
-  - https://learn.microsoft.com/en-us/purview/audit-copilot | https://learn.microsoft.com/en-us/purview/audit-copilot
-  - https://popia.co.za/section-22-notification-of-security-compromises/ | https://popia.co.za/section-22-notification-of-security-compromises/
+  - LLM06:2025 Excessive Agency | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+  - Audit logs for Copilot and AI applications | https://learn.microsoft.com/en-us/purview/audit-copilot
+  - Section 22 Notification of security compromises - POPIA | https://popia.co.za/section-22-notification-of-security-compromises/
+related:
+  - Why AI Value Depends on Data Access and Data Quality | /patterns/why-ai-value-depends-on-data-access-and-data-quality/
+  - Why AI Cannot Fix Fragmented Systems by Itself | /patterns/why-ai-cannot-fix-fragmented-systems-by-itself/
+  - When Automation and AI Are Confused With Each Other | /patterns/when-automation-and-ai-are-confused-with-each-other/
 summary: When an AI tool connected to mailboxes and customer records may have sent the wrong file, missing activity records turn one question into a business-wide unknown.
 layout: plain
 ---

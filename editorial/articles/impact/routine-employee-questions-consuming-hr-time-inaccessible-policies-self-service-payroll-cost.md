@@ -13,9 +13,13 @@ commercial_domain: Human Resources
 primary_pain: HR and payroll staff answer the same leave, pay, benefits and policy questions every day because employees cannot reach the written answers themselves
 primary_cost_mechanism: HR and payroll hours spent repeating answers, interruption errors during payroll and casework, employee time lost waiting for answers, and disputes caused by inconsistent answers
 sources:
-  - https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment | https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment
-  - https://www.acts.co.za/basic/bcoe97_33__information_about_remuneration | https://www.acts.co.za/basic/bcoe97_33__information_about_remuneration
-  - https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-overview | https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-overview
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 29. Written particulars of employment - Acts Online | https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 33. Information about remuneration - Acts Online | https://www.acts.co.za/basic/bcoe97_33__information_about_remuneration
+  - Overview: SharePoint app in Teams - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-overview
+related:
+  - Payroll Changes Sent by WhatsApp and Email: The Cost of Missed and Wrong Pay | /impact/payroll-changes-informal-messages-emails-missed-incorrect-pay-financial-risk/
+  - Employee Files Scattered Across Inboxes: The Compliance Cost of Fragmented Records | /impact/employee-documents-personal-folders-inboxes-fragmented-hr-records-compliance-admin-cost/
+  - Asked for the Same Details Four Times: The Cost of Disconnected New-Hire Onboarding | /impact/new-hire-information-requested-repeatedly-disconnected-onboarding-payroll-cost/
 summary: Leave balances, pay dates, deductions and forms: most HR questions already have written answers employees cannot find. The repeated asking costs HR hours, employees productive time and the business consistency.
 layout: plain
 ---

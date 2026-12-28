@@ -15,8 +15,12 @@ human_dividend: Predictability: a short shared guide on approved tools, forbidde
 trade_off: Rules remove some conveniences; approved tools may cost money; checking feels redundant when tools are usually right; guidance needs regular updating.
 epistemic_state: HYPOTHESISED: reasoned from research summarised on automation bias and from South African privacy law, not from measured AI usage or error rates in South African businesses; the property management example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Automation_bias | https://en.wikipedia.org/wiki/Automation_bias
+  - Automation bias - Wikipedia | https://en.wikipedia.org/wiki/Automation_bias
   - https://inforegulator.org.za/popia/ | https://inforegulator.org.za/popia/
+related:
+  - The Owner Learning to Read Their Own Numbers | /moments/the-owner-learning-to-read-their-own-numbers/
+  - When Feedback Arrives Too Late to Learn From | /moments/when-feedback-arrives-too-late-to-learn-from/
+  - The apprentice who learns workarounds instead of craft | /moments/the-apprentice-who-learns-workarounds-instead-of-craft/
 summary: Staff pick up AI assistants on their own and quickly learn to trust the first answer, paste in client details and skip the checking step. How unguided use builds habits that are hard to undo, and what light guidance looks like.
 layout: plain
 ---

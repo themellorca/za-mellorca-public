@@ -14,8 +14,12 @@ observable_condition: Staff use an AI assistant daily but recheck every output l
 primary_identification: Unverifiable AI output: outputs carry no source trail, acceptance criteria are not written down and review is all-or-nothing rather than targeted at high-risk facts.
 commercial_value_dimensions: Capacity of senior staff, speed, operational risk and return on AI spend
 sources:
-  - https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/groundedness | https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/groundedness
-  - https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
+  - Groundedness detection in Azure AI Content Safety - Azure AI services | https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/groundedness
+  - Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
+related:
+  - When an AI Assistant Saves Time but the Process Still Bottlenecks | /patterns/when-an-ai-assistant-saves-time-but-the-process-still-bottlenecks/
+  - Why AI Value Depends on Data Access and Data Quality | /patterns/why-ai-value-depends-on-data-access-and-data-quality/
+  - Why AI Cannot Fix Fragmented Systems by Itself | /patterns/why-ai-cannot-fix-fragmented-systems-by-itself/
 summary: Staff reread source documents line by line before trusting anything the assistant produced. Why outputs without sources or a definition of correct turn review into a redo.
 layout: plain
 ---

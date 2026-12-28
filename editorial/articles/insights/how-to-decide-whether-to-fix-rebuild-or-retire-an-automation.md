@@ -10,8 +10,12 @@ published_date: 2026-12-28
 updated_date: 2026-12-28
 eyebrow: Automation Governance
 sources:
-  - https://martinfowler.com/bliki/TechnicalDebt.html | https://martinfowler.com/bliki/TechnicalDebt.html
-  - https://www.gov.uk/guidance/integrate-and-adapt-technology | https://www.gov.uk/guidance/integrate-and-adapt-technology
+  - Technical Debt | https://martinfowler.com/bliki/TechnicalDebt.html
+  - Integrate and adapt technology | https://www.gov.uk/guidance/integrate-and-adapt-technology
+related:
+  - How to Prioritise Automation Incidents | /insights/how-to-prioritise-automation-incidents/
+  - What Should Trigger an Operational Alert? | /insights/what-should-trigger-an-operational-alert/
+  - What Audit Trails Should Exist for Automated Decisions | /insights/what-audit-trails-should-exist-for-automated-decisions/
 summary: A troublesome automation has three futures. Weigh what it still delivers, how much it costs to keep alive, how often it must change and whether the process it serves still exists, then choose deliberately.
 layout: plain
 ---

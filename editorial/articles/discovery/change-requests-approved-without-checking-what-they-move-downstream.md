@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: Change board or steering committee, with the PMO lead
 budget_owner: COO or CIO
 sources:
-  - https://support.microsoft.com/en-us/project/link-tasks-in-a-project | https://support.microsoft.com/en-us/project/link-tasks-in-a-project
-  - https://learn.microsoft.com/en-us/azure/devops/boards/plans/track-dependencies | https://learn.microsoft.com/en-us/azure/devops/boards/plans/track-dependencies
+  - Link tasks in a project - Microsoft Support | https://support.microsoft.com/en-us/project/link-tasks-in-a-project
+  - Track dependencies in Delivery Plans - Azure Boards | https://learn.microsoft.com/en-us/azure/devops/boards/plans/track-dependencies
   - https://archive.treasury.gov.za/espf/LinkedDocuments/S7%287.0%29%20SPF%20GPG%20-%20Contract%20Management%20and%20Performance%20Review%20Narrative.pdf | https://archive.treasury.gov.za/espf/LinkedDocuments/S7%287.0%29%20SPF%20GPG%20-%20Contract%20Management%20and%20Performance%20Review%20Narrative.pdf
+related:
+  - Benefits approved in the business case but never measured after launch | /discovery/benefits-approved-in-the-business-case-but-never-measured-after-launch/
+  - Lessons learned that are filed away and never used again | /discovery/lessons-learned-that-are-filed-away-and-never-used-again/
+  - Project dependencies that are discussed every week but owned by nobody | /discovery/project-dependencies-discussed-every-week-but-owned-by-nobody/
 summary: A change request is approved for its own cost and benefit. Nobody checks which later tasks, other projects, reports or integrations depend on the thing being changed, until they break.
 layout: plain
 ---

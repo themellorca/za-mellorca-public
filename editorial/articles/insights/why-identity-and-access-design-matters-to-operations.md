@@ -10,9 +10,13 @@ published_date: 2026-12-28
 updated_date: 2026-12-28
 eyebrow: Systems and Data
 sources:
-  - https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices
-  - https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Best practices for Microsoft Entra roles - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices
+  - Manage emergency access admin accounts - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - How to Eliminate Repeated Data Entry | /insights/how-to-eliminate-repeated-data-entry-one-source-of-truth-per-fact/
+  - How to tell whether you have a people problem or a systems problem | /insights/how-to-tell-whether-you-have-a-people-problem-or-a-systems-problem/
+  - What to decide before configuring a new platform | /insights/what-to-decide-before-configuring-a-new-platform/
 summary: Access design decides whether new staff can start, whether automations survive resignations, whether changes can be traced and whether anyone can recover the system on a bad day.
 layout: plain
 ---

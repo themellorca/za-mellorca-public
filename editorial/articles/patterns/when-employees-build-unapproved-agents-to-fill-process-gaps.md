@@ -14,8 +14,12 @@ observable_condition: Employees build their own flows, bots and AI agents to cov
 primary_identification: Shadow process automation: useful staff builds become process infrastructure with no inventory, owner, service identity, data review or route to official adoption.
 commercial_value_dimensions: Resilience, data protection risk, customer experience and retained improvement value
 sources:
-  - https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention | https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention
-  - https://learn.microsoft.com/en-us/power-platform/guidance/coe/starter-kit | https://learn.microsoft.com/en-us/power-platform/guidance/coe/starter-kit
+  - Data policies - Power Platform | https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention
+  - Microsoft Power Platform Center of Excellence (CoE) Starter Kit transition to Power Platform admin center - Power Platform | https://learn.microsoft.com/en-us/power-platform/guidance/coe/starter-kit
+related:
+  - When an AI Assistant Saves Time but the Process Still Bottlenecks | /patterns/when-an-ai-assistant-saves-time-but-the-process-still-bottlenecks/
+  - When Nobody Knows Who Is Accountable for AI-Executed Work | /patterns/when-nobody-knows-who-is-accountable-for-ai-executed-work/
+  - Why AI Cannot Fix Fragmented Systems by Itself | /patterns/why-ai-cannot-fix-fragmented-systems-by-itself/
 summary: A weekend-built flow or chat agent quietly becomes the way a process runs, until its builder goes on leave. Why staff-built automation needs an inventory and a route to adoption.
 layout: plain
 ---

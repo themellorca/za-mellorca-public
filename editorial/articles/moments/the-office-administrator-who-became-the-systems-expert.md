@@ -15,9 +15,13 @@ human_dividend: Optionality: when informal expertise is named, developed and rew
 trade_off: Higher pay and lost time on original duties; not everyone wants the role; training a backup takes time; a named role can still become a dependency.
 epistemic_state: HYPOTHESISED: reasoned from technology acceptance research, workplace control guidance and South African skills legislation, not from measured outcomes for administrators in South African businesses; the veterinary practice example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Technology_acceptance_model | https://en.wikipedia.org/wiki/Technology_acceptance_model
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
-  - https://www.gov.za/documents/skills-development-act | https://www.gov.za/documents/skills-development-act
+  - Technology acceptance model - Wikipedia | https://en.wikipedia.org/wiki/Technology_acceptance_model
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+  - Skills Development Act 97 of 1998 - South African Government | https://www.gov.za/documents/skills-development-act
+related:
+  - The apprentice who learns workarounds instead of craft | /moments/the-apprentice-who-learns-workarounds-instead-of-craft/
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
 summary: Hired to answer phones and file invoices, now the person everyone asks when the accounting package, the booking tool or the printer misbehaves. How informal expertise grows, why it often goes unrecognised, and how to turn it into a real role.
 layout: plain
 ---

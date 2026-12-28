@@ -13,10 +13,14 @@ commercial_domain: Information Security
 primary_pain: People operations rely on spreadsheets holding ID numbers, bank details, salaries and health information that are copied, emailed and stored on personal devices without access control or change history
 primary_cost_mechanism: Salary fraud through unverified bank detail changes, breach investigation and notification costs, regulatory exposure under POPIA, employee relations damage and time lost reconciling versions
 sources:
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://popia.co.za/section-26-prohibition-on-processing-of-special-personal-information/ | https://popia.co.za/section-26-prohibition-on-processing-of-special-personal-information/
-  - https://popia.co.za/section-22-notification-of-security-compromises/ | https://popia.co.za/section-22-notification-of-security-compromises/
-  - https://learn.microsoft.com/en-us/purview/sensitivity-labels | https://learn.microsoft.com/en-us/purview/sensitivity-labels
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Section 26 Prohibition on processing of special personal information - POPIA | https://popia.co.za/section-26-prohibition-on-processing-of-special-personal-information/
+  - Section 22 Notification of security compromises - POPIA | https://popia.co.za/section-22-notification-of-security-compromises/
+  - Learn about sensitivity labels | https://learn.microsoft.com/en-us/purview/sensitivity-labels
+related:
+  - Old Laptops, Live Data: The Risk of Reusing Devices Without Wiping | /impact/devices-reassigned-disposed-without-wiping-data-security-risk-cost/
+  - Laptops Secured, Phones Ignored: The Risk of Incomplete Device Security | /impact/mobile-phones-tablets-unprotected-work-devices-incomplete-device-security-financial-risk/
+  - Remote Access Without Strong Controls: The Risk of Exposing Internal Systems | /impact/remote-access-tools-without-strong-security-controls-exposed-internal-systems-financial-risk/
 summary: The staff master spreadsheet often holds ID numbers, bank accounts, salaries and health notes, copied to laptops and inboxes with no access control. Under POPIA that makes one file a significant financial and privacy exposure.
 layout: plain
 ---

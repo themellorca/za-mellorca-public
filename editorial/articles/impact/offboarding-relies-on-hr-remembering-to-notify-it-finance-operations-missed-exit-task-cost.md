@@ -13,9 +13,13 @@ commercial_domain: Human Resources
 primary_pain: Exit tasks in payroll, IT, finance and operations happen only if HR remembers to tell each department about a leaver
 primary_cost_mechanism: Salary paid after the last working day, cards, contracts and licences left running, access left open, unassigned approvals and customer handovers, final pay errors and HR time spent chasing
 sources:
-  - https://www.acts.co.za/basic/bcoe97_40__payments_on_termination | https://www.acts.co.za/basic/bcoe97_40__payments_on_termination
-  - https://www.acts.co.za/basic/bcoe97_42__certificate_of_service | https://www.acts.co.za/basic/bcoe97_42__certificate_of_service
-  - https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 40. Payments on termination - Acts Online | https://www.acts.co.za/basic/bcoe97_40__payments_on_termination
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 42. Certificate of service - Acts Online | https://www.acts.co.za/basic/bcoe97_42__certificate_of_service
+  - What are lifecycle workflows? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+related:
+  - Did Everyone Sign the Policy? The Cost of Chasing Mandatory Employee Tasks by Hand | /impact/managers-not-knowing-mandatory-employee-tasks-completed-manual-compliance-chasing-cost/
+  - Payroll Changes Sent by WhatsApp and Email: The Cost of Missed and Wrong Pay | /impact/payroll-changes-informal-messages-emails-missed-incorrect-pay-financial-risk/
+  - Asked for the Same Details Four Times: The Cost of Disconnected New-Hire Onboarding | /impact/new-hire-information-requested-repeatedly-disconnected-onboarding-payroll-cost/
 summary: When the only trigger for exit tasks is HR sending a few emails, payroll keeps paying, cards stay active, accounts stay open and approvals go unassigned. The cost lands in four budgets, so nobody sees the total.
 layout: plain
 ---

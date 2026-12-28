@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: PMO lead or portfolio owner, with leaders of providing teams
 budget_owner: COO or CIO
 sources:
-  - https://support.microsoft.com/en-us/project/link-tasks-in-a-project | https://support.microsoft.com/en-us/project/link-tasks-in-a-project
-  - https://learn.microsoft.com/en-us/azure/devops/boards/plans/track-dependencies | https://learn.microsoft.com/en-us/azure/devops/boards/plans/track-dependencies
-  - https://www.nao.org.uk/insights/lessons-learned-from-major-programmes/ | https://www.nao.org.uk/insights/lessons-learned-from-major-programmes/
+  - Link tasks in a project - Microsoft Support | https://support.microsoft.com/en-us/project/link-tasks-in-a-project
+  - Track dependencies in Delivery Plans - Azure Boards | https://learn.microsoft.com/en-us/azure/devops/boards/plans/track-dependencies
+  - Lessons learned from Major Programmes - NAO insight | https://www.nao.org.uk/insights/lessons-learned-from-major-programmes/
+related:
+  - Lessons learned that are filed away and never used again | /discovery/lessons-learned-that-are-filed-away-and-never-used-again/
+  - Decisions lost across email, chat and meeting notes | /discovery/decisions-lost-across-email-chat-and-meeting-notes/
+  - Projects that close while operational defects are still open | /discovery/projects-that-close-while-operational-defects-are-still-open/
 summary: The same dependency comes up in every status meeting: the API from the other team, the decision from finance, the supplier's test environment. Everyone knows about it. Nobody is accountable for it.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: Project sponsor, with the head of IT or operations support
 budget_owner: COO or CIO
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-readiness-reviews/wa-operational-readiness-reviews.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-readiness-reviews/wa-operational-readiness-reviews.html
+  - Use the go-live checklist to make sure your solution is ready - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist
+  - Create a support strategy for your Dynamics 365 solution - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/transition-to-support
+  - Operational Readiness Reviews (ORR) - Operational Readiness Reviews (ORR) | https://docs.aws.amazon.com/wellarchitected/latest/operational-readiness-reviews/wa-operational-readiness-reviews.html
+related:
+  - Data migration readiness tracked apart from process readiness | /discovery/data-migration-readiness-tracked-apart-from-process-readiness/
+  - Benefits approved in the business case but never measured after launch | /discovery/benefits-approved-in-the-business-case-but-never-measured-after-launch/
+  - Lessons learned that are filed away and never used again | /discovery/lessons-learned-that-are-filed-away-and-never-used-again/
 summary: The checklist confirms that testing passed, data loaded and users were trained. It does not confirm that anyone can answer the phone, fix a fault or restore the system on Monday morning.
 layout: plain
 ---

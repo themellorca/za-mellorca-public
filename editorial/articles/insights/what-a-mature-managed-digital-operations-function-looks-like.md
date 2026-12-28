@@ -10,10 +10,14 @@ published_date: 2026-12-28
 updated_date: 2026-12-28
 eyebrow: Digital Operations
 sources:
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://dora.dev/guides/dora-metrics/ | https://dora.dev/guides/dora-metrics/
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - DORA - DORA’s software delivery performance metrics | https://dora.dev/guides/dora-metrics/
+related:
+  - What good digital operations look like before you buy anything new | /insights/what-good-digital-operations-look-like-before-you-buy-anything-new/
+  - What management cannot see usually becomes expensive | /insights/what-management-cannot-see-usually-becomes-expensive/
+  - Why operations become fragile before they become obviously broken | /insights/why-operations-become-fragile-before-they-become-obviously-broken/
 summary: Maturity is not more tools. It shows up as known systems and owners, failures caught before customers notice, changes that rarely break things, time protected for improvement and a business that can explain its own setup.
 layout: plain
 ---

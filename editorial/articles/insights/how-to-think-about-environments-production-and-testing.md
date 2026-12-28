@@ -10,9 +10,13 @@ published_date: 2026-12-28
 updated_date: 2026-12-28
 eyebrow: Systems Implementation
 sources:
-  - https://www.gov.uk/service-manual/technology/deploying-software-regularly | https://www.gov.uk/service-manual/technology/deploying-software-regularly
-  - https://12factor.net/dev-prod-parity | https://12factor.net/dev-prod-parity
-  - https://sre.google/sre-book/testing-reliability/ | https://sre.google/sre-book/testing-reliability/
+  - Deploying software regularly | https://www.gov.uk/service-manual/technology/deploying-software-regularly
+  - The Twelve-Factor App | https://12factor.net/dev-prod-parity
+  - Google SRE - Stress Testing: Build Confidence in System | https://sre.google/sre-book/testing-reliability/
+related:
+  - Why Important Business Changes Should Not Be Tested in Production | /insights/why-important-business-changes-should-not-be-tested-in-production/
+  - How to Design User Acceptance Testing Around Real Work | /insights/how-to-design-user-acceptance-testing-around-real-work/
+  - What Belongs in an Implementation Plan | /insights/the-parts-of-a-sound-systems-implementation-plan/
 summary: Production is where real customers and real money live. What separate test environments are for, the options small businesses actually have, and how to keep test and live close enough that testing means something.
 layout: plain
 ---

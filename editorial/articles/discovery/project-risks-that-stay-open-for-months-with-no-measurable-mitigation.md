@@ -13,8 +13,12 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: Project sponsor, with named risk owners and the project manager
 budget_owner: COO or CFO
 sources:
-  - https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts | https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
+  - The Orange Book Management of Risk – Principles and Concepts | https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
   - https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/638436/delivery_confidence_guide_for_review_teams.pdf | https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/638436/delivery_confidence_guide_for_review_teams.pdf
+related:
+  - Project plans list tasks but not the evidence that work was accepted | /discovery/project-plans-list-tasks-but-not-the-evidence-that-work-was-accepted/
+  - Lessons learned that are filed away and never used again | /discovery/lessons-learned-that-are-filed-away-and-never-used-again/
+  - Projects that close while operational defects are still open | /discovery/projects-that-close-while-operational-defects-are-still-open/
 summary: The risk register has forty entries, most marked amber, each with a mitigation that reads 'monitor closely'. Nothing about the risks has changed since the project started.
 layout: plain
 ---

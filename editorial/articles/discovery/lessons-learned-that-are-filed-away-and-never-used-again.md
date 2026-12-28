@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: PMO lead or head of delivery
 budget_owner: COO or CIO
 sources:
-  - https://www.gao.gov/products/gao-02-195 | https://www.gao.gov/products/gao-02-195
-  - https://www.nao.org.uk/insights/major-programmes-what-are-we-learning/ | https://www.nao.org.uk/insights/major-programmes-what-are-we-learning/
-  - https://docs.aws.amazon.com/wellarchitected/latest/operational-readiness-reviews/wa-operational-readiness-reviews.html | https://docs.aws.amazon.com/wellarchitected/latest/operational-readiness-reviews/wa-operational-readiness-reviews.html
+  - U.S. GAO - NASA: Better Mechanisms Needed for Sharing Lessons Learned | https://www.gao.gov/products/gao-02-195
+  - Major programmes – what are we learning? - NAO insight | https://www.nao.org.uk/insights/major-programmes-what-are-we-learning/
+  - Operational Readiness Reviews (ORR) - Operational Readiness Reviews (ORR) | https://docs.aws.amazon.com/wellarchitected/latest/operational-readiness-reviews/wa-operational-readiness-reviews.html
+related:
+  - Project dependencies that are discussed every week but owned by nobody | /discovery/project-dependencies-discussed-every-week-but-owned-by-nobody/
+  - Project risks that stay open for months with no measurable mitigation | /discovery/project-risks-that-stay-open-for-months-with-no-measurable-mitigation/
+  - Change requests approved without checking what they move downstream | /discovery/change-requests-approved-without-checking-what-they-move-downstream/
 summary: Every project ends with a lessons-learned session and a document. The next project repeats the same mistakes because nobody reads it. How to turn lessons into changed checklists.
 layout: plain
 ---

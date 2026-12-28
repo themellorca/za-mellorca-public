@@ -15,9 +15,13 @@ human_dividend: Presence and optionality: shared, self-updating job records free
 trade_off: Records rely on staff updates; visibility can feel like monitoring; some managers need support to coach; freed time is easily swallowed by other demands.
 epistemic_state: HYPOTHESISED: reasoned from workplace support guidance, WHO recommendations on manager training and established ideas about coaching, not from measured outcomes in South African businesses; the manufacturer example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Coaching | https://en.wikipedia.org/wiki/Coaching
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
-  - https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+  - Coaching - Wikipedia | https://en.wikipedia.org/wiki/Coaching
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+  - Mental health at work | https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+related:
+  - Why Career Paths Need Time Freed From Admin | /moments/why-career-paths-need-time-freed-from-admin/
+  - Why Small Businesses Struggle to Grow Their People | /moments/why-small-businesses-struggle-to-grow-their-people/
+  - When Curiosity Is Squeezed Out by Busywork | /moments/when-curiosity-is-squeezed-out-by-busywork/
 summary: Hours spent checking whether work was done, chasing updates and compiling status lists leave little room for helping people get better at the work. What changes when routine checks are handled by shared records.
 layout: plain
 ---
