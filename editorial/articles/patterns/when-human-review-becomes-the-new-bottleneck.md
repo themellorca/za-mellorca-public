@@ -14,9 +14,13 @@ observable_condition: AI completes its step in seconds, but every output waits f
 primary_identification: Untargeted human review: review was designed as a blanket rule rather than routed by confidence and consequence, assigned to the most constrained person and never planned against capacity.
 commercial_value_dimensions: Speed, capacity, cash flow and error risk
 sources:
-  - https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence | https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence
-  - https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html | https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html
-  - https://artificialintelligenceact.eu/article/14/ | https://artificialintelligenceact.eu/article/14/
+  - Interpret and improve model accuracy and confidence scores - Foundry Tools | https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence
+  - Using Amazon Augmented AI for Human Review - Amazon SageMaker AI | https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html
+  - Article 14: Human Oversight - EU Artificial Intelligence Act | https://artificialintelligenceact.eu/article/14/
+related:
+  - The Signs That Your Business Is Ready for Agentic Operations | /patterns/the-signs-that-your-business-is-ready-for-agentic-operations/
+  - When Nobody Knows Who Is Accountable for AI-Executed Work | /patterns/when-nobody-knows-who-is-accountable-for-ai-executed-work/
+  - Why Agentic Work Requires Clear Human Handoffs | /patterns/why-agentic-work-requires-clear-human-handoffs/
 summary: Approving every AI output by hand can make review slower and costlier than the work the AI replaced, and overloaded reviewers start approving without reading. Routing review by confidence and consequence fixes both.
 layout: plain
 ---

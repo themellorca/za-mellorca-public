@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: Project sponsor, with the implementation lead and supplier
 budget_owner: CFO or managing director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-cutover-strategy | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-cutover-strategy
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/change-management-transition-handover | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/change-management-transition-handover
-  - https://sre.google/sre-book/reliable-product-launches/ | https://sre.google/sre-book/reliable-product-launches/
+  - Transition to new solutions successfully with the cutover process - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-cutover-strategy
+  - Manage changes during transition and handover - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/change-management-transition-handover
+  - Google SRE - Deployment Strategies for Product Launches | https://sre.google/sre-book/reliable-product-launches/
+related:
+  - Project plans list tasks but not the evidence that work was accepted | /discovery/project-plans-list-tasks-but-not-the-evidence-that-work-was-accepted/
+  - When suppliers and internal teams mean different things by 'milestone complete' | /discovery/when-suppliers-and-internal-teams-mean-different-things-by-milestone-complete/
+  - Project dependencies that are discussed every week but owned by nobody | /discovery/project-dependencies-discussed-every-week-but-owned-by-nobody/
 summary: A cutover plan lists every task for the go-live weekend but never says what would make the team stop and return to the old system, or who decides. That decision gets made at 3am.
 layout: plain
 ---

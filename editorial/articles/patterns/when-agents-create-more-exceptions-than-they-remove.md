@@ -14,8 +14,12 @@ observable_condition: After an AI agent goes live, staff are busier than before,
 primary_identification: Agent-generated exceptions: the agent's autonomy and design do not match the real variation in the work, its actions take effect before errors can be caught, and only completed cases are measured, so clean-up work stays invisible.
 commercial_value_dimensions: Capacity, operating cost, customer experience and credibility of further automation
 sources:
-  - https://www.anthropic.com/engineering/building-effective-agents | https://www.anthropic.com/engineering/building-effective-agents
-  - https://pair.withgoogle.com/chapter/errors-failing/ | https://pair.withgoogle.com/chapter/errors-failing/
+  - Building Effective AI Agents | https://www.anthropic.com/engineering/building-effective-agents
+  - People + AI Guidebook | https://pair.withgoogle.com/chapter/errors-failing/
+related:
+  - Why Agentic Work Requires Clear Human Handoffs | /patterns/why-agentic-work-requires-clear-human-handoffs/
+  - When Nobody Knows Who Is Accountable for AI-Executed Work | /patterns/when-nobody-knows-who-is-accountable-for-ai-executed-work/
+  - When Employees Build Unapproved Agents to Fill Process Gaps | /patterns/when-employees-build-unapproved-agents-to-fill-process-gaps/
 summary: Some AI agents leave staff busier, because people now fix, reverse and explain the agent's actions as well as handling the cases it passes on. How to measure net exception work and narrow scope.
 layout: plain
 ---

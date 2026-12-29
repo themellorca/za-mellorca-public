@@ -10,9 +10,13 @@ published_date: 2026-12-29
 updated_date: 2026-12-29
 eyebrow: Data and Systems
 sources:
-  - https://csrc.nist.gov/pubs/sp/800/145/final | https://csrc.nist.gov/pubs/sp/800/145/final
-  - https://aws.amazon.com/compliance/shared-responsibility-model/ | https://aws.amazon.com/compliance/shared-responsibility-model/
-  - https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html
+  - SP 800-145, The NIST Definition of Cloud Computing - CSRC | https://csrc.nist.gov/pubs/sp/800/145/final
+  - Shared Responsibility Model - Amazon Web Services (AWS) | https://aws.amazon.com/compliance/shared-responsibility-model/
+  - Design principles - Reliability Pillar | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html
+related:
+  - Why Real-Time Data Is Not Always Necessary | /insights/why-real-time-data-is-not-always-necessary/
+  - What an Operationally Resilient Business Knows About Itself | /insights/what-an-operationally-resilient-business-knows-about-itself/
+  - How to Design for Reliability Without Overengineering | /insights/how-to-design-for-reliability-without-overengineering/
 summary: Renting capacity on demand moves the big questions from buying and housing equipment to choosing services, controlling access and data, and managing usage costs. What changes, and what stays the business's job.
 layout: plain
 ---

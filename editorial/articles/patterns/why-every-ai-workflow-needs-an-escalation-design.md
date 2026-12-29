@@ -14,9 +14,13 @@ observable_condition: Every case an AI workflow cannot handle enters one queue a
 primary_identification: Flat escalation: triggers, severity levels, response times, decision authority and responsibility for spotting patterns across cases were never defined, and nobody is authorised to pause the AI.
 commercial_value_dimensions: Operational and regulatory risk, customer experience, resilience and management time
 sources:
-  - https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes | https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes
-  - https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness | https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness
-  - https://sre.google/sre-book/managing-incidents/ | https://sre.google/sre-book/managing-incidents/
+  - Plan: Your cyber incident response processes | https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes
+  - Monitor conversational agent effectiveness - Microsoft Copilot Studio | https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness
+  - Google SRE - Incident Management: Key to Restore Operations | https://sre.google/sre-book/managing-incidents/
+related:
+  - Why AI Readiness Is an Operating Model Question | /patterns/why-ai-readiness-is-an-operating-model-question/
+  - When Nobody Knows Who Is Accountable for AI-Executed Work | /patterns/when-nobody-knows-who-is-accountable-for-ai-executed-work/
+  - Why Agentic Work Requires Clear Human Handoffs | /patterns/why-agentic-work-requires-clear-human-handoffs/
 summary: A route from AI to a person is not an escalation design. Severity levels, response times, decision authority, pattern watching and the power to pause the AI decide whether serious cases are caught in time.
 layout: plain
 ---

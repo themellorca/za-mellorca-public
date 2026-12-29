@@ -13,9 +13,13 @@ problem_domain: Identity & Access Lifecycle
 problem_owner: Head of IT or systems administrator, with the risk and compliance manager
 budget_owner: Financial director, COO or chief risk officer
 sources:
-  - https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs | https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs
-  - https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-use-audit-log | https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-use-audit-log
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Learn about the audit logs in Microsoft Entra ID - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs
+  - View audit log report for Microsoft Entra roles in Microsoft Entra PIM - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-use-audit-log
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - Application access requests are approved differently by every department | /discovery/why-every-department-approves-application-access-differently/
+  - Shared logins hide who actually performed a business action | /discovery/shared-logins-hide-who-performed-a-business-action/
+  - When HR and IT disagree about whether an employee still works here | /discovery/hr-and-it-disagree-about-whether-an-employee-is-still-active/
 summary: The directory shows who changed an account and when, but not who approved it. Why access changes need a request reference, and how to make them traceable after a rollout.
 layout: plain
 ---

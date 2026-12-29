@@ -15,8 +15,12 @@ human_dividend: Optionality: a simple, shared record of skills gained lets the l
 trade_off: Recording takes supervisor time; records can become box-ticking; skills lists can feel like surveillance; recorded judgements can still be unfair.
 epistemic_state: HYPOTHESISED: reasoned from skills development legislation and established ideas about formative assessment, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.gov.za/documents/skills-development-act | https://www.gov.za/documents/skills-development-act
-  - https://en.wikipedia.org/wiki/Formative_assessment | https://en.wikipedia.org/wiki/Formative_assessment
+  - Skills Development Act 97 of 1998 - South African Government | https://www.gov.za/documents/skills-development-act
+  - Formative assessment - Wikipedia | https://en.wikipedia.org/wiki/Formative_assessment
+related:
+  - When Learning a New System Feels Like Starting Over | /moments/when-learning-a-new-system-feels-like-starting-over/
+  - Why Reflection Needs Slack in the Week | /moments/why-reflection-needs-slack-in-the-week/
+  - Why Growth Stalls When Every Process Lives in One Head | /moments/why-growth-stalls-when-every-process-lives-in-one-head/
 summary: A trainee has learned a great deal in six months, but there is no record of it beyond a supervisor's memory. Why unrecorded progress undermines confidence, fairness and future options, and how simple records can change that.
 layout: plain
 ---

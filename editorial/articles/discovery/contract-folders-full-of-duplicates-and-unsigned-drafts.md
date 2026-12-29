@@ -13,9 +13,13 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Legal adviser, contracts administrator or commercial manager responsible for the contract repository
 budget_owner: General counsel, financial director or managing director
 sources:
-  - https://learn.microsoft.com/en-us/sharepoint/governance/versioning-content-approval-and-check-out-planning | https://learn.microsoft.com/en-us/sharepoint/governance/versioning-content-approval-and-check-out-planning
-  - https://learn.microsoft.com/en-us/purview/declare-records | https://learn.microsoft.com/en-us/purview/declare-records
-  - https://www.docusign.com/blog/dsdev-has-my-envelope-been-signed | https://www.docusign.com/blog/dsdev-has-my-envelope-been-signed
+  - Plan document versioning, content approval, and check-out controls in SharePointServer - SharePoint Server | https://learn.microsoft.com/en-us/sharepoint/governance/versioning-content-approval-and-check-out-planning
+  - Declare records by using retention labels | https://learn.microsoft.com/en-us/purview/declare-records
+  - Has my envelope been signed? | https://www.docusign.com/blog/dsdev-has-my-envelope-been-signed
+related:
+  - Contract details typed again into the CRM and the ERP, and why the copies drift | /discovery/contract-details-typed-again-into-the-crm-and-the-erp/
+  - Business users cannot see contract status without asking legal | /discovery/business-users-cannot-see-contract-status-without-asking-legal/
+  - Revenue recognition that starts from the invoice instead of the signed contract | /discovery/revenue-recognition-that-starts-from-the-invoice-instead-of-the-signed-contract/
 summary: Seven copies of one agreement, two marked final, one actually signed. How to separate executed contracts from drafts before a new contract tool inherits the mess.
 layout: plain
 ---

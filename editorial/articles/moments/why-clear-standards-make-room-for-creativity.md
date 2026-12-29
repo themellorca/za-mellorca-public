@@ -15,9 +15,13 @@ human_dividend: Autonomy: agreed standards for routine work, written by the team
 trade_off: The routine-versus-judgement line is not always clear; standards can creep; some people prefer their own way; standards need maintaining; agreeing them takes time.
 epistemic_state: HYPOTHESISED: reasoned from established ideas about standard procedures and workplace control and role guidance, not from measured creativity outcomes in South African businesses; the agency example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Standard_operating_procedure | https://en.wikipedia.org/wiki/Standard_operating_procedure
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
+  - Standard operating procedure - Wikipedia | https://en.wikipedia.org/wiki/Standard_operating_procedure
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+related:
+  - The Manager Who Can Finally Coach Instead of Check | /moments/the-manager-who-can-finally-coach-instead-of-check/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
+  - When Upskilling Means Doing Two Jobs at Once | /moments/when-upskilling-means-doing-two-jobs-at-once/
 summary: When nobody agrees how routine work should be done, people spend their energy re-deciding the basics every day. Why settling the routine frees attention for the work that benefits from fresh thinking.
 layout: plain
 ---

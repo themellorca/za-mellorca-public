@@ -10,9 +10,13 @@ published_date: 2026-12-29
 updated_date: 2026-12-29
 eyebrow: Data and Systems
 sources:
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/redundancy | https://learn.microsoft.com/en-us/azure/well-architected/reliability/redundancy
-  - https://aws.amazon.com/compliance/shared-responsibility-model/ | https://aws.amazon.com/compliance/shared-responsibility-model/
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Architecture Strategies for Designing for Redundancy - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/redundancy
+  - Shared Responsibility Model - Amazon Web Services (AWS) | https://aws.amazon.com/compliance/shared-responsibility-model/
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - When Real-Time Data Becomes Operationally Important | /insights/when-real-time-data-becomes-operationally-important/
+  - How to Design for Reliability Without Overengineering | /insights/how-to-design-for-reliability-without-overengineering/
+  - What a Trusted Operational Data Foundation Looks Like | /insights/what-a-trusted-operational-data-foundation-looks-like/
 summary: Redundancy is a spare for something you cannot afford to lose. The layers worth duplicating in most smaller businesses, from connectivity and power to accounts, data and people, and the ones usually not worth it.
 layout: plain
 ---

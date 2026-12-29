@@ -13,8 +13,12 @@ commercial_domain: People Operations
 primary_pain: Employee details such as identity numbers, job, site and pay differ between HR, payroll and operational systems
 primary_cost_mechanism: Payroll errors and corrections, extra reconciliation and submission effort, staffing and budget decisions made on wrong headcount and labour cost figures, and compliance exposure on tax certificates and personal information
 sources:
-  - https://www.sars.gov.za/guide-to-the-employer-reconciliation-process/ | https://www.sars.gov.za/guide-to-the-employer-reconciliation-process/
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
+  - A Guide to the Employer Reconciliation Process - South African Revenue Service | https://www.sars.gov.za/guide-to-the-employer-reconciliation-process/
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+related:
+  - Invisible HR Admin: The Cost of Never Measuring People-Operations Time | /impact/hr-repetitive-administration-time-unmeasured-invisible-people-operations-cost/
+  - New Starters Cannot Find Policies and Procedures: The Productivity Cost | /impact/new-employees-cannot-find-policies-procedures-information-productivity-cost/
+  - Onboarding That Depends on a Manager's Memory Produces Uneven Starts | /impact/onboarding-depends-on-manager-memory-checklists-inconsistent-employee-starts-cost/
 summary: When an employee's ID number, start date, job title or cost centre differs between HR, payroll and operations, the errors surface as rejected tax certificates, wrong headcount reports and staffing decisions based on figures nobody trusts.
 layout: plain
 ---

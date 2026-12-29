@@ -13,9 +13,13 @@ problem_domain: Project, Delivery & Change Operations
 problem_owner: Project sponsor or contract owner, with the internal project manager
 budget_owner: CFO or COO
 sources:
-  - https://www.scrumguides.org/scrum-guide.html | https://www.scrumguides.org/scrum-guide.html
+  - Scrum Guide - Scrum Guides | https://www.scrumguides.org/scrum-guide.html
   - https://archive.treasury.gov.za/espf/LinkedDocuments/S7%287.0%29%20SPF%20GPG%20-%20Contract%20Management%20and%20Performance%20Review%20Narrative.pdf | https://archive.treasury.gov.za/espf/LinkedDocuments/S7%287.0%29%20SPF%20GPG%20-%20Contract%20Management%20and%20Performance%20Review%20Narrative.pdf
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist
+  - Use the go-live checklist to make sure your solution is ready - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist
+related:
+  - Project dependencies that are discussed every week but owned by nobody | /discovery/project-dependencies-discussed-every-week-but-owned-by-nobody/
+  - Cutover plans with no agreed point at which to roll back | /discovery/cutover-plans-with-no-agreed-point-at-which-to-roll-back/
+  - Projects that close while operational defects are still open | /discovery/projects-that-close-while-operational-defects-are-still-open/
 summary: The supplier's report says the configuration milestone is complete and invoices for it. The internal team says it cannot be tested yet. Both are reading the same plan.
 layout: plain
 ---

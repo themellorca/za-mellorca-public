@@ -14,8 +14,12 @@ observable_condition: Leadership cannot decide whether the business is ready for
 primary_identification: Unrecognised process-level readiness: readiness is treated as a single company-wide verdict rather than read from observable signs in each process, such as consistency, recorded deviation, written rules, trusted data, ownership and baselines.
 commercial_value_dimensions: Growth opportunity, speed of decision, avoided cost and operational risk
 sources:
-  - https://learn.microsoft.com/en-us/agents/adoption-maturity-model/maturity-model-business-process | https://learn.microsoft.com/en-us/agents/adoption-maturity-model/maturity-model-business-process
-  - https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html | https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html
+  - Agentic AI maturity model - Business strategy | https://learn.microsoft.com/en-us/agents/adoption-maturity-model/maturity-model-business-process
+  - Artificial Intelligence Playbook for the UK Government (HTML) | https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html
+related:
+  - Why Agentic Work Requires Clear Human Handoffs | /patterns/why-agentic-work-requires-clear-human-handoffs/
+  - When Automation and AI Are Confused With Each Other | /patterns/when-automation-and-ai-are-confused-with-each-other/
+  - When Human Review Becomes the New Bottleneck | /patterns/when-human-review-becomes-the-new-bottleneck/
 summary: Readiness for AI agents shows up process by process: consistent steps, exceptions logged with reasons, written decision rules, trusted records, an owner and a baseline. How to spot where agentic work can start.
 layout: plain
 ---

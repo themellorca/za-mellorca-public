@@ -14,9 +14,13 @@ observable_condition: The business completes an AI readiness assessment and buys
 primary_identification: Technology-first AI readiness: readiness was defined as a technical state, so decision rights over AI use, ownership of AI-assisted output, changed measures and the destination of freed capacity were never decided by management.
 commercial_value_dimensions: Productivity, margin, operational and data risk, and return on AI spending
 sources:
-  - https://learn.microsoft.com/en-us/agents/adoption-maturity-model/ | https://learn.microsoft.com/en-us/agents/adoption-maturity-model/
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan
-  - https://oecd.ai/en/dashboards/ai-principles/P9 | https://oecd.ai/en/dashboards/ai-principles/P9
+  - Introduction to the Agentic AI adoption maturity model | https://learn.microsoft.com/en-us/agents/adoption-maturity-model/
+  - Plan for AI adoption - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan
+  - Accountability (OECD AI Principle) - OECD.AI | https://oecd.ai/en/dashboards/ai-principles/P9
+related:
+  - Why Every AI Workflow Needs an Escalation Design | /patterns/why-every-ai-workflow-needs-an-escalation-design/
+  - Why buying AI does not automatically create business value | /patterns/why-buying-ai-does-not-automatically-create-business-value/
+  - When your business wants agents but has no defined workflow | /patterns/when-your-business-wants-agents-but-has-no-defined-workflow/
 summary: Licences, data and permissions show whether AI can be used. Decision rights, ownership of AI-assisted output, measures and where saved time goes decide whether it changes anything.
 layout: plain
 ---

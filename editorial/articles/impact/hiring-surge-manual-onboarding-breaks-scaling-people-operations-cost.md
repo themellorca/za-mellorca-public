@@ -13,9 +13,13 @@ commercial_domain: People Operations
 primary_pain: Manual onboarding that works at low volume collapses when the business hires many people in a short period
 primary_cost_mechanism: Wages paid for unproductive first days, payroll and registration rework, HR overtime and burnout, and service-level and client risk on new contracts
 sources:
-  - https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment | https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment
-  - https://www.gov.za/faq/government-services/how-do-i-register-my-domestic-worker-uif | https://www.gov.za/faq/government-services/how-do-i-register-my-domestic-worker-uif
-  - https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 29. Written particulars of employment - Acts Online | https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment
+  - How do I register my domestic worker with the UIF? - South African Government | https://www.gov.za/faq/government-services/how-do-i-register-my-domestic-worker-uif
+  - What are lifecycle workflows? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+related:
+  - New Starters Cannot Find Policies and Procedures: The Productivity Cost | /impact/new-employees-cannot-find-policies-procedures-information-productivity-cost/
+  - Invisible HR Admin: The Cost of Never Measuring People-Operations Time | /impact/hr-repetitive-administration-time-unmeasured-invisible-people-operations-cost/
+  - Wrong Employee Data, Wrong Decisions: Payroll, Tax and Reporting Costs | /impact/inconsistent-employee-data-payroll-tax-certificates-headcount-decision-cost/
 summary: Onboarding that works for two new people a month falls apart at twenty or forty. A contract win or expansion turns contracts, registrations, logins and equipment into a backlog that delays productivity and creates compliance gaps.
 layout: plain
 ---

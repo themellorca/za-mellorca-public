@@ -13,9 +13,13 @@ problem_domain: Contracts & Obligation Management
 problem_owner: Financial controller, office manager or company secretary who tracks renewal and filing dates
 budget_owner: Financial director or managing director
 sources:
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee | https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee
-  - https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/office-365-groups | https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/office-365-groups
-  - https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/smme-connect-7-march-2024-edition/ | https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/smme-connect-7-march-2024-edition/
+  - Remove a former employee - Overview - Microsoft 365 admin | https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee
+  - Microsoft 365 Groups overview for administrators | https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/office-365-groups
+  - SMME CONNECT #7 – March 2024 EDITION - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/smme-connect-7-march-2024-edition/
+related:
+  - Why contract renewals surprise finance and operations | /discovery/why-contract-renewals-surprise-finance-and-operations/
+  - Signed agreements are scattered across inboxes and shared drives | /discovery/why-signed-agreements-end-up-scattered-and-how-to-gather-them/
+  - When payment terms agreed in a contract never reach the finance system | /discovery/when-payment-terms-agreed-in-a-contract-never-reach-the-finance-system/
 summary: Renewals, filings and notice dates tracked as private reminders disappear with leave, resignations and closed accounts. How a shared obligations register keeps them in view.
 layout: plain
 ---

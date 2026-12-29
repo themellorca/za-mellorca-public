@@ -15,8 +15,12 @@ human_dividend: Optionality: knowing where real capacity sits lets the owner cho
 trade_off: Capacity planning slows decisions; freeing capacity costs money before growth earns it; some opportunities will be passed over; estimates of time remain uncertain.
 epistemic_state: HYPOTHESISED: reasoned from the theory of constraints and workload guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Theory_of_constraints | https://en.wikipedia.org/wiki/Theory_of_constraints
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Theory of constraints - Wikipedia | https://en.wikipedia.org/wiki/Theory_of_constraints
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+related:
+  - The apprentice who learns workarounds instead of craft | /moments/the-apprentice-who-learns-workarounds-instead-of-craft/
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
+  - Why Small Businesses Struggle to Grow Their People | /moments/why-small-businesses-struggle-to-grow-their-people/
 summary: A new branch, a bigger contract, a second product line. Growth plans often count on hours and skills that are already spoken for, usually the owner's. Why that gap stays hidden and how to plan around it honestly.
 layout: plain
 ---

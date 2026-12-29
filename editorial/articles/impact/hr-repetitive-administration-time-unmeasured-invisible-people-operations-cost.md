@@ -13,8 +13,12 @@ commercial_domain: People Operations
 primary_pain: Nobody measures how much HR and payroll time goes to repetitive administration, so the work is invisible and cannot be managed
 primary_cost_mechanism: Payroll spent on avoidable repetition, HR hiring decisions made without evidence, manager time lost chasing HR and delay costs that surface in payroll corrections and weak dispute positions
 sources:
-  - https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment | https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 29. Written particulars of employment - Acts Online | https://www.acts.co.za/basic/bcoe97_29__written_particulars_of_employment
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - Wrong Employee Data, Wrong Decisions: Payroll, Tax and Reporting Costs | /impact/inconsistent-employee-data-payroll-tax-certificates-headcount-decision-cost/
+  - New Starters Cannot Find Policies and Procedures: The Productivity Cost | /impact/new-employees-cannot-find-policies-procedures-information-productivity-cost/
+  - Onboarding That Depends on a Manager's Memory Produces Uneven Starts | /impact/onboarding-depends-on-manager-memory-checklists-inconsistent-employee-starts-cost/
 summary: Most owners can say what HR costs in salaries but not how many of those hours go to retyping, chasing and filing. Without that number, admin keeps growing quietly and every request for help looks like a headcount question.
 layout: plain
 ---

@@ -10,8 +10,12 @@ published_date: 2026-12-29
 updated_date: 2026-12-29
 eyebrow: Process Improvement
 sources:
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
-  - https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html
+  - Architecture strategies for performing failure mode analysis - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
+  - Design principles - Reliability Pillar | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html
+related:
+  - How to Reduce Spreadsheet-Based Reconciliation | /insights/how-to-reduce-spreadsheet-based-reconciliation/
+  - How to Reduce Unnecessary Approvals | /insights/how-to-reduce-unnecessary-approvals/
+  - How to Reduce Service Delivery Variability | /insights/how-to-reduce-service-delivery-variability/
 summary: A single point of failure is anything whose loss stops a business flow on its own. How to find them by walking each critical flow, which ones hide in accounts, people and spreadsheets, and how to remove them in order.
 layout: plain
 ---

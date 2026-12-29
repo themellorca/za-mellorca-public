@@ -10,9 +10,13 @@ published_date: 2026-12-29
 updated_date: 2026-12-29
 eyebrow: Systems Integration
 sources:
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
-  - https://sre.google/sre-book/monitoring-distributed-systems/ | https://sre.google/sre-book/monitoring-distributed-systems/
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Architecture strategies for performing failure mode analysis - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
+  - Google SRE monitoring ditributed system - sre golden signals | https://sre.google/sre-book/monitoring-distributed-systems/
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+related:
+  - Batch sync vs real-time sync: Which does the business actually need? | /insights/batch-or-real-time-sync-how-fast-does-each-data-flow-need-to-be/
+  - Why Rate Limits Become Business Operations Problems | /insights/why-rate-limits-become-business-operations-problems-and-how-to-plan-for-them/
+  - How to Review External Platform Changes Before They Break Workflows | /insights/how-to-review-external-platform-changes-before-they-break-workflows/
 summary: Hidden dependencies turn ordinary changes into outages and make troubleshooting guesswork. What visibility actually means, the questions it answers, and a simple way to make it part of everyday operations.
 layout: plain
 ---

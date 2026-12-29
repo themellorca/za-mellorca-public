@@ -15,9 +15,13 @@ human_dividend: Autonomy: involving users in choosing and testing tools gives th
 trade_off: Involving users takes time; staff may prefer familiar tools; conflicting views must be resolved; final decisions on cost and security still rest with management.
 epistemic_state: HYPOTHESISED: reasoned from the technology acceptance model, user-centred service guidance and change management standards, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Technology_acceptance_model | https://en.wikipedia.org/wiki/Technology_acceptance_model
-  - https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs | https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs
-  - https://www.hse.gov.uk/stress/standards/change.htm | https://www.hse.gov.uk/stress/standards/change.htm
+  - Technology acceptance model - Wikipedia | https://en.wikipedia.org/wiki/Technology_acceptance_model
+  - 1. Understand users and their needs | https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs
+  - Management Standards - Change - HSE | https://www.hse.gov.uk/stress/standards/change.htm
+related:
+  - When Learning a New System Feels Like Starting Over | /moments/when-learning-a-new-system-feels-like-starting-over/
+  - Why Clear Standards Make Room for Creativity | /moments/why-clear-standards-make-room-for-creativity/
+  - Why Growth Stalls When Every Process Lives in One Head | /moments/why-growth-stalls-when-every-process-lives-in-one-head/
 summary: A new system is bought after a demo and a price comparison, then handed to the people who must use it every day. Why skipping their view damages confidence and adoption, and how to involve users without slowing everything down.
 layout: plain
 ---

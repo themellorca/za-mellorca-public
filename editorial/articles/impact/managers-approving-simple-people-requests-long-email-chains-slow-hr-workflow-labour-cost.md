@@ -13,8 +13,12 @@ commercial_domain: Human Resources
 primary_pain: Managers approve overtime, shift swaps, training, unusual leave and claims through long email threads that lack key facts and leave no findable approval record
 primary_cost_mechanism: Manager, HR and payroll time spent on threads and chasing, payroll errors from missed or duplicated approvals, work delayed while waiting for decisions, and disputes over unrecorded overtime
 sources:
-  - https://www.acts.co.za/basic/bcoe97_10__overtime | https://www.acts.co.za/basic/bcoe97_10__overtime
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 10. Overtime - Acts Online | https://www.acts.co.za/basic/bcoe97_10__overtime
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+related:
+  - Payroll Changes Sent by WhatsApp and Email: The Cost of Missed and Wrong Pay | /impact/payroll-changes-informal-messages-emails-missed-incorrect-pay-financial-risk/
+  - Forty HR Questions a Day: The Payroll Cost of Policies Employees Cannot Reach | /impact/routine-employee-questions-consuming-hr-time-inaccessible-policies-self-service-payroll-cost/
+  - Three Systems, One Employee: The Cost of Records That Disagree | /impact/employee-records-held-separately-payroll-hr-access-inconsistent-record-cost/
 summary: Overtime, shift swaps, training and unusual leave each need a manager's yes. Run through email, the decision takes seconds but the questions, copies and chasing take days, and payroll still cannot find the approval.
 layout: plain
 ---

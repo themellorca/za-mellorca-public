@@ -13,9 +13,13 @@ commercial_domain: Security and Access
 primary_pain: Accounts for temporary workers, contractors and external guests are created without end dates and stay active after the work ends
 primary_cost_mechanism: Licences paid for departed users, theft and fraud through valid logins, investigation cost when incidents occur and insurance or client exposure when access control cannot be demonstrated
 sources:
-  - https://cas8.docs.cisecurity.org/en/latest/source/Controls5/ | https://cas8.docs.cisecurity.org/en/latest/source/Controls5/
-  - https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountexpiration | https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountexpiration
-  - https://learn.microsoft.com/en-us/entra/id-governance/manage-guest-access-with-access-reviews | https://learn.microsoft.com/en-us/entra/id-governance/manage-guest-access-with-access-reviews
+  - CIS Control 5: Account Management - CIS Controls Assessment Specification for Controls v8 | https://cas8.docs.cisecurity.org/en/latest/source/Controls5/
+  - Set-ADAccountExpiration (ActiveDirectory) | https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountexpiration
+  - Manage guest access with access reviews - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/manage-guest-access-with-access-reviews
+related:
+  - One admin login, several people: The accountability and security cost | /impact/single-administrator-account-shared-between-staff-accountability-security-exposure-cost/
+  - Staff Data in a Spreadsheet: The Privacy and Fraud Risk of Uncontrolled HR Files | /impact/hr-spreadsheets-sensitive-employee-data-weak-information-controls-privacy-financial-risk/
+  - Not knowing who still has access to your systems | /impact/uncontrolled-system-access-financial-risk/
 summary: Seasonal staff, labour-broker workers, interns and freelance contractors often get accounts quickly and lose them slowly. Without an end date set when access is granted, external users pile up long after their work has finished.
 layout: plain
 ---

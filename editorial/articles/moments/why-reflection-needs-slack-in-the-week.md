@@ -15,8 +15,12 @@ human_dividend: Time and optionality: a short protected review each week or afte
 trade_off: Reviews take time from delivery; they can become ritual without action; blame can creep in; not every lesson is worth acting on.
 epistemic_state: HYPOTHESISED: reasoned from after-action review practice and workload guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/After-action_review | https://en.wikipedia.org/wiki/After-action_review
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
+  - After-action review - Wikipedia | https://en.wikipedia.org/wiki/After-action_review
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+related:
+  - When Curiosity Is Squeezed Out by Busywork | /moments/when-curiosity-is-squeezed-out-by-busywork/
+  - When Experiments Are Impossible Because Systems Are Fragile | /moments/when-experiments-are-impossible-because-systems-are-fragile/
+  - Why Small Businesses Struggle to Grow Their People | /moments/why-small-businesses-struggle-to-grow-their-people/
 summary: Teams learn when they stop to ask what happened and what to change. In a week packed edge to edge, that conversation never happens. Why reflection needs protected time, and how small teams can make room for it.
 layout: plain
 ---

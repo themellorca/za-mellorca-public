@@ -10,9 +10,13 @@ published_date: 2026-12-29
 updated_date: 2026-12-29
 eyebrow: Data and Systems
 sources:
-  - https://sre.google/sre-book/embracing-risk/ | https://sre.google/sre-book/embracing-risk/
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/redundancy | https://learn.microsoft.com/en-us/azure/well-architected/reliability/redundancy
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
+  - Google SRE - Embracing risk and reliability engineering book | https://sre.google/sre-book/embracing-risk/
+  - Architecture Strategies for Designing for Redundancy - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/redundancy
+  - Architecture strategies for performing failure mode analysis - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
+related:
+  - Why Real-Time Data Is Not Always Necessary | /insights/why-real-time-data-is-not-always-necessary/
+  - What a Trusted Operational Data Foundation Looks Like | /insights/what-a-trusted-operational-data-foundation-looks-like/
+  - What Redundancy Makes Sense for a Small or Mid-Sized Business? | /insights/what-redundancy-makes-sense-for-a-small-or-mid-sized-business/
 summary: More reliability always costs more, and past a point customers cannot tell the difference. How to set a target per business flow, spend on the failures that are likely and expensive, and accept the rest.
 layout: plain
 ---
