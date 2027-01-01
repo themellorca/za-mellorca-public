@@ -13,8 +13,12 @@ problem_domain: Knowledge & Document Operations
 problem_owner: Customer service manager or knowledge management lead
 budget_owner: COO or head of customer operations
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/publish-ka | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/publish-ka
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/ka-versions | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/ka-versions
+  - Publish knowledge articles | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/publish-ka
+  - Manage knowledge article versions | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/ka-versions
+related:
+  - Operational knowledge kept in personal folders | /discovery/operational-knowledge-kept-in-personal-folders/
+  - Why teams recreate documents that already exist somewhere in the business | /discovery/why-teams-recreate-documents-that-already-exist-somewhere-in-the-business/
+  - Staff cannot tell which version of a procedure is current | /discovery/employees-cannot-tell-which-version-of-a-procedure-is-current/
 summary: A process changes but the how-to article stays published, and staff or customers follow steps that no longer work. How to tie each article to an owner, a review date and the changes that make it obsolete.
 layout: plain
 ---

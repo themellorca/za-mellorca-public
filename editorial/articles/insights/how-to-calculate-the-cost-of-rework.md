@@ -10,8 +10,12 @@ published_date: 2027-01-01
 updated_date: 2027-01-01
 eyebrow: Process Improvement
 sources:
-  - https://dora.dev/guides/dora-metrics/ | https://dora.dev/guides/dora-metrics/
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - DORA - DORA’s software delivery performance metrics | https://dora.dev/guides/dora-metrics/
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+related:
+  - How to Calculate the Cost of Slow Handoffs | /insights/how-to-calculate-the-cost-of-slow-handoffs/
+  - How to Find Steps That Exist Only Because the System Is Bad | /insights/how-to-find-steps-that-exist-only-because-the-system-is-bad/
+  - How to Measure the Cost of Operational Friction | /insights/how-to-measure-the-cost-of-operational-friction/
 summary: Rework is work done twice because it was not right the first time. A step-by-step method to find it, count it, put a defensible rand figure on it and decide which rework is worth removing first.
 layout: plain
 ---

@@ -15,7 +15,11 @@ primary_identification: Support workload created by missing logistics visibility
 commercial_value_dimensions: Support capacity, response time, customer experience and the cost of growth
 sources:
   - https://help.shopify.com/en/manual/fulfillment/setup/order-status-page/understanding-order-status-pages | https://help.shopify.com/en/manual/fulfillment/setup/order-status-page/understanding-order-status-pages
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-track-packages | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-track-packages
+  - Track packages - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-track-packages
+related:
+  - The Pattern Behind Repeated Delivery Status Enquiries | /patterns/the-pattern-behind-repeated-delivery-status-enquiries/
+  - When customers know their order is late before your team does | /patterns/when-customers-know-their-order-is-late-before-your-team-does/
+  - When Warehouse, Sales and Finance Disagree About Order Status | /patterns/when-warehouse-sales-and-finance-disagree-about-order-status/
 summary: A large share of support tickets ask one thing: where is my order. When neither customers nor agents can see shipment status, the team searches for answers the business already holds.
 layout: plain
 ---

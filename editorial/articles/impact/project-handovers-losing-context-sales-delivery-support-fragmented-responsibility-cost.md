@@ -13,8 +13,12 @@ commercial_domain: Customer Operations
 primary_pain: Context about what customers bought, were promised and care about is lost as work passes between sales, delivery and support, and nobody owns the whole journey
 primary_cost_mechanism: Rework and repeated discovery, cost of honouring or breaking unrealistic promises, senior time spent as informal glue between teams, lost renewals and expansion revenue, and invoicing delays from disputed scope
 sources:
-  - https://trailhead.salesforce.com/content/learn/modules/data-360-with-sales-and-service/explore-integrated-features-for-sales-and-service | https://trailhead.salesforce.com/content/learn/modules/data-360-with-sales-and-service/explore-integrated-features-for-sales-and-service
-  - https://knowledge.hubspot.com/object-settings/automate-deal-pipelines | https://knowledge.hubspot.com/object-settings/automate-deal-pipelines
+  - Integrating Sales and Service for Enhanced Customer Success | https://trailhead.salesforce.com/content/learn/modules/data-360-with-sales-and-service/explore-integrated-features-for-sales-and-service
+  - Set up pipeline automations for objects | https://knowledge.hubspot.com/object-settings/automate-deal-pipelines
+related:
+  - Customers Who Cannot See Where Their Request Stands Keep Phoning to Ask | /impact/customers-do-not-know-request-status-inbound-follow-up-and-lost-trust-cost/
+  - Customers on hold while staff search five systems: The cost of scattered answers | /impact/customers-waiting-staff-search-several-systems-service-payroll-cost/
+  - Five Logins for One Request: The Productivity Cost of Fragmented Systems | /impact/staff-several-logins-systems-one-customer-request-fragmented-operations-cost/
 summary: Each team does its part, but what the customer was promised gets lost each time work changes hands. Fragmented responsibility shows up as rework, broken promises and customers who do not renew.
 layout: plain
 ---

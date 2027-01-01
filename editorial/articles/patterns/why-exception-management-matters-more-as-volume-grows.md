@@ -15,9 +15,13 @@ primary_identification: Exception handling that has not scaled: no detection rul
 commercial_value_dimensions: Throughput, fulfilment cost, fraud and return losses, customer experience and management visibility
 sources:
   - https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/holding-fulfillments | https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/holding-fulfillments
-  - https://help.shopify.com/en/manual/shopify-flow/reference/actions/hold-fulfillment | https://help.shopify.com/en/manual/shopify-flow/reference/actions/hold-fulfillment
-  - https://learn.microsoft.com/en-us/power-automate/add-condition | https://learn.microsoft.com/en-us/power-automate/add-condition
-  - https://learn.microsoft.com/en-us/power-automate/modern-approvals | https://learn.microsoft.com/en-us/power-automate/modern-approvals
+  - Hold fulfillment order | https://help.shopify.com/en/manual/shopify-flow/reference/actions/hold-fulfillment
+  - Add a condition to a cloud flow in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/add-condition
+  - Create and test an approval workflow with Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/modern-approvals
+related:
+  - When Warehouse, Sales and Finance Disagree About Order Status | /patterns/when-warehouse-sales-and-finance-disagree-about-order-status/
+  - Why Logistics Visibility Reduces Support Workload | /patterns/why-logistics-visibility-reduces-support-workload/
+  - Why Manual Picking or Allocation Rules Become Bottlenecks | /patterns/why-manual-picking-or-allocation-rules-become-bottlenecks/
 summary: At forty orders a day one attentive owner catches the odd ones. At three hundred, problem orders pile up in chat groups with no reason, owner or deadline. Exceptions need their own process.
 layout: plain
 ---

@@ -10,8 +10,12 @@ published_date: 2027-01-01
 updated_date: 2027-01-01
 eyebrow: Process Improvement
 sources:
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
-  - https://sre.google/sre-book/service-level-objectives/ | https://sre.google/sre-book/service-level-objectives/
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Google SRE - Defining slo: service level objective meaning | https://sre.google/sre-book/service-level-objectives/
+related:
+  - How to Calculate the Cost of Rework | /insights/how-to-calculate-the-cost-of-rework/
+  - How to Measure Handoff Quality | /insights/how-to-measure-handoff-quality/
+  - How to Measure the Cost of Operational Friction | /insights/how-to-measure-the-cost-of-operational-friction/
 summary: Work spends most of its life waiting between people, not being worked on. How to measure waiting time at each handoff, turn it into cost through cash delay, lost sales, chasing effort and capacity, and find the handoffs worth fixing.
 layout: plain
 ---

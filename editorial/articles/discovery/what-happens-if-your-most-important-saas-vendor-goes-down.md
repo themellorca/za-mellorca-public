@@ -13,10 +13,14 @@ problem_domain: Business Continuity & Resilience
 problem_owner: Operations director or business continuity lead, with the IT manager
 budget_owner: Managing director or operations director
 sources:
-  - https://workspace.google.com/terms/sla/ | https://workspace.google.com/terms/sla/
-  - https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility | https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility
-  - https://www.ncsc.gov.uk/collection/disruptive-cyber-attacks/preparing/1-prepare-business-continuity | https://www.ncsc.gov.uk/collection/disruptive-cyber-attacks/preparing/1-prepare-business-continuity
-  - https://aws.amazon.com/message/101925/ | https://aws.amazon.com/message/101925/
+  - Google Workspace Terms of Service – Google Workspace | https://workspace.google.com/terms/sla/
+  - Shared responsibility in the cloud - Microsoft Azure | https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility
+  - 1. Prepare your business continuity | https://www.ncsc.gov.uk/collection/disruptive-cyber-attacks/preparing/1-prepare-business-continuity
+  - Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia (US-EAST-1) Region | https://aws.amazon.com/message/101925/
+related:
+  - The reports you need most are the ones you cannot run during an outage | /discovery/critical-reports-you-cannot-produce-during-a-system-outage/
+  - Who tells customers what during an outage? Fix it before the next one | /discovery/who-tells-customers-what-during-an-outage/
+  - Recovery only works while one specialist is reachable | /discovery/recovery-only-works-while-one-specialist-is-reachable/
 summary: Most firms have never written down how long a SaaS supplier could be out, or what staff would do. A one-page sheet per vendor closes the gap before an outage.
 layout: plain
 ---

@@ -15,8 +15,12 @@ primary_identification: Communication on a schedule, operations on events: fulfi
 commercial_value_dimensions: Customer experience, support capacity, delivery success rate, staff time and repeat purchase
 sources:
   - https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications | https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-orders | https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-orders
-  - https://shopify.dev/docs/apps/build/webhooks | https://shopify.dev/docs/apps/build/webhooks
+  - Synchronize and fulfill sales orders - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-orders
+  - About webhooks | https://shopify.dev/docs/apps/build/webhooks
+related:
+  - The Pattern Behind Repeated Delivery Status Enquiries | /patterns/the-pattern-behind-repeated-delivery-status-enquiries/
+  - When customers know their order is late before your team does | /patterns/when-customers-know-their-order-is-late-before-your-team-does/
+  - When Order Exceptions Are Managed in Email | /patterns/when-order-exceptions-are-managed-in-email/
 summary: The parcel leaves at nine, the dispatch email goes out at six, and the failed-delivery note reaches the customer before it reaches you. Messages run on a schedule while fulfilment runs on events.
 layout: plain
 ---

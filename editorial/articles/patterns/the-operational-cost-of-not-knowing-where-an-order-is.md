@@ -14,10 +14,14 @@ observable_condition: After dispatch the system only says shipped; locating an o
 primary_identification: Shipment information outside the order record: carrier, tracking number and delivery status are not captured on the shipment, so the business loses visibility once goods leave the building.
 commercial_value_dimensions: Staff capacity, customer experience, delivery reliability, planning accuracy and courier performance management
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-track-packages | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-track-packages
+  - Track packages - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-track-packages
   - https://help.shopify.com/en/manual/orders/status-tracking/add-tracking-numbers | https://help.shopify.com/en/manual/orders/status-tracking/add-tracking-numbers
   - https://help.shopify.com/en/manual/fulfillment/setup/order-status-page/order-tracking | https://help.shopify.com/en/manual/fulfillment/setup/order-status-page/order-tracking
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-set-up-shipping-agents | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-set-up-shipping-agents
+  - How to Set Up Shipping Agents - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-set-up-shipping-agents
+related:
+  - The Cost of Delayed Order-to-Operations Handoffs | /patterns/the-cost-of-delayed-order-to-operations-handoffs/
+  - The Pattern Behind Repeated Delivery Status Enquiries | /patterns/the-pattern-behind-repeated-delivery-status-enquiries/
+  - When Customer Communications Lag Behind Fulfilment Events | /patterns/when-customer-communications-lag-behind-fulfilment-events/
 summary: Once a box leaves the dock, the system just says shipped. Finding it means a dispatch book, three courier portals and a call to the driver, repeated many times a week.
 layout: plain
 ---

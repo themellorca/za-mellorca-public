@@ -10,8 +10,12 @@ published_date: 2027-01-01
 updated_date: 2027-01-01
 eyebrow: Reporting and Decision-Making
 sources:
-  - https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-modern-usage-metrics | https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-modern-usage-metrics
-  - https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh | https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh
+  - Monitor Usage Metrics in Power BI Workspaces (preview) - Power BI | https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-modern-usage-metrics
+  - Configure scheduled refresh - Power BI | https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh
+related:
+  - Why Exception Reporting Is Often More Useful Than Another Dashboard | /insights/why-exception-reporting-is-often-more-useful-than-another-dashboard/
+  - How to Turn Operational Data Into Management Decisions | /insights/how-to-turn-operational-data-into-management-decisions/
+  - How to Design Leading Indicators Instead of Only Lagging Reports | /insights/how-to-design-leading-indicators-instead-of-only-lagging-reports/
 summary: Manual reports cost more than the hours spent building them. A method to inventory recurring reports, cost each production cycle, add errors and delay, and decide which to retire, simplify or automate.
 layout: plain
 ---

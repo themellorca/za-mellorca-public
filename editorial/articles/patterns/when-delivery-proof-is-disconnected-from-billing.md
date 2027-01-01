@@ -14,9 +14,13 @@ observable_condition: Signed delivery slips return with drivers days after deliv
 primary_identification: Evidence disconnected from the transaction: proof of delivery is captured on paper outside the shipment and invoice records, so billing is gated by a manual matching step instead of a delivery status.
 commercial_value_dimensions: Billing speed, cash flow, dispute resolution, revenue completeness and tax invoice compliance
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-combine-shipments-on-a-single-invoice | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-combine-shipments-on-a-single-invoice
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/ui-how-add-link-to-record | https://learn.microsoft.com/en-us/dynamics365/business-central/ui-how-add-link-to-record
-  - https://www.sars.gov.za/businesses-and-employers/tax-invoices/ | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+  - How to combine shipments on a single invoice - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-combine-shipments-on-a-single-invoice
+  - Manage Attachments, Links, and Notes on Cards and Documents - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/ui-how-add-link-to-record
+  - Tax Invoices - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/tax-invoices/
+related:
+  - When customers know their order is late before your team does | /patterns/when-customers-know-their-order-is-late-before-your-team-does/
+  - The Pattern Behind Repeated Delivery Status Enquiries | /patterns/the-pattern-behind-repeated-delivery-status-enquiries/
+  - When Order Exceptions Are Managed in Email | /patterns/when-order-exceptions-are-managed-in-email/
 summary: Signed delivery slips ride around in a cab folder while invoices wait. When proof sits outside the order record, billing slows, disputes drag on and some deliveries are never billed.
 layout: plain
 ---

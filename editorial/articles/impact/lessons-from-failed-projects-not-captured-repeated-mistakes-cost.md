@@ -13,8 +13,12 @@ commercial_domain: Operations
 primary_pain: Lessons from failed or troubled projects are discussed but never captured in a way that changes how future teams quote, plan and deliver
 primary_cost_mechanism: Margin erosion from repeated estimating and planning errors, rework and recovery effort, fees paid to rediscover known answers, and slower learning curves for new project staff
 sources:
-  - https://www.gov.uk/government/publications/project-initiation-lessons-learned-report/project-initiation-lessons-learned-report | https://www.gov.uk/government/publications/project-initiation-lessons-learned-report/project-initiation-lessons-learned-report
-  - https://www.nasa.gov/nasa-lessons-learned/ | https://www.nasa.gov/nasa-lessons-learned/
+  - Project Initiation: Lessons Learned Report | https://www.gov.uk/government/publications/project-initiation-lessons-learned-report/project-initiation-lessons-learned-report
+  - NASA Lessons Learned - NASA | https://www.nasa.gov/nasa-lessons-learned/
+related:
+  - Hiring Blind: The Cost of Not Knowing Your Team's Real Capacity | /impact/team-workload-capacity-unknown-unnecessary-hiring-missed-delivery-cost/
+  - Month-End as a New Project Every Month: The Cost of the Wrong Workflow Model | /impact/recurring-operational-work-managed-as-one-off-projects-wrong-workflow-model-cost/
+  - The Project Nobody Costed: What Untracked Internal Time Really Costs | /impact/projects-time-not-tracked-unknown-internal-delivery-cost/
 summary: A project goes wrong, the team discusses it, and the next team repeats it. Without a way to turn lessons into changed templates and checklists, businesses keep funding the same failures.
 layout: plain
 ---

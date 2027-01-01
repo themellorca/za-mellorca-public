@@ -13,8 +13,12 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR operations manager or HR shared services lead
 budget_owner: HR director or chief operating officer
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/hire-to-retire-manage-cases-requests | https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/hire-to-retire-manage-cases-requests
-  - https://confluence.atlassian.com/servicemanagementserver/setting-up-slas-939926373.html | https://confluence.atlassian.com/servicemanagementserver/setting-up-slas-939926373.html
+  - Manage cases and requests in Dynamics 365 - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/hire-to-retire-manage-cases-requests
+  - Setting up SLAs - Jira Service Management Data Center 11.3 - Atlassian Documentation | https://confluence.atlassian.com/servicemanagementserver/setting-up-slas-939926373.html
+related:
+  - Why employee documents collected by email attachment get lost and exposed | /discovery/employee-documents-collected-as-email-attachments-scatter-personal-information/
+  - One place to see every employee background and compliance check | /discovery/one-place-to-see-every-employee-background-and-compliance-check/
+  - Why benefit changes get typed into HR, payroll and the provider separately | /discovery/benefit-changes-keyed-separately-into-hr-payroll-and-provider-portals/
 summary: A payslip error and a letter for the bank land in the same queue. How to set four HR priority levels, honest response times and a clock both sides can see.
 layout: plain
 ---

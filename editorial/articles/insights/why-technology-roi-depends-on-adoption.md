@@ -10,8 +10,12 @@ published_date: 2027-01-01
 updated_date: 2027-01-01
 eyebrow: Change Management
 sources:
-  - https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-maturity-levels | https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-maturity-levels
-  - https://www.prosci.com/methodology/adkar | https://www.prosci.com/methodology/adkar
+  - Microsoft Fabric adoption roadmap maturity levels - Power BI | https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-maturity-levels
+  - The Prosci ADKAR® Model - Prosci | https://www.prosci.com/methodology/adkar
+related:
+  - How Documentation Reduces Change Risk | /insights/how-documentation-reduces-change-risk/
+  - How to Track Changes to Business Systems | /insights/how-to-track-changes-to-business-systems/
+  - How to Manage Small System Changes Without Creating Chaos | /insights/how-to-manage-small-system-changes-without-creating-chaos/
 summary: Software costs arrive whether or not people change how they work; the benefits do not. Why partial adoption can erase a return, and how to build adoption into the business case.
 layout: plain
 ---

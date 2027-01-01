@@ -13,8 +13,12 @@ commercial_domain: Operations
 primary_pain: Teams do not record how much staff time internal projects consume, so only external spend is visible
 primary_cost_mechanism: Projects approved on understated cost, invisible overruns in internal hours, repeated estimating errors and operational capacity crowded out without warning
 sources:
-  - https://source.acts.co.za/basic-conditions-of-employment-act-1997/bcoe97_31__keeping_of_records.php | https://source.acts.co.za/basic-conditions-of-employment-act-1997/bcoe97_31__keeping_of_records.php
-  - https://support.atlassian.com/jira-software-cloud/docs/log-time-on-an-issue/ | https://support.atlassian.com/jira-software-cloud/docs/log-time-on-an-issue/
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) > Chapter Four : Particulars of employment and remuneration > 31. Keeping of r | https://source.acts.co.za/basic-conditions-of-employment-act-1997/bcoe97_31__keeping_of_records.php
+  - Log time on a work item - Jira Cloud - Atlassian Support | https://support.atlassian.com/jira-software-cloud/docs/log-time-on-an-issue/
+related:
+  - Paying Twice for the Same Mistake: The Cost of Lessons Nobody Captures | /impact/lessons-from-failed-projects-not-captured-repeated-mistakes-cost/
+  - Using AI on an Undocumented Process: The Cost of Automating Ambiguity | /impact/ai-replacing-undocumented-process-automating-ambiguity-cost/
+  - New Branches, Old Habits: The Cost of Copying Inconsistent Processes as You Expand | /impact/opening-new-branches-copying-inconsistent-processes-scaling-bad-operations-cost/
 summary: Internal projects are usually approved on software and consultant spend alone, while the staff hours they consume go unrecorded. The result is business cases built on half the cost, overruns nobody sees and estimates that never improve.
 layout: plain
 ---

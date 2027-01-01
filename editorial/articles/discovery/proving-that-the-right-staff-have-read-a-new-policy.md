@@ -13,8 +13,12 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR manager or compliance officer, with line managers following up
 budget_owner: HR director or managing director
 sources:
-  - https://www.acts.co.za/electronic-communications-and-transactions-act-2002/15__admissibility_and_evidential_weight_of_data_messages | https://www.acts.co.za/electronic-communications-and-transactions-act-2002/15__admissibility_and_evidential_weight_of_data_messages
-  - https://learn.microsoft.com/en-us/dynamics365/human-resources/mss-overview | https://learn.microsoft.com/en-us/dynamics365/human-resources/mss-overview
+  - Electronic Communications and Transactions Act, 2002 (Act No. 25 of 2002) - 15. Admissibility and evidential weight of data messages - Acts | https://www.acts.co.za/electronic-communications-and-transactions-act-2002/15__admissibility_and_evidential_weight_of_data_messages
+  - Manager self service overview - Human Resources - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/human-resources/mss-overview
+related:
+  - When a manager change in HR never reaches approvals, reviews and org charts | /discovery/when-a-manager-change-in-hr-never-reaches-approvals-reviews-and-org-charts/
+  - Moving staff between group companies without duplicate records | /discovery/moving-staff-between-group-companies-without-duplicate-records/
+  - Why benefit changes get typed into HR, payroll and the provider separately | /discovery/benefit-changes-keyed-separately-into-hr-payroll-and-provider-portals/
 summary: Emailing a new policy to everyone proves that it was sent, not that it was read. How to target affected staff, collect acknowledgements and chase the gaps.
 layout: plain
 ---

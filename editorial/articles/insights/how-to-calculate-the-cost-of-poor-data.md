@@ -10,8 +10,12 @@ published_date: 2027-01-01
 updated_date: 2027-01-01
 eyebrow: Data Quality
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+related:
+  - How bad CRM data gets created | /insights/how-bad-crm-data-gets-created/
+  - What a Practical Data Dictionary Looks Like | /insights/what-a-practical-data-dictionary-looks-like/
+  - Why More Fields Usually Do Not Fix Data Quality | /insights/why-more-fields-usually-do-not-fix-data-quality/
 summary: Poor data costs money through correction, failed processes, bad decisions and compliance risk. How to measure quality on the fields that matter, trace each defect to its consequence and put a credible figure on it.
 layout: plain
 ---

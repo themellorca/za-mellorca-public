@@ -13,11 +13,15 @@ problem_domain: Business Continuity & Resilience
 problem_owner: IT manager or infrastructure lead
 budget_owner: IT director or operations director
 sources:
-  - https://aws.amazon.com/message/101925/ | https://aws.amazon.com/message/101925/
-  - https://blog.cloudflare.com/18-november-2025-outage/ | https://blog.cloudflare.com/18-november-2025-outage/
-  - https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/global-services.html | https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/global-services.html
-  - https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
-  - https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
+  - Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia (US-EAST-1) Region | https://aws.amazon.com/message/101925/
+  - Cloudflare outage on November 18, 2025 | https://blog.cloudflare.com/18-november-2025-outage/
+  - Global services - AWS Fault Isolation Boundaries | https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/global-services.html
+  - Manage emergency access admin accounts - Microsoft Entra ID | https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+  - Architecture strategies for performing failure mode analysis - Microsoft Azure Well-Architected Framework | https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis
+related:
+  - Continuity and cyber recovery plans disagree on what comes first | /discovery/continuity-and-cyber-recovery-plans-disagree-on-what-comes-first/
+  - Third-party recovery commitments are not linked to contracts | /discovery/when-a-suppliers-recovery-promise-is-not-written-into-your-contract/
+  - Recovery environments drift from production | /discovery/why-recovery-environments-quietly-drift-away-from-production/
 summary: Plans list servers and applications, then assume staff can log in and names resolve. How to add the shared services that every recovery step quietly needs.
 layout: plain
 ---

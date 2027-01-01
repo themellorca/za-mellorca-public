@@ -13,8 +13,12 @@ commercial_domain: Operations
 primary_pain: Recurring operational routines are re-planned and re-assigned as new projects every cycle
 primary_cost_mechanism: Labour cost of repeated planning and kick-offs, penalties and rework from missed steps, duplicated or conflicting assignments and management time spent chasing completion
 sources:
-  - https://support.microsoft.com/en-us/office/recurring-tasks-in-planner-9f2561ee-45ee-4834-955b-c457f8bb0490 | https://support.microsoft.com/en-us/office/recurring-tasks-in-planner-9f2561ee-45ee-4834-955b-c457f8bb0490
-  - https://learn.microsoft.com/en-us/graph/planner-task-recurrence-overview | https://learn.microsoft.com/en-us/graph/planner-task-recurrence-overview
+  - Recurring tasks in Planner - Microsoft Support | https://support.microsoft.com/en-us/office/recurring-tasks-in-planner-9f2561ee-45ee-4834-955b-c457f8bb0490
+  - Configuring task recurrence in Planner (preview) - Microsoft Graph | https://learn.microsoft.com/en-us/graph/planner-task-recurrence-overview
+related:
+  - When Every Project Runs Through One Person: The Cost of a Coordination Bottleneck | /impact/projects-depend-on-one-person-connecting-departments-coordination-bottleneck-cost/
+  - Growth That Adds Admin Faster Than Output: The Margin Cost of Complexity | /impact/business-growth-administration-outpacing-productive-capacity-margin-cost/
+  - Paying Twice for the Same Mistake: The Cost of Lessons Nobody Captures | /impact/lessons-from-failed-projects-not-captured-repeated-mistakes-cost/
 summary: Routine work such as month-end, compliance renewals and maintenance is often rebuilt as a fresh project each cycle. The business pays for re-planning predictable work, and steps that depend on memory are missed.
 layout: plain
 ---

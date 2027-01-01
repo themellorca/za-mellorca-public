@@ -13,8 +13,12 @@ commercial_domain: Data and Reporting
 primary_pain: Management dashboards show activity volumes and utilisation but not where work is stuck, why, or whether customer and business outcomes are being met
 primary_cost_mechanism: Late discovery of blocked work leading to penalties, credits and lost accounts, teams optimising for activity, management time spent chasing information, misallocated hiring, and reporting labour without decision value
 sources:
-  - https://kanbanguides.org/english/ | https://kanbanguides.org/english/
-  - https://dora.dev/guides/dora-metrics-four-keys/ | https://dora.dev/guides/dora-metrics-four-keys/
+  - The Kanban Guide - May 2025 (latest) - Kanban Guides | https://kanbanguides.org/english/
+  - DORA - DORA’s software delivery performance metrics | https://dora.dev/guides/dora-metrics-four-keys/
+related:
+  - Measuring Activity Instead of Outcomes: The Cost of Rewarding Busy Work | /impact/measuring-activity-not-business-outcomes-rewarding-busy-work-value-cost/
+  - The cost of copying data from one system into another | /impact/pain-employees-duplicated-data-entry/
+  - Closed Is Not Resolved: The Cost of Measuring Ticket Closure Instead of Outcomes | /impact/service-metrics-ticket-closure-not-actual-resolution-wrong-outcome-cost/
 summary: Dashboards full of call counts, tickets closed and utilisation look healthy while orders sit stuck. Reporting that measures effort instead of flow and outcomes lets problems reach customers first.
 layout: plain
 ---
