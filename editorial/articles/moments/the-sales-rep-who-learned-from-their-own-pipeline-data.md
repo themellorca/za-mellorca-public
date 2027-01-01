@@ -15,9 +15,13 @@ human_dividend: Optionality: seeing their own activity and pipeline history lets
 trade_off: Logging activity takes time; data can be used to micromanage; patterns in small samples can mislead; some reps may find the detail discouraging at first.
 epistemic_state: HYPOTHESISED: reasoned from vendor CRM documentation, established ideas about formative feedback and workplace support guidance, not from measured outcomes in South African sales teams; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/sales/manage-activities | https://learn.microsoft.com/en-us/dynamics365/sales/manage-activities
-  - https://en.wikipedia.org/wiki/Formative_assessment | https://en.wikipedia.org/wiki/Formative_assessment
-  - https://www.hse.gov.uk/stress/standards/support.htm | https://www.hse.gov.uk/stress/standards/support.htm
+  - Track and manage activities | https://learn.microsoft.com/en-us/dynamics365/sales/manage-activities
+  - Formative assessment - Wikipedia | https://en.wikipedia.org/wiki/Formative_assessment
+  - Management Standards - Support - HSE | https://www.hse.gov.uk/stress/standards/support.htm
+related:
+  - The Learner Whose Progress Isn't Recorded Anywhere | /moments/the-learner-whose-progress-isnt-recorded-anywhere/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
+  - The Owner Learning to Read Their Own Numbers | /moments/the-owner-learning-to-read-their-own-numbers/
 summary: Sales data is usually collected for managers and forecasts. When reps can see their own record of calls, quotes and follow-ups, it becomes a tool for learning rather than a scoreboard.
 layout: plain
 ---

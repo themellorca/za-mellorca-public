@@ -15,9 +15,13 @@ human_dividend: Time and optionality: removing repetitive tasks first gives the 
 trade_off: Automation needs setup and upkeep; some repetitive work is a useful way to learn the basics; freed time can be absorbed by more of the same work; staff may worry about job security.
 epistemic_state: HYPOTHESISED: reasoned from site reliability engineering practice on toil, vendor automation documentation and workplace control guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://learn.microsoft.com/en-us/power-automate/overview-cloud | https://learn.microsoft.com/en-us/power-automate/overview-cloud
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Overview of cloud flows - Power Automate | https://learn.microsoft.com/en-us/power-automate/overview-cloud
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - When Professional Development Budgets Go Unused | /moments/when-professional-development-budgets-go-unused/
+  - Why Skills Shortages Are Partly a Workflow Problem | /moments/why-skills-shortages-are-partly-a-workflow-problem/
+  - Why Reflection Needs Slack in the Week | /moments/why-reflection-needs-slack-in-the-week/
 summary: Training budgets and development plans assume people have time to learn. In many admin teams they do not, because repetitive work fills the week. Why removing repetition is often the first step in growing capability.
 layout: plain
 ---

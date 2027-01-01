@@ -15,9 +15,13 @@ human_dividend: Optionality: a run of small, visible improvements chosen with th
 trade_off: Small wins can distract from larger structural problems; progress can feel slow to owners; some improvements will still fail; enthusiasm can fade without follow-through.
 epistemic_state: HYPOTHESISED: reasoned from established continuous improvement concepts and change management guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Kaizen | https://en.wikipedia.org/wiki/Kaizen
-  - https://en.wikipedia.org/wiki/PDCA | https://en.wikipedia.org/wiki/PDCA
-  - https://www.hse.gov.uk/stress/standards/change.htm | https://www.hse.gov.uk/stress/standards/change.htm
+  - Kaizen - Wikipedia | https://en.wikipedia.org/wiki/Kaizen
+  - PDCA - Wikipedia | https://en.wikipedia.org/wiki/PDCA
+  - Management Standards - Change - HSE | https://www.hse.gov.uk/stress/standards/change.htm
+related:
+  - When Learning a New System Feels Like Starting Over | /moments/when-learning-a-new-system-feels-like-starting-over/
+  - When Experiments Are Impossible Because Systems Are Fragile | /moments/when-experiments-are-impossible-because-systems-are-fragile/
+  - When Tools Are Chosen Without Asking Who Will Use Them | /moments/when-tools-are-chosen-without-asking-who-will-use-them/
 summary: Teams that have lived through failed system projects meet every new change with doubt. Starting with one small, visible improvement can rebuild belief that change is possible, before anything bigger is attempted.
 layout: plain
 ---

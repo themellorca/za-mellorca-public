@@ -15,9 +15,13 @@ human_dividend: Optionality: when data refreshes automatically and is shared, th
 trade_off: Faster data can tempt overreaction to noise; automation needs clean sources and upkeep; dashboards can replace conversation; small businesses may lack skills to maintain them.
 epistemic_state: HYPOTHESISED: reasoned from organisational learning concepts, vendor documentation on data refresh and public sector data guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Learning_organization | https://en.wikipedia.org/wiki/Learning_organization
-  - https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh | https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh
-  - https://www.gov.uk/guidance/make-better-use-of-data | https://www.gov.uk/guidance/make-better-use-of-data
+  - Learning organization - Wikipedia | https://en.wikipedia.org/wiki/Learning_organization
+  - Configure scheduled refresh - Power BI | https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh
+  - Make better use of data | https://www.gov.uk/guidance/make-better-use-of-data
+related:
+  - Why Shared Playbooks Speed Up Every New Starter | /moments/why-shared-playbooks-speed-up-every-new-starter/
+  - When Feedback Arrives Too Late to Learn From | /moments/when-feedback-arrives-too-late-to-learn-from/
+  - When Professional Development Budgets Go Unused | /moments/when-professional-development-budgets-go-unused/
 summary: A business can only adjust as quickly as it finds out what happened. When reports arrive weeks late and are rebuilt by hand, every lesson comes too late to act on. How faster, shared data shortens the learning loop.
 layout: plain
 ---

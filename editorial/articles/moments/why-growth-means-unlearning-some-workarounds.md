@@ -15,9 +15,13 @@ human_dividend: Optionality: once the workaround is replaced by a repeatable met
 trade_off: New methods have teething problems; people can feel their expertise is being dismissed; some workarounds encode real exceptions that must not be lost; change takes time away from daily work.
 epistemic_state: HYPOTHESISED: reasoned from organisational learning concepts, change management guidance and vendor documentation, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/Learning_organization | https://en.wikipedia.org/wiki/Learning_organization
-  - https://www.hse.gov.uk/stress/standards/change.htm | https://www.hse.gov.uk/stress/standards/change.htm
-  - https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a | https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a
+  - Learning organization - Wikipedia | https://en.wikipedia.org/wiki/Learning_organization
+  - Management Standards - Change - HSE | https://www.hse.gov.uk/stress/standards/change.htm
+  - About Power Query in Excel - Microsoft Support | https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a
+related:
+  - The apprentice who learns workarounds instead of craft | /moments/the-apprentice-who-learns-workarounds-instead-of-craft/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
+  - Why Small Businesses Struggle to Grow Their People | /moments/why-small-businesses-struggle-to-grow-their-people/
 summary: The clever fixes that kept a small finance office running can become the thing that holds it back. Why growing businesses have to let go of trusted workarounds, and how to do it without making people feel foolish.
 layout: plain
 ---
