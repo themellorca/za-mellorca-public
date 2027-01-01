@@ -14,8 +14,12 @@ observable_condition: AI makes one step, such as typing up job cards, much faste
 primary_identification: Task-level AI inside a workflow designed around old constraints: sequence, batching, capture points and roles were built around limits AI has removed and have not been revisited.
 commercial_value_dimensions: Cash flow, customer experience, capacity and return on AI investment
 sources:
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
-  - https://learn.microsoft.com/en-us/power-automate/process-mining-overview | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Overview of process mining in Power Automate - Power Automate | https://learn.microsoft.com/en-us/power-automate/process-mining-overview
+related:
+  - Why AI Governance Must Be Designed Into the Workflow | /patterns/why-ai-governance-must-be-designed-into-the-workflow/
+  - When your business wants agents but has no defined workflow | /patterns/when-your-business-wants-agents-but-has-no-defined-workflow/
+  - Why buying AI does not automatically create business value | /patterns/why-buying-ai-does-not-automatically-create-business-value/
 summary: Batches, re-keying and paper forms often exist only because one step used to be slow. Why AI that speeds that step up should prompt a redesign of the steps around it.
 layout: plain
 ---

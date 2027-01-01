@@ -15,9 +15,13 @@ human_dividend: Optionality: a few simple systems set up early keep the business
 trade_off: Setting up systems takes time from selling; early systems may need replacing; too much process can stifle a young business; tools cost money when cash is tight.
 epistemic_state: HYPOTHESISED: reasoned from tax record-keeping requirements, published small business support information and established ideas about standard procedures, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.sars.gov.za/client-segments/record-keeping/ | https://www.sars.gov.za/client-segments/record-keeping/
-  - https://www.gov.za/faq/finance-business/where-do-i-get-assistance-establish-small-business | https://www.gov.za/faq/finance-business/where-do-i-get-assistance-establish-small-business
-  - https://en.wikipedia.org/wiki/Standard_operating_procedure | https://en.wikipedia.org/wiki/Standard_operating_procedure
+  - Record keeping - South African Revenue Service | https://www.sars.gov.za/client-segments/record-keeping/
+  - Where do I get assistance to establish a small business? - South African Government | https://www.gov.za/faq/finance-business/where-do-i-get-assistance-establish-small-business
+  - Standard operating procedure - Wikipedia | https://en.wikipedia.org/wiki/Standard_operating_procedure
+related:
+  - When Professional Development Budgets Go Unused | /moments/when-professional-development-budgets-go-unused/
+  - The Owner Learning to Read Their Own Numbers | /moments/the-owner-learning-to-read-their-own-numbers/
+  - Why Small Businesses Struggle to Grow Their People | /moments/why-small-businesses-struggle-to-grow-their-people/
 summary: In the first year of a business, every process is still being invented. That makes it the cheapest moment to choose good habits for records, money and handovers. Why early systems keep future choices open, and what is worth setting up first.
 layout: plain
 ---

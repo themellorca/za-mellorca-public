@@ -15,8 +15,12 @@ human_dividend: Optionality and time: moving routine work to junior staff and to
 trade_off: Handing over routine work needs training and checking; juniors make mistakes at first; automation needs setting up; some experienced people value routine work as a calm part of their day.
 epistemic_state: HYPOTHESISED: reasoned from workplace control guidance and established job design ideas, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
-  - https://en.wikipedia.org/wiki/Job_enrichment | https://en.wikipedia.org/wiki/Job_enrichment
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+  - Job enrichment - Wikipedia | https://en.wikipedia.org/wiki/Job_enrichment
+related:
+  - Why Knowledge Leaves With the Person Who Leaves | /moments/why-knowledge-leaves-with-the-person-who-leaves/
+  - The Manager Who Can Finally Coach Instead of Check | /moments/the-manager-who-can-finally-coach-instead-of-check/
+  - Why Clear Standards Make Room for Creativity | /moments/why-clear-standards-make-room-for-creativity/
 summary: The senior bookkeeper with twenty years of judgement spends their mornings matching bank lines by hand. Why experience so often ends up doing the most routine work, what it costs in dignity and time, and how to hand that work to people and tools better suited to it.
 layout: plain
 ---

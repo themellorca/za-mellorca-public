@@ -10,11 +10,15 @@ published_date: 2026-12-31
 updated_date: 2026-12-31
 eyebrow: Data and Systems
 sources:
-  - https://www.gov.uk/guidance/define-your-purchasing-strategy | https://www.gov.uk/guidance/define-your-purchasing-strategy
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://www.writethedocs.org/guide/docs-as-code/ | https://www.writethedocs.org/guide/docs-as-code/
-  - https://csrc.nist.gov/pubs/sp/800/128/upd1/final | https://csrc.nist.gov/pubs/sp/800/128/upd1/final
-  - https://martinfowler.com/bliki/TechnicalDebt.html | https://martinfowler.com/bliki/TechnicalDebt.html
+  - Define your purchasing strategy | https://www.gov.uk/guidance/define-your-purchasing-strategy
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Docs as code | https://www.writethedocs.org/guide/docs-as-code/
+  - SP 800-128, Guide for Security-Focused Configuration Management of Information Systems - CSRC | https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+  - Technical Debt | https://martinfowler.com/bliki/TechnicalDebt.html
+related:
+  - What a Trusted Operational Data Foundation Looks Like | /insights/what-a-trusted-operational-data-foundation-looks-like/
+  - How Cloud Services Change Business Infrastructure Decisions | /insights/how-cloud-services-change-business-infrastructure-decisions/
+  - Why Real-Time Data Is Not Always Necessary | /insights/why-real-time-data-is-not-always-necessary/
 summary: A maintainable foundation is one an ordinary capable person can understand, change safely and hand over. The visible signs: few well-chosen systems, clear records, owned accounts, current documentation, recorded changes and regular review.
 layout: plain
 ---

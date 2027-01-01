@@ -13,8 +13,12 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Support or customer service manager
 budget_owner: Operations director or financial director
 sources:
-  - https://www.nao.org.uk/reports/hmrc-customer-service/ | https://www.nao.org.uk/reports/hmrc-customer-service/
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/capacity-profiles | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/capacity-profiles
+  - HMRC customer service - NAO report | https://www.nao.org.uk/reports/hmrc-customer-service/
+  - Create and manage capacity profiles in Dynamics 365 Customer Service and Dynamics 365 Contact Center | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/capacity-profiles
+related:
+  - One outage, hundreds of tickets: handling a shared incident in the help desk | /discovery/one-outage-creates-hundreds-of-separate-support-tickets/
+  - When support cases bounce between regional teams and nobody owns them | /discovery/support-cases-bounce-between-regional-teams-with-no-clear-owner/
+  - Support tickets arrive without customer or product context | /discovery/support-tickets-arrive-without-customer-or-product-context-at-intake/
 summary: Two teams with 300 tickets each can have very different workloads. How to weight tickets by effort and plan support staffing on hours instead of counts.
 layout: plain
 ---

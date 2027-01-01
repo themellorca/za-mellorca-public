@@ -10,9 +10,13 @@ published_date: 2026-12-31
 updated_date: 2026-12-31
 eyebrow: Automation
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction | https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction
-  - https://12factor.net/config | https://12factor.net/config
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Choosing technology: an introduction | https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction
+  - The Twelve-Factor App | https://12factor.net/config
+related:
+  - What business automation should actually solve | /insights/what-business-automation-should-actually-solve/
+  - Why automation projects fail after the demo | /insights/why-automations-that-worked-in-the-demo-stop-working-in-production/
+  - Why Maintainability Matters More Than Cleverness in Automation | /insights/why-maintainability-matters-more-than-cleverness-in-automation/
 summary: Automation succeeds or stalls on foundations laid years earlier. The infrastructure choices that make later automation cheap: clean records, systems with real APIs, business-owned accounts, separated configuration and visible runs.
 layout: plain
 ---

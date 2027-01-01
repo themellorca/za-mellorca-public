@@ -13,10 +13,14 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR manager, jointly with the payroll manager
 budget_owner: Financial director or HR director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/hire-to-retire-onboard-transfer-employees | https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/hire-to-retire-onboard-transfer-employees
+  - Overview of the Transfer workers business process - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/guidance/business-processes/hire-to-retire-onboard-transfer-employees
   - https://www.sars.gov.za/wp-content/uploads/Ops/Guides/EMP-GEN-02-G01-A-Guide-to-the-Employer-Reconciliation-Process-External-Guide.pdf | https://www.sars.gov.za/wp-content/uploads/Ops/Guides/EMP-GEN-02-G01-A-Guide-to-the-Employer-Reconciliation-Process-External-Guide.pdf
-  - https://www.acts.co.za/labour/197__transfer_of_contract_of_employment | https://www.acts.co.za/labour/197__transfer_of_contract_of_employment
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
+  - Labour Relations Act, 1995 (Act No. 66 of 1995) - 197. Transfer of contract of employment - Acts Online | https://www.acts.co.za/labour/197__transfer_of_contract_of_employment
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+related:
+  - Job changes updated in HR but not in downstream systems | /discovery/job-changes-updated-in-hr-but-not-in-downstream-systems/
+  - When a manager change in HR never reaches approvals, reviews and org charts | /discovery/when-a-manager-change-in-hr-never-reaches-approvals-reviews-and-org-charts/
+  - Why contractor records live outside HR and what it costs at payroll time | /discovery/contractor-records-kept-outside-hr-and-payroll-workforce-register/
 summary: A transfer between entities often leaves one person with two HR profiles, two leave balances and two logins. How to keep one person record and move the job.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Sales Operations & CRM
 problem_owner: Head of sales, supported by sales or revenue operations
 budget_owner: Sales director or managing director
 sources:
-  - https://knowledge.hubspot.com/reports/create-sales-reports-with-the-sales-reports-analytics-tool | https://knowledge.hubspot.com/reports/create-sales-reports-with-the-sales-reports-analytics-tool
-  - https://knowledge.hubspot.com/records/view-record-property-history | https://knowledge.hubspot.com/records/view-record-property-history
-  - https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales | https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+  - Create sales reports in the sales analytics suite | https://knowledge.hubspot.com/reports/create-sales-reports-with-the-sales-reports-analytics-tool
+  - View a record | https://knowledge.hubspot.com/records/view-record-property-history
+  - Removed or deprecated features in Dynamics 365 Sales | https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+related:
+  - Opportunities remain open long after buyers go quiet | /discovery/why-dead-deals-stay-open-in-the-crm-and-distort-the-sales-forecast/
+  - Territory changes leave open deals with owners who no longer cover them | /discovery/territory-changes-leave-open-deals-with-owners-who-no-longer-cover-them/
+  - CRM automations that create follow-up tasks nobody owns | /discovery/crm-automations-create-follow-up-tasks-nobody-owns/
 summary: The forecast dropped R2 million since last week and nobody can say which deals moved. How to capture changes and explain every shift in minutes.
 layout: plain
 ---

@@ -15,9 +15,13 @@ human_dividend: Predictability: when answers are written into a shared, reviewed
 trade_off: Knowledge bases take effort to build and maintain; written answers can be wrong; slower replies frustrate customers in a hurry; recognition schemes can be gamed too.
 epistemic_state: HYPOTHESISED: reasoned from vendor documentation on knowledge management, the concept of tacit knowledge and workplace role guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/use/overview-knowledge-management | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/overview-knowledge-management
-  - https://en.wikipedia.org/wiki/Tacit_knowledge | https://en.wikipedia.org/wiki/Tacit_knowledge
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
+  - Overview of knowledge management | https://learn.microsoft.com/en-us/dynamics365/customer-service/use/overview-knowledge-management
+  - Tacit knowledge - Wikipedia | https://en.wikipedia.org/wiki/Tacit_knowledge
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+related:
+  - Why Knowledge Leaves With the Person Who Leaves | /moments/why-knowledge-leaves-with-the-person-who-leaves/
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
+  - Why Shared Playbooks Speed Up Every New Starter | /moments/why-shared-playbooks-speed-up-every-new-starter/
 summary: In many teams the person seen as the expert is simply the one who replies first. Why speed in the inbox is a poor proxy for knowledge, who it leaves out, and how shared answers change the picture.
 layout: plain
 ---

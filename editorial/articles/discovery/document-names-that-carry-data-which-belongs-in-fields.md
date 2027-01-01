@@ -13,8 +13,12 @@ problem_domain: Knowledge & Document Operations
 problem_owner: Operations manager or document controller
 budget_owner: COO or CIO
 sources:
-  - https://learn.microsoft.com/en-us/sharepoint/managed-metadata | https://learn.microsoft.com/en-us/sharepoint/managed-metadata
-  - https://learn.microsoft.com/en-us/office365/servicedescriptions/sharepoint-online-service-description/sharepoint-online-limits | https://learn.microsoft.com/en-us/office365/servicedescriptions/sharepoint-online-service-description/sharepoint-online-limits
+  - Introduction to managed metadata - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/managed-metadata
+  - SharePoint limits - Service Descriptions | https://learn.microsoft.com/en-us/office365/servicedescriptions/sharepoint-online-service-description/sharepoint-online-limits
+related:
+  - Project documents that are kept long after anyone needs them | /discovery/project-documents-kept-long-after-anyone-needs-them/
+  - Shared drives still mirror the organisation chart from years ago | /discovery/shared-drives-still-mirror-the-old-organisation-chart/
+  - Operational knowledge kept in personal folders | /discovery/operational-knowledge-kept-in-personal-folders/
 summary: Client codes, dates, statuses and versions packed into file names break as soon as someone types them differently. How to move that information into metadata people can filter and trust.
 layout: plain
 ---

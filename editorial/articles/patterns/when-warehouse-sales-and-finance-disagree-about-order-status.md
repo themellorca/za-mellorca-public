@@ -14,8 +14,12 @@ observable_condition: Sales, warehouse and finance give a customer different ans
 primary_identification: Status vocabulary without shared definitions: one status label is expected to describe acceptance, shipment, invoicing and payment, so each department sets and reads it by its own definition.
 commercial_value_dimensions: Customer trust, cash collection, staff time and reliability of management information
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-invoice-sales | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-invoice-sales
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-sell-products | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-sell-products
+  - Invoice sales - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-invoice-sales
+  - Create a customer sales order and sell products - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-sell-products
+related:
+  - The Pattern Behind Repeated Delivery Status Enquiries | /patterns/the-pattern-behind-repeated-delivery-status-enquiries/
+  - Why returns become a cross-department investigation | /patterns/why-returns-become-a-cross-department-investigation/
+  - Why Manual Picking or Allocation Rules Become Bottlenecks | /patterns/why-manual-picking-or-allocation-rules-become-bottlenecks/
 summary: Sales says complete, the warehouse says back order, finance says overdue. Often each is right by its own definition, because one status label is being asked to mean several different events.
 layout: plain
 ---

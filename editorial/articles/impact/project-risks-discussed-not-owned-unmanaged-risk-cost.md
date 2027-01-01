@@ -13,9 +13,13 @@ commercial_domain: Project Operations
 primary_pain: Project risks are raised and discussed in meetings but never assigned to a named owner with a response, a check date or a warning sign
 primary_cost_mechanism: Foreseeable go-live delays with extra consultant fees and unused licences, emergency manual workarounds, higher cost of late fixes and customer-facing errors during system changes
 sources:
-  - https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts | https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
-  - https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification | https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification
-  - https://csrc.nist.gov/glossary/term/risk_register | https://csrc.nist.gov/glossary/term/risk_register
+  - The Orange Book Management of Risk – Principles and Concepts | https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
+  - Gate 1 review: Business Justification | https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification
+  - Risk Register - Glossary - CSRC | https://csrc.nist.gov/glossary/term/risk_register
+related:
+  - Starting Work Without a Defined Scope: The Cost of Rework and Runaway Projects | /impact/work-started-without-scope-or-success-criteria-rework-expansion-cost/
+  - Four Teams, Four Tracking Methods: The Cost of Fragmented Portfolio Visibility | /impact/incompatible-project-tracking-methods-fragmented-portfolio-visibility-cost/
+  - When Sign-Off Takes Longer Than the Work: The Cost of Governance Bottlenecks | /impact/project-approvals-slower-than-the-work-governance-bottleneck-cost/
 summary: A warning raised in the first project meeting and nodded through for weeks can still derail a launch. When nobody is named to act on a risk, foreseeable problems arrive as emergencies.
 layout: plain
 ---

@@ -14,9 +14,13 @@ observable_condition: After automation or an AI agent takes over routine steps, 
 primary_identification: Unchanged roles around changed work: the business added a machine performer without redefining people's jobs from performing each step to directing, reviewing, deciding exceptions and owning outcomes.
 commercial_value_dimensions: Productivity, quality, staff capacity and retention, operational risk and return on automation investment
 sources:
-  - https://www.anthropic.com/engineering/building-effective-agents | https://www.anthropic.com/engineering/building-effective-agents
-  - https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information | https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information
-  - https://www.nist.gov/itl/ai-risk-management-framework | https://www.nist.gov/itl/ai-risk-management-framework
+  - Building Effective AI Agents | https://www.anthropic.com/engineering/building-effective-agents
+  - Request information from human review in agent flows - Microsoft Copilot Studio | https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information
+  - AI Risk Management Framework | https://www.nist.gov/itl/ai-risk-management-framework
+related:
+  - Why AI Readiness Is an Operating Model Question | /patterns/why-ai-readiness-is-an-operating-model-question/
+  - Why buying AI does not automatically create business value | /patterns/why-buying-ai-does-not-automatically-create-business-value/
+  - When Human Review Becomes the New Bottleneck | /patterns/when-human-review-becomes-the-new-bottleneck/
 summary: Automation and AI agents turn staff from doers into directors of work. Without new roles, decision rights and measures, teams re-check everything and the promised capacity never appears.
 layout: plain
 ---

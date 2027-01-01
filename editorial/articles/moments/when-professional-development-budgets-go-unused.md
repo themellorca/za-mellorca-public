@@ -15,9 +15,13 @@ human_dividend: Optionality: when time, cover and approvals are planned, people 
 trade_off: Releasing staff for training costs output; cover arrangements take effort; some courses are poor value; trained staff may leave for better offers.
 epistemic_state: HYPOTHESISED: reasoned from published skills levy information and workplace standards on skill development and workload, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.sars.gov.za/types-of-tax/skills-development-levy/ | https://www.sars.gov.za/types-of-tax/skills-development-levy/
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
-  - https://www.hse.gov.uk/stress/standards/demands.htm | https://www.hse.gov.uk/stress/standards/demands.htm
+  - Skills Development Levy - South African Revenue Service | https://www.sars.gov.za/types-of-tax/skills-development-levy/
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+  - Management Standards - Demands - HSE | https://www.hse.gov.uk/stress/standards/demands.htm
+related:
+  - The Young Business Owner Building Systems Before Habits Set | /moments/the-young-business-owner-building-systems-before-habits-set/
+  - When Experiments Are Impossible Because Systems Are Fragile | /moments/when-experiments-are-impossible-because-systems-are-fragile/
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
 summary: The money for courses is set aside every year and comes back largely unspent. Not because nobody wants to learn, but because nobody can find the time, the cover or the paperwork. Why development budgets sit idle and how to unlock them.
 layout: plain
 ---

@@ -15,9 +15,13 @@ human_dividend: Autonomy and optionality: with agreed decision rights and approv
 trade_off: Delegated decisions will sometimes be wrong; setting up flows and rules takes time; licences cost money; some leaders will feel a loss of control; tools cannot fix a lack of trust.
 epistemic_state: HYPOTHESISED: reasoned from vendor documentation on approval workflows, the responsibility assignment model and workplace control guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
-  - https://en.wikipedia.org/wiki/Responsibility_assignment_matrix | https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
-  - https://www.hse.gov.uk/stress/standards/control.htm | https://www.hse.gov.uk/stress/standards/control.htm
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Responsibility assignment matrix - Wikipedia | https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
+  - Management Standards - Control - HSE | https://www.hse.gov.uk/stress/standards/control.htm
+related:
+  - The Promotion Nobody Can Take Because the Role Can't Be Covered | /moments/the-promotion-nobody-can-take-because-the-role-cant-be-covered/
+  - Why Clear Standards Make Room for Creativity | /moments/why-clear-standards-make-room-for-creativity/
+  - The Team That Learns Faster Because Mistakes Are Visible | /moments/the-team-that-learns-faster-because-mistakes-are-visible/
 summary: A newly promoted team leader keeps every approval for themselves, because the tools give no other way to stay informed. How clear decision rights and simple approval flows make delegation possible.
 layout: plain
 ---

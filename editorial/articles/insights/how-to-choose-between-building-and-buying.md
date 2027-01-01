@@ -10,8 +10,12 @@ published_date: 2026-12-30
 updated_date: 2026-12-30
 eyebrow: Software Selection
 sources:
-  - https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction | https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction
-  - https://www.gov.uk/guidance/define-your-purchasing-strategy | https://www.gov.uk/guidance/define-your-purchasing-strategy
+  - Choosing technology: an introduction | https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction
+  - Define your purchasing strategy | https://www.gov.uk/guidance/define-your-purchasing-strategy
+related:
+  - Why Cheap Software Can Create Expensive Work | /insights/why-cheap-software-can-create-expensive-work-for-your-team/
+  - Consultant, Implementer or Managed Operator: What Does the Business Actually Need? | /insights/consultant-implementer-or-managed-operator-what-does-the-business-actually-need/
+  - What Vendor Lock-In Actually Means | /insights/what-vendor-lock-in-actually-means/
 summary: Buy what is common to every business and build only where your way of working is genuinely different and worth defending. A practical test, the full costs on each side, and the middle options most firms overlook.
 layout: plain
 ---

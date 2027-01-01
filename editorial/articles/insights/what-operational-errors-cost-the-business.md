@@ -10,9 +10,13 @@ published_date: 2026-12-31
 updated_date: 2026-12-31
 eyebrow: Process Improvement
 sources:
-  - https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
-  - https://popia.co.za/section-16-quality-of-information/ | https://popia.co.za/section-16-quality-of-information/
-  - https://sre.google/sre-book/postmortem-culture/ | https://sre.google/sre-book/postmortem-culture/
+  - The Government Data Quality Framework | https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework
+  - Section 16 Quality of information - POPIA | https://popia.co.za/section-16-quality-of-information/
+  - Google SRE - Blameless Postmortem for System Resilience | https://sre.google/sre-book/postmortem-culture/
+related:
+  - How to Measure the Cost of Operational Friction | /insights/how-to-measure-the-cost-of-operational-friction/
+  - How to Prioritise Operational Improvements Month by Month | /insights/how-to-prioritise-operational-improvements-month-by-month/
+  - How to Reduce Operational Work Without Cutting Necessary Controls | /insights/how-to-reduce-operational-work-without-cutting-necessary-controls/
 summary: An error costs far more than the minute it took to make. The layers of cost, from detection and correction to customer impact, cash delay and compliance exposure, and how to count them for your own business.
 layout: plain
 ---

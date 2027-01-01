@@ -14,8 +14,12 @@ observable_condition: Pickers wait each morning while one person decides which l
 primary_identification: Rules held as personal judgement: allocation, priority, split and pick-grouping rules are applied by hand per order instead of configured in the system, so throughput is capped by one person's attention.
 commercial_value_dimensions: Fulfilment speed, picking productivity, shipping cost, customer experience and key-person risk
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/warehouse-how-to-pick-items-for-warehouse-shipment | https://learn.microsoft.com/en-us/dynamics365/business-central/warehouse-how-to-pick-items-for-warehouse-shipment
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/warehouse-setup-warehouse | https://learn.microsoft.com/en-us/dynamics365/business-central/warehouse-setup-warehouse
+  - Pick items for warehouse shipment - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/warehouse-how-to-pick-items-for-warehouse-shipment
+  - Configure warehouse processes - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/warehouse-setup-warehouse
+related:
+  - When Warehouse, Sales and Finance Disagree About Order Status | /patterns/when-warehouse-sales-and-finance-disagree-about-order-status/
+  - Why returns become a cross-department investigation | /patterns/why-returns-become-a-cross-department-investigation/
+  - When Fulfilment Capacity Depends on Spreadsheet Trackers | /patterns/when-fulfilment-capacity-depends-on-spreadsheet-trackers/
 summary: Which location ships, who gets scarce stock and how picks are grouped are business rules. When one person applies them by hand each morning, the warehouse waits and decisions vary.
 layout: plain
 ---

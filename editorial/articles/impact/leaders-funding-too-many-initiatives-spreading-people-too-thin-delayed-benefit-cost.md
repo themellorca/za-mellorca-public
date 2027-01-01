@@ -15,7 +15,11 @@ primary_cost_mechanism: Delayed benefits across the portfolio, switching and coo
 sources:
   - https://www.nao.org.uk/wp-content/uploads/2017/09/Framework-to-review-programme.pdf | https://www.nao.org.uk/wp-content/uploads/2017/09/Framework-to-review-programme.pdf
   - https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work | https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work
-  - https://support.atlassian.com/jira-software-cloud/docs/configure-columns/ | https://support.atlassian.com/jira-software-cloud/docs/configure-columns/
+  - Configure columns - Jira Cloud - Atlassian Support | https://support.atlassian.com/jira-software-cloud/docs/configure-columns/
+related:
+  - When Every Project Runs Through One Person: The Cost of a Coordination Bottleneck | /impact/projects-depend-on-one-person-connecting-departments-coordination-bottleneck-cost/
+  - "On track" until it isn't: The cost of discovering delays too late | /impact/work-status-unknown-delays-discovered-late-cost/
+  - Service Managers as Report Builders: The Cost of Poor Service Visibility | /impact/service-managers-compiling-support-performance-reports-by-hand-management-cost/
 summary: Approving every good idea at once spreads the same few managers and specialists across a dozen projects. Benefits arrive months late, core operations lose attention and some initiatives are abandoned after spend has already gone in.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Customer service manager or claims manager
 budget_owner: Operations director
 sources:
-  - https://www.acts.co.za/electronic-communications-and-transactions-act-2002/15__admissibility_and_evidential_weight_of_data_messages | https://www.acts.co.za/electronic-communications-and-transactions-act-2002/15__admissibility_and_evidential_weight_of_data_messages
-  - https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/ | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
-  - https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/add-attachment-control | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/add-attachment-control
+  - Electronic Communications and Transactions Act, 2002 (Act No. 25 of 2002) - 15. Admissibility and evidential weight of data messages - Acts | https://www.acts.co.za/electronic-communications-and-transactions-act-2002/15__admissibility_and_evidential_weight_of_data_messages
+  - Section 19 Security measures on integrity and confidentiality of personal information - POPIA | https://popia.co.za/section-19-security-measures-on-integrity-and-confidentiality-of-personal-information/
+  - Use the attachment control to customize forms | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/add-attachment-control
+related:
+  - Customer updates are written by hand for every open case | /discovery/customer-case-updates-written-by-hand-for-every-open-case/
+  - Support agents keep troubleshooting notes outside the knowledge base | /discovery/support-agents-keep-troubleshooting-notes-outside-the-knowledge-base/
+  - Customers have to repeat their problem after every handoff | /discovery/customers-repeat-the-same-problem-after-every-handoff/
 summary: Photos on a phone, a PDF in email, a quote on a shared drive. How to give each customer case one evidence trail that agents can find and rely on later.
 layout: plain
 ---

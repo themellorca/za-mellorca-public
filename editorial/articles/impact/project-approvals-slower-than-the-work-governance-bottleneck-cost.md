@@ -13,9 +13,13 @@ commercial_domain: Project Operations
 primary_pain: Project changes and decisions all wait for the same committee or sequential sign-off chain, so approvals take far longer than the work they control
 primary_cost_mechanism: Standby and fixed external costs during delays, savings forfeited while old processes continue, temporary workarounds that become permanent and senior management time spent on routine decisions
 sources:
-  - https://www.gov.uk/government/publications/project-delivery-functional-standard | https://www.gov.uk/government/publications/project-delivery-functional-standard
-  - https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification | https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification
-  - https://learn.microsoft.com/en-us/power-automate/get-started-approvals | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+  - Government Functional Standard GovS 002: Project Delivery | https://www.gov.uk/government/publications/project-delivery-functional-standard
+  - Gate 1 review: Business Justification | https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification
+  - Get started with Power Automate approvals - Power Automate | https://learn.microsoft.com/en-us/power-automate/get-started-approvals
+related:
+  - Starting Work Without a Defined Scope: The Cost of Rework and Runaway Projects | /impact/work-started-without-scope-or-success-criteria-rework-expansion-cost/
+  - Deadlines slip when dependencies are hidden: What avoidable delay costs | /impact/project-deadlines-slipping-hidden-dependencies-avoidable-delay-cost/
+  - Risks Discussed but Never Owned: The Financial Cost of Unmanaged Project Risk | /impact/project-risks-discussed-not-owned-unmanaged-risk-cost/
 summary: A two-day change can wait three weeks for a monthly committee. When every project decision follows the same route to the top, delivery stalls, workarounds multiply and senior time goes on small items.
 layout: plain
 ---

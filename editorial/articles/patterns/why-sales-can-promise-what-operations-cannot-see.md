@@ -14,9 +14,13 @@ observable_condition: Several salespeople each promise delivery dates that look 
 primary_identification: Promises that do not consume capacity: sales sees on-hand rather than available-to-promise figures, and accepted dates are not recorded as reservations, so each new promise draws on the same apparently free capacity.
 commercial_value_dimensions: Revenue, customer trust, recovery cost and margin, order prioritisation and sales-operations working relationship
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-calculate-order-promising-dates | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-calculate-order-promising-dates
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-availability-overview | https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-availability-overview
+  - Calculate order promising dates - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-calculate-order-promising-dates
+  - Get an availability overview - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-availability-overview
   - https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+related:
+  - When customers know their order is late before your team does | /patterns/when-customers-know-their-order-is-late-before-your-team-does/
+  - When Fulfilment Capacity Depends on Spreadsheet Trackers | /patterns/when-fulfilment-capacity-depends-on-spreadsheet-trackers/
+  - Why Inventory Accuracy Becomes a Customer Experience Issue | /patterns/why-inventory-accuracy-becomes-a-customer-experience-issue/
 summary: A delivery date is a claim on stock and capacity. When salespeople cannot see what is already committed, and their promises reserve nothing, several sensible commitments collide on the same week.
 layout: plain
 ---

@@ -15,9 +15,13 @@ human_dividend: Predictability and time: a shared playbook lets new starters fin
 trade_off: Playbooks take time to write and go out of date; written steps cannot capture all judgement; over-reliance on documents can replace useful conversations; staff may resist recording how they work.
 epistemic_state: HYPOTHESISED: reasoned from induction guidance, the stated purpose of standard operating procedures and handover guidance, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.acas.org.uk/inductions/planning-an-induction-programme | https://www.acas.org.uk/inductions/planning-an-induction-programme
-  - https://en.wikipedia.org/wiki/Standard_operating_procedure | https://en.wikipedia.org/wiki/Standard_operating_procedure
-  - https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm | https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm
+  - Planning an induction programme - Inductions - Acas | https://www.acas.org.uk/inductions/planning-an-induction-programme
+  - Standard operating procedure - Wikipedia | https://en.wikipedia.org/wiki/Standard_operating_procedure
+  - Shift handover - HSE | https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm
+related:
+  - Why Onboarding Is the First Lesson in How Work Really Happens | /moments/why-onboarding-is-the-first-lesson-in-how-work-really-happens/
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
+  - Why Clear Standards Make Room for Creativity | /moments/why-clear-standards-make-room-for-creativity/
 summary: New starters often spend their first weeks guessing, shadowing and interrupting. A shared playbook of how the work is really done shortens that period and gives cover when colleagues are away.
 layout: plain
 ---

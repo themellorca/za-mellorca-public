@@ -10,8 +10,12 @@ published_date: 2026-12-31
 updated_date: 2026-12-31
 eyebrow: Automation Governance
 sources:
-  - https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias | https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
+  - Green Book supplementary guidance: optimism bias | https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+related:
+  - What Should Trigger an Operational Alert? | /insights/what-should-trigger-an-operational-alert/
+  - How to Build a Business Case for Automation | /insights/how-to-build-a-business-case-for-automation/
+  - How to Decide Whether to Fix, Rebuild or Retire an Automation | /insights/how-to-decide-whether-to-fix-rebuild-or-retire-an-automation/
 summary: Hours saved are real, but they only become money if the time is redeployed, avoided or removed. How to measure the baseline honestly, separate cash from capacity, adjust for optimism and present a figure people can trust.
 layout: plain
 ---

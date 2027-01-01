@@ -14,8 +14,12 @@ observable_condition: A routine request passes through many people, each doing a
 primary_identification: Excessive handoffs: the process is divided by department rather than designed around the request, so pass-through roles add waiting, retyping and lost information.
 commercial_value_dimensions: Cycle time, customer response, coordination capacity and error risk
 sources:
-  - https://psnet.ahrq.gov/primer/handoffs-and-signouts | https://psnet.ahrq.gov/primer/handoffs-and-signouts
-  - https://www.lean.org/lexicon-terms/value-stream-mapping/ | https://www.lean.org/lexicon-terms/value-stream-mapping/
+  - Handoffs - PSNet | https://psnet.ahrq.gov/primer/handoffs-and-signouts
+  - Value Stream Mapping Overview - Lean Enterprise Institute | https://www.lean.org/lexicon-terms/value-stream-mapping/
+related:
+  - When Simple Decisions Require Too Many People | /patterns/when-simple-decisions-require-too-many-people/
+  - The Operational Cost of Serial Work That Could Run in Parallel | /patterns/the-cost-of-serial-work-that-could-run-in-parallel/
+  - When “I Thought You Had It” Becomes an Operating Model | /patterns/when-i-thought-you-had-it-becomes-an-operating-model/
 summary: When a simple request passes through five or seven people, each transfer adds waiting, retyping and lost detail. Here is how to recognise too many handoffs and reduce them.
 layout: plain
 ---

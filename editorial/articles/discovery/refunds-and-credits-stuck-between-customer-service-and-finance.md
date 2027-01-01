@@ -13,9 +13,13 @@ problem_domain: Customer Service & Support Operations
 problem_owner: Head of customer service, with the financial manager for approval and payment
 budget_owner: Operations director or financial director
 sources:
-  - https://www.acts.co.za/consumer-protection/56_implied_warranty_of_quality | https://www.acts.co.za/consumer-protection/56_implied_warranty_of_quality
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-process-sales-returns-cancellations | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-process-sales-returns-cancellations
-  - https://bdo.co.za/en-za/insights/2022/tax/credit-notes-the-unseen-danger-953e7fe53ad5a9a3426513277d83f32f | https://bdo.co.za/en-za/insights/2022/tax/credit-notes-the-unseen-danger-953e7fe53ad5a9a3426513277d83f32f
+  - Consumer Protection Act, 2008 (Act No. 68 of 2008) - 56. Implied warranty of quality - Acts Online | https://www.acts.co.za/consumer-protection/56_implied_warranty_of_quality
+  - Process sales returns or cancellations - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-process-sales-returns-cancellations
+  - Credit Notes: The Unseen Danger | https://bdo.co.za/en-za/insights/2022/tax/credit-notes-the-unseen-danger-953e7fe53ad5a9a3426513277d83f32f
+related:
+  - Customers have to repeat their problem after every handoff | /discovery/customers-repeat-the-same-problem-after-every-handoff/
+  - Support agents cannot see recent orders, billing or service changes | /discovery/support-agents-cannot-see-recent-orders-billing-or-service-changes/
+  - Keep every photo, document and message with the customer case | /discovery/keep-every-photo-document-and-message-with-the-customer-case/
 summary: When agents email finance for every refund, customers wait and nobody can see progress. How to build one request, clear limits and a status both teams share.
 layout: plain
 ---

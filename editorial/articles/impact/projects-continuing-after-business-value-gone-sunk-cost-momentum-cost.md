@@ -13,9 +13,13 @@ commercial_domain: Project Operations
 primary_pain: Projects keep running after the customer, product or problem that justified them has changed, because nobody re-tests the business case and stopping feels like failure
 primary_cost_mechanism: Retainer and licence spend on work that no longer pays back, internal staff time diverted from useful improvements, opportunity cost of initiatives that cannot be resourced and long-term running costs for systems that solve a problem the business no longer has
 sources:
-  - https://pmc.ncbi.nlm.nih.gov/articles/PMC2796842/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC2796842/
-  - https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification | https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification
-  - https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works | https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works
+  - The Sunk-Time Effect: An Exploration - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC2796842/
+  - Gate 1 review: Business Justification | https://www.gov.uk/government/publications/gate-review-1-business-justification/gate-1-review-business-justification
+  - How the discovery phase works | https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works
+related:
+  - Too Many Project Meetings Because Nothing Else Shows Status: The Payroll Cost | /impact/project-meetings-multiply-when-status-is-not-visible-coordination-payroll-cost/
+  - Four Teams, Four Tracking Methods: The Cost of Fragmented Portfolio Visibility | /impact/incompatible-project-tracking-methods-fragmented-portfolio-visibility-cost/
+  - Deadlines slip when dependencies are hidden: What avoidable delay costs | /impact/project-deadlines-slipping-hidden-dependencies-avoidable-delay-cost/
 summary: When the reason for a project disappears but the retainer, the steering meetings and the testing days carry on, the business keeps paying for an outcome it no longer needs. Here is why that happens and how to build a respectable way to stop.
 layout: plain
 ---

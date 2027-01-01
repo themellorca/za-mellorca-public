@@ -13,9 +13,13 @@ commercial_domain: People Operations
 primary_pain: Joining, internal moves and exits are handled as HR paperwork, so payroll, IT, finance and facilities each act separately and tasks are missed
 primary_cost_mechanism: Coordination labour across departments, unreturned assets and post-exit spending, excess authority after internal moves, late or wrong final pay and exit documents, and lost productivity for starters and movers
 sources:
-  - https://learn.microsoft.com/en-us/entra/id-governance/understanding-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/understanding-lifecycle-workflows
-  - https://www.acts.co.za/basic/bcoe97_42__certificate_of_service | https://www.acts.co.za/basic/bcoe97_42__certificate_of_service
-  - https://cas8.docs.cisecurity.org/en/latest/source/Controls5/ | https://cas8.docs.cisecurity.org/en/latest/source/Controls5/
+  - Understanding lifecycle workflows - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/understanding-lifecycle-workflows
+  - Basic Conditions of Employment Act, 1997 (Act No. 75 of 1997) - 42. Certificate of service - Acts Online | https://www.acts.co.za/basic/bcoe97_42__certificate_of_service
+  - CIS Control 5: Account Management - CIS Controls Assessment Specification for Controls v8 | https://cas8.docs.cisecurity.org/en/latest/source/Controls5/
+related:
+  - Forty Starters in a Month: When Hiring Outpaces Manual Onboarding | /impact/hiring-surge-manual-onboarding-breaks-scaling-people-operations-cost/
+  - Wrong Employee Data, Wrong Decisions: Payroll, Tax and Reporting Costs | /impact/inconsistent-employee-data-payroll-tax-certificates-headcount-decision-cost/
+  - New Starters Cannot Find Policies and Procedures: The Productivity Cost | /impact/new-employees-cannot-find-policies-procedures-information-productivity-cost/
 summary: Hiring, internal moves and exits touch payroll, IT, finance, facilities and operations, yet many businesses run them as HR forms. Each department then handles its part alone, and the gaps between them become delays, leftover access and money lost.
 layout: plain
 ---

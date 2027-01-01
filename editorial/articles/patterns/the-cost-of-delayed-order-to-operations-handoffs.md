@@ -14,8 +14,12 @@ observable_condition: Orders placed before the cut-off miss next-day delivery be
 primary_identification: Untimed queue between acceptance and release: getting an order to the warehouse depends on sequential manual steps done when people get to them, and receipt-to-release time is never measured.
 commercial_value_dimensions: Delivery reliability, warehouse productivity and overtime, customer retention, invoicing speed and working capital
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/design-details-outbound-warehouse-flow | https://learn.microsoft.com/en-us/dynamics365/business-central/design-details-outbound-warehouse-flow
+  - Outbound warehouse process overview - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/design-details-outbound-warehouse-flow
   - https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+related:
+  - When Order Exceptions Are Managed in Email | /patterns/when-order-exceptions-are-managed-in-email/
+  - When customers know their order is late before your team does | /patterns/when-customers-know-their-order-is-late-before-your-team-does/
+  - When Warehouse, Sales and Finance Disagree About Order Status | /patterns/when-warehouse-sales-and-finance-disagree-about-order-status/
 summary: Many late deliveries are decided before the warehouse sees the order. Inbox, capture, credit check and batch-print queues add up, and nobody owns or times them.
 layout: plain
 ---

@@ -13,9 +13,13 @@ problem_domain: Knowledge & Document Operations
 problem_owner: IT manager together with the business owner of the sensitive content
 budget_owner: CIO or COO
 sources:
-  - https://learn.microsoft.com/en-us/sharepoint/what-is-permissions-inheritance | https://learn.microsoft.com/en-us/sharepoint/what-is-permissions-inheritance
-  - https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports | https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports
+  - What is permissions inheritance? - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/what-is-permissions-inheritance
+  - Data access governance reports for SharePoint sites - SharePoint in Microsoft 365 | https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports
   - https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf
+related:
+  - Operational knowledge kept in personal folders | /discovery/operational-knowledge-kept-in-personal-folders/
+  - Project documents that are kept long after anyone needs them | /discovery/project-documents-kept-long-after-anyone-needs-them/
+  - Staff cannot tell which version of a procedure is current | /discovery/employees-cannot-tell-which-version-of-a-procedure-is-current/
 summary: Payroll exports and disciplinary letters land in folders the whole company can open. How permission inheritance causes it and how to put sensitive content behind its own boundary.
 layout: plain
 ---

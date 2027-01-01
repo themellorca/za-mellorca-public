@@ -15,9 +15,13 @@ human_dividend: Optionality: once the work is written down and shared, the freel
 trade_off: Documenting work takes unbilled time; shared systems cost money; a second person changes the relationship with clients; some freelancers will decide that staying solo is the better choice.
 epistemic_state: HYPOTHESISED: reasoned from SARS guidance on small business tax duties and the established idea of the bus factor, not from measured outcomes among South African freelancers; the worked example is illustrative.
 sources:
-  - https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/ | https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/
-  - https://www.sars.gov.za/types-of-tax/provisional-tax/ | https://www.sars.gov.za/types-of-tax/provisional-tax/
-  - https://en.wikipedia.org/wiki/Bus_factor | https://en.wikipedia.org/wiki/Bus_factor
+  - Small Businesses - Taxpayers - South African Revenue Service | https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/
+  - Provisional Tax - South African Revenue Service | https://www.sars.gov.za/types-of-tax/provisional-tax/
+  - Bus factor - Wikipedia | https://en.wikipedia.org/wiki/Bus_factor
+related:
+  - Why Growth Stalls When Every Process Lives in One Head | /moments/why-growth-stalls-when-every-process-lives-in-one-head/
+  - Why Small Businesses Struggle to Grow Their People | /moments/why-small-businesses-struggle-to-grow-their-people/
+  - The Practice That Grew Because It Finally Measured Itself | /moments/the-practice-that-grew-because-it-finally-measured-itself/
 summary: A one-person practice can be busy, profitable and still unable to grow, because everything runs through one head. Why the move from freelancer to small firm starts with writing the work down.
 layout: plain
 ---

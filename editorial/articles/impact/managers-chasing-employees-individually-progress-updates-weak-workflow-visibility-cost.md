@@ -15,7 +15,11 @@ primary_cost_mechanism: Interrupted staff time and stress, inconsistent informat
 sources:
   - https://www.ics.uci.edu/~gmark/chi08-mark.pdf | https://www.ics.uci.edu/~gmark/chi08-mark.pdf
   - https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday | https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday
-  - https://www.atlassian.com/agile/kanban/boards | https://www.atlassian.com/agile/kanban/boards
+  - What is a kanban board? | https://www.atlassian.com/agile/kanban/boards
+related:
+  - The automation only one person understands: The hidden cost of dependency | /impact/automation-understood-by-one-employee-continuity-maintenance-cost/
+  - When every decision waits for one person: The cost of a decision bottleneck | /impact/work-stalls-when-decision-maker-unavailable-cost/
+  - Policing routine work: The management cost of checking recurring tasks by hand | /impact/checking-recurring-tasks-completed-management-policing-cost/
 summary: When the only way to know where work stands is to ask each person, the manager becomes the switchboard. Staff are pulled away from their tasks, answers conflict, and progress stalls whenever the manager is away.
 layout: plain
 ---

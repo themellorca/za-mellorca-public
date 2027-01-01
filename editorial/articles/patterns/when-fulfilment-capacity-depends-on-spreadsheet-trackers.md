@@ -14,8 +14,12 @@ observable_condition: Dispatch and fulfilment capacity is planned in a shared sp
 primary_identification: Capacity held outside the order system: demand is recorded in the order system but vehicle, staff and packing limits are reconstructed by hand in a tracker nothing else reads.
 commercial_value_dimensions: Delivery reliability, customer experience, overtime and transport cost, growth capacity and key-person risk
 sources:
-  - https://support.microsoft.com/en-us/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104 | https://support.microsoft.com/en-us/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/schedule-workload-capacity | https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/schedule-workload-capacity
+  - Collaborate on Excel workbooks at the same time with co-authoring - Microsoft Support | https://support.microsoft.com/en-us/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104
+  - Schedule workload capacity - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/schedule-workload-capacity
+related:
+  - Why Sales Can Promise What Operations Cannot See | /patterns/why-sales-can-promise-what-operations-cannot-see/
+  - When customers know their order is late before your team does | /patterns/when-customers-know-their-order-is-late-before-your-team-does/
+  - Why Manual Picking or Allocation Rules Become Bottlenecks | /patterns/why-manual-picking-or-allocation-rules-become-bottlenecks/
 summary: If the only view of vehicles, picking hours and packing space is a shared workbook, delivery promises are only as good as its last manual update. Why capacity needs to be data, not a colour-coded sheet.
 layout: plain
 ---

@@ -13,10 +13,14 @@ problem_domain: HR & Workforce Operations
 problem_owner: HR manager or HR operations lead, with compliance for regulated roles
 budget_owner: HR director or managing director
 sources:
-  - https://www.gov.za/services/services-residents/travel-outside-sa/apply-police-clearance-certificate-pcc | https://www.gov.za/services/services-residents/travel-outside-sa/apply-police-clearance-certificate-pcc
-  - https://www.justice.gov.za/vg/nrso.html | https://www.justice.gov.za/vg/nrso.html
-  - https://popia.co.za/section-33-authorisation-concerning-data-subjects-criminal-behaviour-or-biometric-information/ | https://popia.co.za/section-33-authorisation-concerning-data-subjects-criminal-behaviour-or-biometric-information/
-  - https://learn.microsoft.com/en-us/dynamics365/human-resources/mss-overview | https://learn.microsoft.com/en-us/dynamics365/human-resources/mss-overview
+  - Apply for a Police Clearance Certificate (PCC) - South African Government | https://www.gov.za/services/services-residents/travel-outside-sa/apply-police-clearance-certificate-pcc
+  - Justice/Criminal/NRSO | https://www.justice.gov.za/vg/nrso.html
+  - Section 33 Authorisation concerning data subject’s criminal behaviour or biometric information - POPIA | https://popia.co.za/section-33-authorisation-concerning-data-subjects-criminal-behaviour-or-biometric-information/
+  - Manager self service overview - Human Resources - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/human-resources/mss-overview
+related:
+  - Employee queries lost in a shared HR inbox: moving to tracked cases | /discovery/employee-hr-queries-in-shared-inboxes-without-case-tracking/
+  - When HR, payroll and finance each hold a different version of the employee | /discovery/employee-headcount-and-staff-cost-differ-between-hr-payroll-and-ledger/
+  - Why benefit changes get typed into HR, payroll and the provider separately | /discovery/benefit-changes-keyed-separately-into-hr-payroll-and-provider-portals/
 summary: Police clearance, qualifications, sector registers: each check sits with a different provider. How HR can track them all without over-sharing sensitive data.
 layout: plain
 ---

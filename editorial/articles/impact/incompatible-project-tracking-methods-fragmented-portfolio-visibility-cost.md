@@ -13,9 +13,13 @@ commercial_domain: Project Operations
 primary_pain: Each team tracks projects in its own tool with its own status meanings and effort units, so leadership has no consistent view of risk or capacity across the portfolio
 primary_cost_mechanism: Recurring labour spent translating team reports into a portfolio view, specialists double-booked across projects with resulting overtime and contractor cover, late warning of project trouble and investment decisions made without a view of committed capacity
 sources:
-  - https://support.microsoft.com/en-us/planner/manage-multiple-plans-with-portfolios-in-microsoft-planner | https://support.microsoft.com/en-us/planner/manage-multiple-plans-with-portfolios-in-microsoft-planner
-  - https://support.atlassian.com/jira-work-management/docs/what-are-team-managed-and-company-managed-projects | https://support.atlassian.com/jira-work-management/docs/what-are-team-managed-and-company-managed-projects
-  - https://www.gov.uk/government/publications/project-delivery-functional-standard | https://www.gov.uk/government/publications/project-delivery-functional-standard
+  - Manage multiple plans with portfolios in Microsoft Planner - Microsoft Support | https://support.microsoft.com/en-us/planner/manage-multiple-plans-with-portfolios-in-microsoft-planner
+  - What are team-managed and company-managed spaces? - Jira Cloud - Atlassian Support | https://support.atlassian.com/jira-work-management/docs/what-are-team-managed-and-company-managed-projects
+  - Government Functional Standard GovS 002: Project Delivery | https://www.gov.uk/government/publications/project-delivery-functional-standard
+related:
+  - Projects That Outlive Their Purpose: The Cost of Sunk-Cost Momentum | /impact/projects-continuing-after-business-value-gone-sunk-cost-momentum-cost/
+  - Starting Work Without a Defined Scope: The Cost of Rework and Runaway Projects | /impact/work-started-without-scope-or-success-criteria-rework-expansion-cost/
+  - Deadlines slip when dependencies are hidden: What avoidable delay costs | /impact/project-deadlines-slipping-hidden-dependencies-avoidable-delay-cost/
 summary: Jira for one team, a colour-coded spreadsheet for another and a Trello board for a third. When every team tracks projects its own way, leaders cannot see risk or capacity across the business without days of manual translation.
 layout: plain
 ---

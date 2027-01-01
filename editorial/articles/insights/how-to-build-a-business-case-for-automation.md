@@ -10,8 +10,12 @@ published_date: 2026-12-31
 updated_date: 2026-12-31
 eyebrow: Automation Governance
 sources:
-  - https://www.gov.uk/government/publications/guidance-on-developing-business-cases/guidance-on-developing-business-cases-for-projects-and-programmes | https://www.gov.uk/government/publications/guidance-on-developing-business-cases/guidance-on-developing-business-cases-for-projects-and-programmes
-  - https://www.gov.uk/government/publications/developing-proportionate-business-cases/proportionality-guidance-for-business-cases | https://www.gov.uk/government/publications/developing-proportionate-business-cases/proportionality-guidance-for-business-cases
+  - Guidance on developing business cases for projects and programmes | https://www.gov.uk/government/publications/guidance-on-developing-business-cases/guidance-on-developing-business-cases-for-projects-and-programmes
+  - Proportionality: Guidance for business cases | https://www.gov.uk/government/publications/developing-proportionate-business-cases/proportionality-guidance-for-business-cases
+related:
+  - What Should Trigger an Operational Alert? | /insights/what-should-trigger-an-operational-alert/
+  - How to Decide Whether to Fix, Rebuild or Retire an Automation | /insights/how-to-decide-whether-to-fix-rebuild-or-retire-an-automation/
+  - How to Prioritise Automation Incidents | /insights/how-to-prioritise-automation-incidents/
 summary: An automation proposal gets approved when it answers five questions: why change, which option, who builds and runs it, can we afford it, and can we deliver it. A short structure for owners.
 layout: plain
 ---

@@ -15,9 +15,13 @@ human_dividend: Optionality and financial breathing room: honest measures let th
 trade_off: Measuring takes time and discipline; numbers can mislead or be gamed; not everything valuable can be counted; staff may feel watched.
 epistemic_state: HYPOTHESISED: reasoned from established improvement cycles, public sector data guidance and vendor reporting documentation, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://en.wikipedia.org/wiki/PDCA | https://en.wikipedia.org/wiki/PDCA
-  - https://www.gov.uk/guidance/make-better-use-of-data | https://www.gov.uk/guidance/make-better-use-of-data
-  - https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards | https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards
+  - PDCA - Wikipedia | https://en.wikipedia.org/wiki/PDCA
+  - Make better use of data | https://www.gov.uk/guidance/make-better-use-of-data
+  - Intro to dashboards for Power BI designers - Power BI | https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards
+related:
+  - The Freelancer Who Needs Systems to Grow Beyond One Person | /moments/the-freelancer-who-needs-systems-to-grow-beyond-one-person/
+  - When Experiments Are Impossible Because Systems Are Fragile | /moments/when-experiments-are-impossible-because-systems-are-fragile/
+  - Why Reflection Needs Slack in the Week | /moments/why-reflection-needs-slack-in-the-week/
 summary: For years a small professional practice ran on instinct: busy felt good, quiet felt worrying. Then it began tracking a handful of numbers. How simple, honest measurement can reveal where growth and breathing room really come from.
 layout: plain
 ---

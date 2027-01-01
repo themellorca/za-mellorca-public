@@ -10,8 +10,12 @@ published_date: 2026-12-30
 updated_date: 2026-12-30
 eyebrow: Software Selection
 sources:
-  - https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
-  - https://12factor.net/backing-services | https://12factor.net/backing-services
+  - Managing technical lock-in in the cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
+  - The Twelve-Factor App | https://12factor.net/backing-services
+related:
+  - How to Evaluate a New Platform Beyond Its Feature List | /insights/how-to-evaluate-a-new-platform-beyond-its-feature-list/
+  - What Vendor Lock-In Actually Means | /insights/what-vendor-lock-in-actually-means/
+  - Why Cheap Software Can Create Expensive Work | /insights/why-cheap-software-can-create-expensive-work-for-your-team/
 summary: Perfect portability costs more than the lock-in it avoids. Where to spend effort so the business could move if it had to: data you can export, integrations kept at the edges, documented configuration and a tested exit path.
 layout: plain
 ---

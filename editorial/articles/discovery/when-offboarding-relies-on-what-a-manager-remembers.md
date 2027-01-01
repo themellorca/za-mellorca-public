@@ -13,9 +13,13 @@ problem_domain: Identity & Access Lifecycle
 problem_owner: IT manager or identity lead, with HR supplying the leaving date
 budget_owner: IT director or operations director
 sources:
-  - https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
-  - https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
-  - https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery | https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery
+  - Identity and access management | https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management
+  - What are lifecycle workflows? - Microsoft Entra ID Governance | https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows
+  - Cloud app discovery overview - Microsoft Defender for Cloud Apps | https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery
+related:
+  - Leavers keep their accounts when offboarding is a manual checklist | /discovery/leavers-keep-their-accounts-when-offboarding-is-a-manual-checklist/
+  - Service accounts nobody owns: who answers for the logins your systems use? | /discovery/service-accounts-with-no-business-owner/
+  - When HR and IT disagree about whether an employee still works here | /discovery/hr-and-it-disagree-about-whether-an-employee-is-still-active/
 summary: HR asks the manager which systems a leaver used, and the answer is a guess. How to build the list from evidence, even when a whole team leaves at once.
 layout: plain
 ---

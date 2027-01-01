@@ -13,9 +13,13 @@ commercial_domain: Operations
 primary_pain: Staff keep the same tasks in several tools and personal lists, copying and reconciling them by hand
 primary_cost_mechanism: Labour cost of re-keying and reconciliation, status meetings held to merge lists, missed client commitments that sat in only one list and overlapping tool subscriptions
 sources:
-  - https://asana.com/resources/why-work-about-work-is-bad | https://asana.com/resources/why-work-about-work-is-bad
+  - How Work About Work Gets in the Way of Real Work [2026] • Asana | https://asana.com/resources/why-work-about-work-is-bad
   - https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work | https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work
-  - https://support.microsoft.com/en-us/office/see-planner-tasks-in-microsoft-to-do-4cac0115-4e4c-44f7-80ae-d1e25ec0527e | https://support.microsoft.com/en-us/office/see-planner-tasks-in-microsoft-to-do-4cac0115-4e4c-44f7-80ae-d1e25ec0527e
+  - See Planner tasks in Microsoft To Do - Microsoft Support | https://support.microsoft.com/en-us/office/see-planner-tasks-in-microsoft-to-do-4cac0115-4e4c-44f7-80ae-d1e25ec0527e
+related:
+  - When Every Project Runs Through One Person: The Cost of a Coordination Bottleneck | /impact/projects-depend-on-one-person-connecting-departments-coordination-bottleneck-cost/
+  - Using AI on an Undocumented Process: The Cost of Automating Ambiguity | /impact/ai-replacing-undocumented-process-automating-ambiguity-cost/
+  - Bottlenecks You Cannot See: The Price of Problems Management Misses | /impact/not-knowing-where-operational-bottlenecks-form-hidden-delay-financial-cost/
 summary: When team tasks live in a planner, a spreadsheet, a chat group and personal notebooks at once, people spend paid hours copying and reconciling them, and commitments that sit in only one list quietly go undone.
 layout: plain
 ---

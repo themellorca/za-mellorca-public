@@ -14,9 +14,13 @@ observable_condition: A signed AI policy requires human decisions, explanation, 
 primary_identification: Governance held outside the workflow: policy rules were written separately from the workflow design and never translated into steps, screens, permissions, automatic records and aligned targets.
 commercial_value_dimensions: Regulatory risk, customer trust, decision quality and resilience
 sources:
-  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/govern | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/govern
-  - https://airc.nist.gov/airmf-resources/playbook/ | https://airc.nist.gov/airmf-resources/playbook/
-  - https://popia.co.za/section-71-automated-decision-making/ | https://popia.co.za/section-71-automated-decision-making/
+  - Govern AI - Guidance to set up your organization's AI governance process - Cloud Adoption Framework | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/govern
+  - Playbook - AIRC | https://airc.nist.gov/airmf-resources/playbook/
+  - Section 71 Automated decision making - POPIA | https://popia.co.za/section-71-automated-decision-making/
+related:
+  - The Signs That Your Business Is Ready for Agentic Operations | /patterns/the-signs-that-your-business-is-ready-for-agentic-operations/
+  - When Automation and AI Are Confused With Each Other | /patterns/when-automation-and-ai-are-confused-with-each-other/
+  - Why AI Should Change the Workflow, Not Just Speed Up a Task | /patterns/why-ai-should-change-the-workflow-not-just-speed-up-a-task/
 summary: An AI policy governs only what screens, steps, permissions and automatic records put into practice. Matching each written rule to a workflow control closes the gap between policy and daily work.
 layout: plain
 ---

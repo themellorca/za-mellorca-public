@@ -13,10 +13,14 @@ problem_domain: Accounts Receivable & Collections
 problem_owner: Credit control or accounts receivable manager
 budget_owner: CFO or financial director
 sources:
-  - https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts
-  - https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders
-  - https://www.gov.uk/government/publications/fraud-error-and-debt-behavioural-insights-team-paper | https://www.gov.uk/government/publications/fraud-error-and-debt-behavioural-insights-team-paper
-  - https://www.gov.uk/government/publications/test-learn-adapt-developing-public-policy-with-randomised-controlled-trials | https://www.gov.uk/government/publications/test-learn-adapt-developing-public-policy-with-randomised-controlled-trials
+  - Collections management key concepts - Finance - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/cm-collections-concepts
+  - Set Up Reminder Terms and Levels - Business Central | https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-reminders
+  - Fraud, error and debt: behavioural insights team paper | https://www.gov.uk/government/publications/fraud-error-and-debt-behavioural-insights-team-paper
+  - Test, Learn, Adapt: Developing Public Policy with Randomised Controlled Trials | https://www.gov.uk/government/publications/test-learn-adapt-developing-public-policy-with-randomised-controlled-trials
+related:
+  - When customers cannot see a clear account statement for themselves | /discovery/customers-cannot-see-a-clear-self-service-account-statement/
+  - Customers receive reminders for invoices they already paid | /discovery/why-paying-customers-still-get-overdue-invoice-reminders/
+  - Failed direct debits do not automatically create follow-up work | /discovery/failed-direct-debits-do-not-automatically-create-follow-up-work/
 summary: Reminders, calls and account holds all look busy. Learn how to log each action, compare like with like and keep only the ones that bring payment forward.
 layout: plain
 ---

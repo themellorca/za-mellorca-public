@@ -10,10 +10,14 @@ published_date: 2026-12-30
 updated_date: 2026-12-30
 eyebrow: Software Selection
 sources:
-  - https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
-  - https://docs.github.com/en/rest/about-the-rest-api/api-versions | https://docs.github.com/en/rest/about-the-rest-api/api-versions
-  - https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/ | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
-  - https://www.gov.uk/guidance/define-your-purchasing-strategy | https://www.gov.uk/guidance/define-your-purchasing-strategy
+  - Managing technical lock-in in the cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
+  - API Versions - GitHub Docs | https://docs.github.com/en/rest/about-the-rest-api/api-versions
+  - Section 21 Security measures regarding information processed by operator - POPIA | https://popia.co.za/section-21-security-measures-regarding-information-processed-by-operator/
+  - Define your purchasing strategy | https://www.gov.uk/guidance/define-your-purchasing-strategy
+related:
+  - How to Design for Portability Without Chasing Perfection | /insights/how-to-design-for-portability-without-chasing-perfection/
+  - What Questions Should You Ask Before Hiring a Systems Partner? | /insights/what-questions-should-you-ask-before-hiring-a-systems-partner/
+  - What Vendor Lock-In Actually Means | /insights/what-vendor-lock-in-actually-means/
 summary: Feature lists look alike and demos look perfect. The questions that separate platforms in practice: data control, integration, change policy, operator obligations, admin effort, cost growth and exit.
 layout: plain
 ---

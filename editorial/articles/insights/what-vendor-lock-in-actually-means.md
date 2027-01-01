@@ -10,8 +10,12 @@ published_date: 2026-12-30
 updated_date: 2026-12-30
 eyebrow: Software Selection
 sources:
-  - https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
-  - https://www.gov.uk/guidance/define-your-purchasing-strategy | https://www.gov.uk/guidance/define-your-purchasing-strategy
+  - Managing technical lock-in in the cloud | https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud
+  - Define your purchasing strategy | https://www.gov.uk/guidance/define-your-purchasing-strategy
+related:
+  - How to Design for Portability Without Chasing Perfection | /insights/how-to-design-for-portability-without-chasing-perfection/
+  - How to Evaluate a New Platform Beyond Its Feature List | /insights/how-to-evaluate-a-new-platform-beyond-its-feature-list/
+  - What Questions Should You Ask Before Hiring a Systems Partner? | /insights/what-questions-should-you-ask-before-hiring-a-systems-partner/
 summary: Lock-in is not a yes-or-no condition. It is the cost and difficulty of leaving, built from data, integrations, customisation, skills and contracts. How to see which kind you have and when it is worth accepting.
 layout: plain
 ---

@@ -15,7 +15,11 @@ primary_identification: Stock figures as unguarded promises: the available figur
 commercial_value_dimensions: Customer experience, fulfilment cost, repeat revenue, margin and consumer protection compliance risk
 sources:
   - https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf | https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
-  - https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/inventory-visibility-reservations | https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/inventory-visibility-reservations
+  - Inventory Visibility reservations - Supply Chain Management - Dynamics 365 | https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/inventory-visibility-reservations
+related:
+  - Why Sales Can Promise What Operations Cannot See | /patterns/why-sales-can-promise-what-operations-cannot-see/
+  - Why returns become a cross-department investigation | /patterns/why-returns-become-a-cross-department-investigation/
+  - When customers know their order is late before your team does | /patterns/when-customers-know-their-order-is-late-before-your-team-does/
 summary: When the stock a customer sees is not the stock you can ship, the customer absorbs the error. Why stock figures are promises, and how to make them reliable across channels.
 layout: plain
 ---

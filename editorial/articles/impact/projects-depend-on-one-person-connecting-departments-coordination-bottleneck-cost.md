@@ -14,7 +14,11 @@ primary_pain: Cross-department projects move only because one employee relays in
 primary_cost_mechanism: Waiting time across several teams when the connector is unavailable, delayed project benefits, overload of the connector's core role and key-person departure risk
 sources:
   - https://www.nao.org.uk/wp-content/uploads/2017/09/Framework-to-review-programme.pdf | https://www.nao.org.uk/wp-content/uploads/2017/09/Framework-to-review-programme.pdf
-  - https://www.gov.uk/government/publications/project-delivery-functional-standard | https://www.gov.uk/government/publications/project-delivery-functional-standard
+  - Government Functional Standard GovS 002: Project Delivery | https://www.gov.uk/government/publications/project-delivery-functional-standard
+related:
+  - Using AI on an Undocumented Process: The Cost of Automating Ambiguity | /impact/ai-replacing-undocumented-process-automating-ambiguity-cost/
+  - Growth on Unconnected Systems: Why Integration Problems Get Pricier With Scale | /impact/business-growth-on-systems-not-designed-to-work-together-integration-scaling-cost/
+  - Four Lists for One Job: The Productivity Cost of Duplicate Task Tracking | /impact/duplicate-task-lists-several-tools-coordination-software-sprawl-productivity-cost/
 summary: Cross-department projects often move only because one well-connected employee relays every message. When that person is away, overloaded or leaves, several teams wait at once and project benefits arrive late.
 layout: plain
 ---

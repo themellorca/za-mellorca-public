@@ -10,9 +10,13 @@ published_date: 2026-12-30
 updated_date: 2026-12-30
 eyebrow: Software Selection
 sources:
-  - https://www.gov.uk/guidance/integrate-and-adapt-technology | https://www.gov.uk/guidance/integrate-and-adapt-technology
-  - https://learn.microsoft.com/en-us/graph/versioning-and-support | https://learn.microsoft.com/en-us/graph/versioning-and-support
-  - https://docs.stripe.com/api/versioning | https://docs.stripe.com/api/versioning
+  - Integrate and adapt technology | https://www.gov.uk/guidance/integrate-and-adapt-technology
+  - Versioning, support, and breaking change policies for Microsoft Graph - Microsoft Graph | https://learn.microsoft.com/en-us/graph/versioning-and-support
+  - Versioning - Stripe API Reference | https://docs.stripe.com/api/versioning
+related:
+  - What Questions Should You Ask Before Hiring a Systems Partner? | /insights/what-questions-should-you-ask-before-hiring-a-systems-partner/
+  - How to Evaluate a New Platform Beyond Its Feature List | /insights/how-to-evaluate-a-new-platform-beyond-its-feature-list/
+  - Why Cheap Software Can Create Expensive Work | /insights/why-cheap-software-can-create-expensive-work-for-your-team/
 summary: A tool that cannot share data creates manual work for as long as you own it. What good integration capability looks like, how to test it during selection, and how much weight it deserves.
 layout: plain
 ---

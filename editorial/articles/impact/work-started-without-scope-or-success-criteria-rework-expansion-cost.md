@@ -13,9 +13,13 @@ commercial_domain: Project Operations
 primary_pain: Projects begin from a loose description with no written scope, exclusions or success criteria, so requests pile up and nobody can say when the work is done
 primary_cost_mechanism: Rework on features built before requirements settled, cost and time overruns from unpriced additions, management time lost to clarification, delayed benefits and supplier disputes over what was promised
 sources:
-  - https://itweb.co.za/content/nWJadMb8px3vbjO1 | https://itweb.co.za/content/nWJadMb8px3vbjO1
-  - https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works | https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works
-  - https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias | https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias
+  - Three top drivers of project success | https://itweb.co.za/content/nWJadMb8px3vbjO1
+  - How the discovery phase works | https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works
+  - Green Book supplementary guidance: optimism bias | https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias
+related:
+  - Four Teams, Four Tracking Methods: The Cost of Fragmented Portfolio Visibility | /impact/incompatible-project-tracking-methods-fragmented-portfolio-visibility-cost/
+  - Where Is the Latest Version? The Cost of Project Files Scattered Everywhere | /impact/project-files-scattered-email-chat-personal-folders-fragmented-project-information-cost/
+  - When Sign-Off Takes Longer Than the Work: The Cost of Governance Bottlenecks | /impact/project-approvals-slower-than-the-work-governance-bottleneck-cost/
 summary: A project that begins as one sentence in a meeting tends to grow with every manager's request. Without written boundaries or a measure of done, rework, overruns and supplier disputes follow.
 layout: plain
 ---

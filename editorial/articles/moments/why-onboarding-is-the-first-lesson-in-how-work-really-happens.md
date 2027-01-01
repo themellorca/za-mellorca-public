@@ -15,9 +15,13 @@ human_dividend: Predictability: an onboarding plan with written steps, a named b
 trade_off: Planning onboarding takes time; written steps go out of date; buddies lose time from their own work; a polished induction can hide real problems rather than fix them.
 epistemic_state: HYPOTHESISED: reasoned from published induction guidance and role clarity standards, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://www.acas.org.uk/inductions | https://www.acas.org.uk/inductions
-  - https://www.acas.org.uk/inductions/planning-an-induction-programme | https://www.acas.org.uk/inductions/planning-an-induction-programme
-  - https://www.hse.gov.uk/stress/standards/role.htm | https://www.hse.gov.uk/stress/standards/role.htm
+  - What inductions are - Inductions - Acas | https://www.acas.org.uk/inductions
+  - Planning an induction programme - Inductions - Acas | https://www.acas.org.uk/inductions/planning-an-induction-programme
+  - Management Standards - Role - HSE | https://www.hse.gov.uk/stress/standards/role.htm
+related:
+  - Why Shared Playbooks Speed Up Every New Starter | /moments/why-shared-playbooks-speed-up-every-new-starter/
+  - The Graduate Who Joins and Finds No Map | /moments/the-graduate-who-joins-and-finds-no-map/
+  - The apprentice who learns workarounds instead of craft | /moments/the-apprentice-who-learns-workarounds-instead-of-craft/
 summary: A new starter learns more from their first fortnight than from any handbook: who really decides, which steps are skipped, what happens when someone is away. Why onboarding teaches the true operating model, and how to make that lesson a good one.
 layout: plain
 ---

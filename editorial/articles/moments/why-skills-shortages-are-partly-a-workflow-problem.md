@@ -15,8 +15,12 @@ human_dividend: Optionality: recovering skilled time from repetitive workflow ta
 trade_off: Workflow redesign takes effort; some admin is genuinely necessary; automation can fail; real shortages remain and still need training and hiring.
 epistemic_state: HYPOTHESISED: reasoned from published thinking on operational toil and skills development legislation, not from measured outcomes in South African businesses; the worked example is illustrative.
 sources:
-  - https://sre.google/sre-book/eliminating-toil/ | https://sre.google/sre-book/eliminating-toil/
-  - https://www.gov.za/documents/skills-development-act | https://www.gov.za/documents/skills-development-act
+  - Google SRE - What is Toil in SRE: Understanding Its Impact | https://sre.google/sre-book/eliminating-toil/
+  - Skills Development Act 97 of 1998 - South African Government | https://www.gov.za/documents/skills-development-act
+related:
+  - When Growth Plans Assume Capacity Nobody Has | /moments/when-growth-plans-assume-capacity-nobody-has/
+  - When Curiosity Is Squeezed Out by Busywork | /moments/when-curiosity-is-squeezed-out-by-busywork/
+  - Why Clear Standards Make Room for Creativity | /moments/why-clear-standards-make-room-for-creativity/
 summary: Owners say they cannot find skilled people, while the skilled people they already have spend large parts of the week on repetitive admin. Why part of the shortage is created by how work is organised, and how to recover hidden capacity.
 layout: plain
 ---
