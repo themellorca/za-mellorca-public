@@ -121,3 +121,31 @@ test('non-POST fallback rejects instead of acknowledging an enquiry', async t =>
   await rejection(onRequest(), 405);
   assert.equal(upstream.mock.callCount(), 0);
 });
+
+test('lead tracing fields are kept as clean paths, a host name and short tags', async t => {
+  const upstream = intercept(t);
+  const traced = { ...enquiry, landing_page: '/insights/some-article/', from_page: '/impact/other/', submit_page: '/contact/',
+    lead_referrer: 'www.google.com', utm_source: 'newsletter', utm_medium: 'email<script>', utm_campaign: 'jan', pages_viewed: '4' };
+  const response = await onRequestPost({ request: request(JSON.stringify(traced)), env });
+  assert.equal(response.status, 200);
+  const payload = JSON.parse(upstream.mock.calls[0].arguments[1].body);
+  assert.equal(payload.landingPage, '/insights/some-article/');
+  assert.equal(payload.fromPage, '/impact/other/');
+  assert.equal(payload.submitPage, '/contact/');
+  assert.equal(payload.page, '/insights/some-article/');
+  assert.equal(payload.referrer, 'www.google.com');
+  assert.equal(payload.utmMedium, 'emailscript');
+  assert.equal(payload.pagesViewed, 4);
+});
+
+test('lead tracing drops full URLs, query strings and foreign values', async t => {
+  const upstream = intercept(t);
+  const bad = { ...enquiry, landing_page: 'https://evil.example/x', from_page: '/x?email=a@b.c', lead_referrer: 'https://google.com/search?q=me', pages_viewed: 'lots' };
+  await onRequestPost({ request: request(JSON.stringify(bad)), env });
+  const payload = JSON.parse(upstream.mock.calls[0].arguments[1].body);
+  assert.equal(payload.landingPage, '');
+  assert.equal(payload.fromPage, '');
+  assert.equal(payload.referrer, '');
+  assert.equal(payload.pagesViewed, 0);
+  assert.equal(payload.page, '');
+});

@@ -1,4 +1,69 @@
 (function(){
+  // Lead tracing (owner, 1 Jan 2027): for this visit only (sessionStorage, no cookie), keep the page the
+  // visitor landed on, the site that sent them, any utm_ tags and the last content page they read, and send
+  // them with an enquiry or sign-up. Paths and host names only; query strings are never kept.
+  const visit=(()=>{
+    const formPage=/^\/(contact|briefing)\/(thank-you\/)?$/;
+    let state={};
+    try{state=JSON.parse(sessionStorage.getItem('mellorca_visit')||'{}')||{};}catch{}
+    const here=window.location.pathname||'/';
+    if(!state.landing_page){
+      state.landing_page=here;
+      try{
+        const ref=new URL(document.referrer);
+        if(ref.hostname&&ref.hostname!==window.location.hostname) state.lead_referrer=ref.hostname;
+      }catch{}
+      const query=new URLSearchParams(window.location.search);
+      for(const key of ['utm_source','utm_medium','utm_campaign']){const v=query.get(key);if(v) state[key]=v.slice(0,100);}
+    }
+    state.pages_viewed=(Number(state.pages_viewed)||0)+1;
+    if(!formPage.test(here)) state.from_page=here;
+    try{sessionStorage.setItem('mellorca_visit',JSON.stringify(state));}catch{}
+    return {...state,submit_page:here};
+  })();
+  function leadEvent(type){
+    window.dataLayer=window.dataLayer||[];
+    window.dataLayer.push({event:'generate_lead',lead_type:type,landing_page:visit.landing_page||'',from_page:visit.from_page||'',submit_page:visit.submit_page,lead_referrer:visit.lead_referrer||'',utm_source:visit.utm_source||'',utm_medium:visit.utm_medium||'',utm_campaign:visit.utm_campaign||''});
+  }
+  // Cookie choice (owner, 2 Jan 2027). The defaults are set before GTM loads (GTM_HEAD in tools/build-site.mjs);
+  // this shows the banner until the visitor chooses, remembers the choice and lets them change it later.
+  // Enquiries and sign-ups work the same whatever they choose.
+  (()=>{
+    if(typeof document.createElement!=='function'||typeof document.querySelectorAll!=='function') return;
+    const KEY='mellorca_consent';
+    let stored='';
+    try{stored=localStorage.getItem(KEY)||'';}catch{}
+    function choose(value){
+      try{localStorage.setItem(KEY,value);}catch{}
+      if(typeof window.gtag==='function') window.gtag('consent','update',{analytics_storage:value});
+      const open=document.querySelector('[data-consent-banner]');
+      if(open) open.remove();
+    }
+    function show(){
+      if(document.querySelector('[data-consent-banner]')) return;
+      const banner=document.createElement('section');
+      banner.className='consent-banner';
+      banner.setAttribute('data-consent-banner','');
+      banner.setAttribute('aria-label','Cookie choice');
+      banner.innerHTML='<p>We use analytics cookies to see which pages are useful, so we can improve what we publish. Accept them or decline: the site, enquiries and sign-ups work the same either way. <a href="/legal/privacy/">Privacy</a></p><div class="consent-actions"><button type="button" class="btn btn-primary" data-consent-choice="granted">Accept analytics</button><button type="button" class="btn btn-secondary" data-consent-choice="denied">Decline</button></div>';
+      banner.querySelectorAll('[data-consent-choice]').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.consentChoice)));
+      document.body.appendChild(banner);
+      return banner;
+    }
+    const legal=[...document.querySelectorAll('[data-site-footer] .footer-links')].find(l=>l.querySelector('a[href="/legal/privacy/"]'));
+    if(legal&&!legal.querySelector('[data-consent-settings]')){
+      const link=document.createElement('button');
+      link.type='button';link.className='footer-consent';link.textContent='Cookie settings';
+      link.setAttribute('data-consent-settings','');
+      legal.appendChild(link);
+    }
+    document.querySelectorAll('[data-consent-settings]').forEach(b=>b.addEventListener('click',()=>{
+      const banner=show();
+      const first=(banner||document.querySelector('[data-consent-banner]'))?.querySelector('button');
+      if(first) first.focus();
+    }));
+    if(stored!=='granted'&&stored!=='denied') show();
+  })();
   const current=document.body.dataset.current||'';
   const header=document.querySelector('[data-site-header]');
   const toggle=document.querySelector('[data-nav-toggle]');
@@ -131,10 +196,11 @@
       busy=true;
       if(button){button.disabled=true;button.textContent='Signing up…';}
       try{
-        const response=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(signup).entries()))});
+        const response=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:JSON.stringify({...visit,...Object.fromEntries(new FormData(signup).entries())})});
         const data=await response.json().catch(()=>({}));
         if(!response.ok||data?.ok!==true) throw new Error(data?.message||'Sign-up could not be confirmed. Please try again later.');
         signup.reset();
+        leadEvent('briefing_signup');
         if(note){note.textContent='Thank you. You are signed up for The Mellorca Briefing.';note.className='form-status is-visible success';}
       }catch(error){
         if(note){note.textContent=error instanceof TypeError ? 'Sign-up could not be confirmed. Please try again later.' : error.message;note.className='form-status is-visible error';}
@@ -169,10 +235,11 @@
     const timeout=setTimeout(()=>controller.abort(),30000);
     try{
       const payload=JSON.stringify(Object.fromEntries(new FormData(form).entries()));
-      const response=await fetch('/api/contact',{method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:payload,signal:controller.signal});
+      const response=await fetch('/api/contact',{method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:JSON.stringify({...visit,...JSON.parse(payload)}),signal:controller.signal});
       const data=await response.json().catch(()=>({}));
       if(!response.ok) throw new Error(data?.message||'The enquiry could not be sent.');
       if(data?.ok!==true) throw new Error(unconfirmed);
+      leadEvent('enquiry');
       const edited=JSON.stringify(Object.fromEntries(new FormData(form).entries()))!==payload;
       if(!edited) form.reset();
       show(edited ? 'Your submitted enquiry has been sent. Changes made while sending remain in the form and have not been sent.' : 'Your enquiry has been sent. Mellorca will review the context and respond through the contact details you provided.','success');

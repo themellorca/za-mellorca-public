@@ -23,10 +23,16 @@ export function sharedAssetUrls(directory) {
 }
 
 export const GTM_CONTAINER_ID = 'GTM-KQHLHG8L';
-export const GTM_CSP_HASH = 'sha256-luc3+syfE+DupLYucTD+e8fuBDRvbFbnKCUvX1HVey8=';
+export const GTM_CSP_HASH = 'sha256-VQxPA7/PbUYTBl/LI2flIzAcceWzn/7JDfzEx3C8Yaw=';
 
+// Consent Mode v2 (owner, 2 Jan 2027): analytics waits for a yes in the UK, EEA and Switzerland, and a
+// visitor's stored choice (site.js banner) applies before GTM loads. Change this script and the hash together.
 export const GTM_HEAD = `<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+try{var c=localStorage.getItem('mellorca_consent');if(c==='granted'||c==='denied')gtag('consent','update',{analytics_storage:c});}catch(e){}
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);

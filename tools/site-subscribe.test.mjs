@@ -69,3 +69,18 @@ test('native form posts redirect to the thank-you page; upstream failure does no
 test('non-POST fallback rejects', () => {
   assert.equal(onRequest().status, 405);
 });
+
+test('sign-ups carry the lead tracing fields', async t => {
+  const upstream = t.mock.method(globalThis, 'fetch', async () => new Response(null, { status: 204 }));
+  const response = await onRequestPost({ request: new Request('https://mellorca.example.test/api/subscribe', {
+    method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' },
+    body: JSON.stringify({ ...signup, landing_page: '/discovery/a/', from_page: '/insights/', lead_referrer: 'bing.com', utm_source: 'x' }) }),
+    env: { SUBSCRIBE_WEBHOOK_URL: 'https://provider.example.test/signups' } });
+  assert.equal(response.status, 200);
+  const payload = JSON.parse(upstream.mock.calls[0].arguments[1].body);
+  assert.equal(payload.page, '/insights/');
+  assert.equal(payload.landingPage, '/discovery/a/');
+  assert.equal(payload.fromPage, '/insights/');
+  assert.equal(payload.referrer, 'bing.com');
+  assert.equal(payload.utmSource, 'x');
+});
